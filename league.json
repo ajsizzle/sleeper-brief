@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T11:58:41.988005-05:00",
+  "generated": "2026-11-28T17:51:32.394516-05:00",
   "season": "2026",
   "week": 12,
   "league": {
@@ -33,7 +33,7 @@
       "J.J. McCarthy (QB, NYG)",
       "Emmett Johnson (RB, KC)",
       "Saquon Barkley (RB, PHI) [Questionable]",
-      "Rome Odunze (WR, CHI)",
+      "Mike Evans (WR, SF) [Questionable]",
       "Rashee Rice (WR, KC)",
       "George Kittle (TE, SF)",
       "Chase Brown (RB, CIN)",
@@ -42,13 +42,14 @@
     ],
     "bench": [
       "Drake Maye (QB, NE) [Out]",
+      "Rome Odunze (WR, CHI)",
       "Omar Cooper Jr. (WR, NYJ) [Out]",
-      "Mike Evans (WR, SF) [Questionable]",
       "Samaje Perine (RB, CIN)",
-      "A.J. Brown (WR, NE) [Out]",
       "Kenneth Walker III (RB, KC) [Out]"
     ],
-    "ir": []
+    "ir": [
+      "A.J. Brown (WR, NE) [Out]"
+    ]
   },
   "opponent": {
     "roster_id": 12,
@@ -198,7 +199,7 @@
         "J.J. McCarthy (QB, NYG)",
         "Emmett Johnson (RB, KC)",
         "Saquon Barkley (RB, PHI) [Questionable]",
-        "Rome Odunze (WR, CHI)",
+        "Mike Evans (WR, SF) [Questionable]",
         "Rashee Rice (WR, KC)",
         "George Kittle (TE, SF)",
         "Chase Brown (RB, CIN)",
@@ -207,13 +208,14 @@
       ],
       "bench": [
         "Drake Maye (QB, NE) [Out]",
+        "Rome Odunze (WR, CHI)",
         "Omar Cooper Jr. (WR, NYJ) [Out]",
-        "Mike Evans (WR, SF) [Questionable]",
         "Samaje Perine (RB, CIN)",
-        "A.J. Brown (WR, NE) [Out]",
         "Kenneth Walker III (RB, KC) [Out]"
       ],
-      "ir": []
+      "ir": [
+        "A.J. Brown (WR, NE) [Out]"
+      ]
     },
     {
       "roster_id": 12,
@@ -679,10 +681,10 @@
         "scoring": "league"
       },
       {
-        "player": "Rome Odunze (WR, CHI)",
+        "player": "Mike Evans (WR, SF) [Questionable]",
         "slot": "WR",
-        "points": 8.8,
-        "rank": "WR20",
+        "points": 8.6,
+        "rank": "WR23",
         "scoring": "league"
       },
       {
@@ -727,30 +729,24 @@
         "rank": null
       },
       {
+        "player": "Rome Odunze (WR, CHI)",
+        "slot": "BN",
+        "points": 8.8,
+        "rank": "WR20",
+        "scoring": "league"
+      },
+      {
         "player": "Omar Cooper Jr. (WR, NYJ) [Out]",
         "slot": "BN",
         "points": null,
         "rank": null
       },
       {
-        "player": "Mike Evans (WR, SF) [Questionable]",
-        "slot": "BN",
-        "points": 8.7,
-        "rank": "WR22",
-        "scoring": "league"
-      },
-      {
         "player": "Samaje Perine (RB, CIN)",
         "slot": "BN",
-        "points": 7.9,
+        "points": 8.0,
         "rank": "RB32",
         "scoring": "league"
-      },
-      {
-        "player": "A.J. Brown (WR, NE) [Out]",
-        "slot": "BN",
-        "points": null,
-        "rank": null
       },
       {
         "player": "Kenneth Walker III (RB, KC) [Out]",
@@ -836,7 +832,7 @@
         {
           "player": "Sam Darnold (QB, SEA)",
           "slot": null,
-          "points": 21.2,
+          "points": 21.0,
           "rank": "QB15",
           "scoring": "league"
         },
@@ -868,7 +864,7 @@
         {
           "player": "Kimani Vidal (RB, LAC)",
           "slot": null,
-          "points": 6.4,
+          "points": 6.5,
           "rank": "RB40",
           "scoring": "league"
         },
@@ -930,7 +926,7 @@
           "player": "Dallas Goedert (TE, PHI) [Out]",
           "slot": null,
           "points": 6.8,
-          "rank": "TE7",
+          "rank": "TE8",
           "scoring": "league"
         },
         {
@@ -943,7 +939,7 @@
         {
           "player": "AJ Barner (TE, SEA)",
           "slot": null,
-          "points": 4.4,
+          "points": 4.3,
           "rank": "TE22",
           "scoring": "league"
         }
@@ -977,7 +973,7 @@
           "player": "Washington Commanders (DEF, WAS)",
           "slot": null,
           "points": 8.2,
-          "rank": "DEF8",
+          "rank": "DEF7",
           "scoring": "std",
           "waiver_status": "free agent now"
         },
@@ -985,7 +981,7 @@
           "player": "Dallas Cowboys (DEF, DAL)",
           "slot": null,
           "points": 8.1,
-          "rank": "DEF9",
+          "rank": "DEF8",
           "scoring": "std"
         }
       ]
@@ -994,128 +990,128 @@
   "trending_adds": [
     {
       "player": "Chris Rodriguez Jr. (RB, JAX)",
-      "adds": 443286,
+      "adds": 354564,
       "rostered_by": 9
     },
     {
-      "player": "Brian Thomas Jr. (WR, JAX)",
-      "adds": 335915,
-      "rostered_by": null
-    },
-    {
       "player": "DJ Uiagalelei (QB, LAC)",
-      "adds": 284787,
+      "adds": 283275,
       "rostered_by": null
     },
     {
       "player": "Deshaun Watson (QB, CLE)",
-      "adds": 256696,
+      "adds": 217512,
       "rostered_by": 8
     },
     {
+      "player": "Brian Thomas Jr. (WR, JAX)",
+      "adds": 175625,
+      "rostered_by": null
+    },
+    {
       "player": "Sam Roush (TE, CHI)",
-      "adds": 243649,
+      "adds": 137900,
+      "rostered_by": null
+    },
+    {
+      "player": "Geno Smith (QB, NYJ)",
+      "adds": 135340,
       "rostered_by": null
     },
     {
       "player": "Josh Cameron (WR, JAX)",
-      "adds": 240894,
+      "adds": 131404,
       "rostered_by": null
     },
     {
       "player": "Jakobi Meyers (WR, JAX)",
-      "adds": 175146,
+      "adds": 100848,
       "rostered_by": 2
     },
     {
-      "player": "Geno Smith (QB, NYJ)",
-      "adds": 158564,
-      "rostered_by": null
+      "player": "J.J. McCarthy (QB, NYG)",
+      "adds": 67815,
+      "rostered_by": 11
     },
     {
       "player": "Joe Milton (QB, PHI)",
-      "adds": 82332,
+      "adds": 57220,
+      "rostered_by": null
+    },
+    {
+      "player": "Fernando Mendoza (QB, LV)",
+      "adds": 51168,
       "rostered_by": null
     },
     {
       "player": "Brenton Strange (TE, JAX)",
-      "adds": 79812,
+      "adds": 50922,
       "rostered_by": 12
     },
     {
-      "player": "J.J. McCarthy (QB, NYG)",
-      "adds": 79389,
-      "rostered_by": 11
-    },
-    {
-      "player": "Fernando Mendoza (QB, LV)",
-      "adds": 61048,
-      "rostered_by": null
-    },
-    {
       "player": "Tyler Shough (QB, NO)",
-      "adds": 56488,
+      "adds": 49320,
       "rostered_by": 1
     },
     {
       "player": "New England Patriots (DEF, NE)",
-      "adds": 52640,
+      "adds": 46340,
       "rostered_by": null
     },
     {
       "player": "Kirk Cousins (QB, MIN)",
-      "adds": 49896,
+      "adds": 42832,
       "rostered_by": 12
     },
     {
-      "player": "Chimere Dike (WR, TEN)",
-      "adds": 49635,
-      "rostered_by": null
-    },
-    {
       "player": "Mac Jones (QB, SF)",
-      "adds": 45761,
+      "adds": 38502,
       "rostered_by": null
-    },
-    {
-      "player": "Samaje Perine (RB, CIN)",
-      "adds": 43328,
-      "rostered_by": 11
     },
     {
       "player": "Tai Felton (WR, MIN)",
-      "adds": 42222,
+      "adds": 35742,
       "rostered_by": null
     },
     {
-      "player": "Jacory Croskey-Merritt (RB, WAS)",
-      "adds": 35127,
-      "rostered_by": 4
-    },
-    {
-      "player": "Justice Hill (RB, BAL)",
-      "adds": 32985,
-      "rostered_by": 7
-    },
-    {
-      "player": "Darren Waller (TE, CAR) [Questionable]",
-      "adds": 32310,
-      "rostered_by": 9
+      "player": "Chimere Dike (WR, TEN)",
+      "adds": 33570,
+      "rostered_by": null
     },
     {
       "player": "Sam Darnold (QB, SEA)",
-      "adds": 32286,
+      "adds": 29541,
       "rostered_by": null
+    },
+    {
+      "player": "Darren Waller (TE, CAR) [Questionable]",
+      "adds": 29349,
+      "rostered_by": 9
+    },
+    {
+      "player": "Samaje Perine (RB, CIN)",
+      "adds": 29092,
+      "rostered_by": 11
+    },
+    {
+      "player": "Jacory Croskey-Merritt (RB, WAS)",
+      "adds": 26100,
+      "rostered_by": 4
     },
     {
       "player": "C.J. Stroud (QB, HOU)",
-      "adds": 29736,
+      "adds": 25809,
       "rostered_by": 3
     },
     {
-      "player": "Dylan Sampson (RB, CLE)",
-      "adds": 28310,
+      "player": "Mack Hollins (WR, NE)",
+      "adds": 21873,
       "rostered_by": null
+    },
+    {
+      "player": "Justice Hill (RB, BAL)",
+      "adds": 19665,
+      "rostered_by": 7
     }
   ]
 }
