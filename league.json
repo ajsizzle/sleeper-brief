@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T22:32:47.689957-05:00",
+  "generated": "2026-11-30T10:45:10.276252-05:00",
   "season": "2026",
   "week": 12,
   "league": {
@@ -1015,128 +1015,128 @@
   "trending_adds": [
     {
       "player": "Darren Waller (TE, CAR)",
-      "adds": 463680,
+      "adds": 457344,
       "rostered_by": 9
     },
     {
       "player": "Michael Mayer (TE, LV)",
-      "adds": 370998,
+      "adds": 385731,
       "rostered_by": null
     },
     {
       "player": "Chris Rodriguez Jr. (RB, JAX)",
-      "adds": 315477,
+      "adds": 258984,
       "rostered_by": 9
     },
     {
       "player": "Deshaun Watson (QB, CLE)",
-      "adds": 213144,
+      "adds": 177976,
       "rostered_by": 8
     },
     {
-      "player": "DJ Uiagalelei (QB, LAC)",
-      "adds": 178668,
+      "player": "Jerry Jeudy (WR, CLE)",
+      "adds": 177687,
       "rostered_by": null
     },
     {
       "player": "Sam Roush (TE, CHI)",
-      "adds": 152586,
+      "adds": 174125,
       "rostered_by": null
-    },
-    {
-      "player": "Josh Cameron (WR, JAX)",
-      "adds": 151564,
-      "rostered_by": null
-    },
-    {
-      "player": "Jakobi Meyers (WR, JAX)",
-      "adds": 146460,
-      "rostered_by": 2
-    },
-    {
-      "player": "Jerry Jeudy (WR, CLE)",
-      "adds": 142101,
-      "rostered_by": null
-    },
-    {
-      "player": "Brenton Strange (TE, JAX) [Out]",
-      "adds": 105309,
-      "rostered_by": 12
     },
     {
       "player": "Malachi Fields (WR, NYG)",
-      "adds": 104665,
+      "adds": 158005,
       "rostered_by": null
     },
     {
       "player": "Joe Milton (QB, PHI)",
-      "adds": 94036,
+      "adds": 144632,
+      "rostered_by": null
+    },
+    {
+      "player": "DJ Uiagalelei (QB, LAC)",
+      "adds": 122652,
+      "rostered_by": null
+    },
+    {
+      "player": "Jakobi Meyers (WR, JAX)",
+      "adds": 121908,
+      "rostered_by": 2
+    },
+    {
+      "player": "Josh Cameron (WR, JAX)",
+      "adds": 119146,
+      "rostered_by": null
+    },
+    {
+      "player": "Shedeur Sanders (QB, CLE)",
+      "adds": 105760,
+      "rostered_by": null
+    },
+    {
+      "player": "Brenton Strange (TE, JAX) [Out]",
+      "adds": 82917,
+      "rostered_by": 12
+    },
+    {
+      "player": "Andrei Iosivas (WR, CIN)",
+      "adds": 75087,
+      "rostered_by": null
+    },
+    {
+      "player": "Jacory Croskey-Merritt (RB, WAS)",
+      "adds": 74457,
+      "rostered_by": 4
+    },
+    {
+      "player": "AJ Barner (TE, SEA)",
+      "adds": 64230,
       "rostered_by": null
     },
     {
       "player": "Brian Thomas Jr. (WR, JAX)",
-      "adds": 92950,
-      "rostered_by": null
-    },
-    {
-      "player": "New England Patriots (DEF, NE)",
-      "adds": 73101,
-      "rostered_by": 7
-    },
-    {
-      "player": "Andrei Iosivas (WR, CIN)",
-      "adds": 69741,
-      "rostered_by": null
-    },
-    {
-      "player": "Mack Hollins (WR, NE)",
-      "adds": 68094,
-      "rostered_by": 11
-    },
-    {
-      "player": "Jacory Croskey-Merritt (RB, WAS)",
-      "adds": 66402,
-      "rostered_by": 4
-    },
-    {
-      "player": "Geno Smith (QB, NYJ)",
-      "adds": 65568,
-      "rostered_by": null
-    },
-    {
-      "player": "Tai Felton (WR, MIN)",
-      "adds": 63222,
-      "rostered_by": null
-    },
-    {
-      "player": "AJ Barner (TE, SEA)",
-      "adds": 63210,
+      "adds": 63570,
       "rostered_by": null
     },
     {
       "player": "Cade Otton (TE, TB)",
-      "adds": 61782,
+      "adds": 61362,
       "rostered_by": null
     },
     {
       "player": "Hunter Henry (TE, NE)",
-      "adds": 61419,
+      "adds": 60057,
       "rostered_by": 12
     },
     {
-      "player": "Dylan Sampson (RB, CLE)",
-      "adds": 56050,
+      "player": "Mack Hollins (WR, NE)",
+      "adds": 58317,
+      "rostered_by": 11
+    },
+    {
+      "player": "Justice Hill (RB, BAL)",
+      "adds": 57384,
+      "rostered_by": 7
+    },
+    {
+      "player": "Sam Darnold (QB, SEA)",
+      "adds": 56898,
       "rostered_by": null
     },
     {
-      "player": "Dohnte Meyers (WR, CIN)",
-      "adds": 53730,
-      "rostered_by": null
+      "player": "New England Patriots (DEF, NE)",
+      "adds": 56749,
+      "rostered_by": 7
     },
     {
       "player": "Adonai Mitchell (WR, NYJ)",
-      "adds": 53440,
+      "adds": 52392,
       "rostered_by": 8
+    },
+    {
+      "player": "Dylan Sampson (RB, CLE)",
+      "adds": 50400,
+      "rostered_by": null
     }
   ]
 }
