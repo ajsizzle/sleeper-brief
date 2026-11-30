@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Sunday November 29, 2026 04:49 PM ET · Season 2026 · NFL week 12
+Generated Sunday November 29, 2026 10:32 PM ET · Season 2026 · NFL week 12
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -180,13 +180,13 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - DEF: San Francisco 49ers (DEF, SF) · 7.2 projected (Sleeper standard) · DEF16
 ### Best available by projection (on no roster in my league)
 - Geno Smith (QB, NYJ) · 25.0 projected · QB8
-- Sam Darnold (QB, SEA) · 20.2 projected · QB16
+- Sam Darnold (QB, SEA) · 20.2 projected · QB15
 - Matthew Stafford (QB, LAR) · 19.4 projected · QB19 · free agent now
-- Dylan Sampson (RB, CLE) · 7.0 projected · RB36
+- Dylan Sampson (RB, CLE) · 6.9 projected · RB37
 - Corey Kiner (RB, NE) · 6.6 projected · RB39 · free agent now
-- Devin Singletary (RB, NYG) · 6.2 projected · RB41 · free agent now
-- Kaleb Johnson (RB, GB) · 5.7 projected · RB44
-- Mike Washington Jr. (RB, LV) · 5.3 projected · RB47
+- Devin Singletary (RB, NYG) · 6.2 projected · RB40 · free agent now
+- Kaleb Johnson (RB, GB) · 5.7 projected · RB43
+- Mike Washington Jr. (RB, LV) · 5.2 projected · RB46
 - Josh Cameron (WR, JAX) · 6.6 projected · WR30
 - Malik Washington (WR, MIA) [Out] · 6.1 projected · WR35
 - Xavier Hutchinson (WR, HOU) · 5.5 projected · WR39
@@ -202,30 +202,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - New York Jets (DEF, NYJ) · 8.1 projected (Sleeper standard) · DEF10
 
 ## Trending adds across Sleeper, last 24 hours
-- Chris Rodriguez Jr. (RB, JAX) · 337,419 adds · rostered by Team 9
-- Darren Waller (TE, CAR) · 277,434 adds · rostered by Team 9
-- DJ Uiagalelei (QB, LAC) · 213,624 adds · AVAILABLE in my league
-- Michael Mayer (TE, LV) · 212,607 adds · AVAILABLE in my league
-- Deshaun Watson (QB, CLE) · 209,960 adds · rostered by Team 8
-- Josh Cameron (WR, JAX) · 168,508 adds · AVAILABLE in my league
-- Jakobi Meyers (WR, JAX) · 158,532 adds · rostered by Holla
-- Sam Roush (TE, CHI) · 128,394 adds · AVAILABLE in my league
-- Brenton Strange (TE, JAX) [Out] · 117,954 adds · rostered by Young Blood
-- Brian Thomas Jr. (WR, JAX) · 115,880 adds · AVAILABLE in my league
-- New England Patriots (DEF, NE) · 78,918 adds · rostered by Make Miami Great Again
-- Geno Smith (QB, NYJ) · 75,408 adds · AVAILABLE in my league
-- Tai Felton (WR, MIN) · 72,648 adds · AVAILABLE in my league
-- Mack Hollins (WR, NE) · 71,910 adds · on my roster
-- Andrei Iosivas (WR, CIN) · 65,808 adds · AVAILABLE in my league
-- AJ Barner (TE, SEA) · 61,356 adds · AVAILABLE in my league
-- Joe Milton (QB, PHI) · 61,040 adds · AVAILABLE in my league
-- Hunter Henry (TE, NE) · 59,553 adds · rostered by Young Blood
-- Dohnte Meyers (WR, CIN) · 55,836 adds · AVAILABLE in my league
-- Chimere Dike (WR, TEN) · 54,369 adds · AVAILABLE in my league
-- Malachi Fields (WR, NYG) · 52,375 adds · AVAILABLE in my league
-- Samaje Perine (RB, CIN) · 50,892 adds · on my roster
-- Adonai Mitchell (WR, NYJ) · 50,328 adds · rostered by Team 8
-- Jacory Croskey-Merritt (RB, WAS) · 48,924 adds · rostered by Thoroughbred Cheesehead
-- J.J. McCarthy (QB, NYG) · 46,503 adds · on my roster
+- Darren Waller (TE, CAR) · 463,680 adds · rostered by Team 9
+- Michael Mayer (TE, LV) · 370,998 adds · AVAILABLE in my league
+- Chris Rodriguez Jr. (RB, JAX) · 315,477 adds · rostered by Team 9
+- Deshaun Watson (QB, CLE) · 213,144 adds · rostered by Team 8
+- DJ Uiagalelei (QB, LAC) · 178,668 adds · AVAILABLE in my league
+- Sam Roush (TE, CHI) · 152,586 adds · AVAILABLE in my league
+- Josh Cameron (WR, JAX) · 151,564 adds · AVAILABLE in my league
+- Jakobi Meyers (WR, JAX) · 146,460 adds · rostered by Holla
+- Jerry Jeudy (WR, CLE) · 142,101 adds · AVAILABLE in my league
+- Brenton Strange (TE, JAX) [Out] · 105,309 adds · rostered by Young Blood
+- Malachi Fields (WR, NYG) · 104,665 adds · AVAILABLE in my league
+- Joe Milton (QB, PHI) · 94,036 adds · AVAILABLE in my league
+- Brian Thomas Jr. (WR, JAX) · 92,950 adds · AVAILABLE in my league
+- New England Patriots (DEF, NE) · 73,101 adds · rostered by Make Miami Great Again
+- Andrei Iosivas (WR, CIN) · 69,741 adds · AVAILABLE in my league
+- Mack Hollins (WR, NE) · 68,094 adds · on my roster
+- Jacory Croskey-Merritt (RB, WAS) · 66,402 adds · rostered by Thoroughbred Cheesehead
+- Geno Smith (QB, NYJ) · 65,568 adds · AVAILABLE in my league
+- Tai Felton (WR, MIN) · 63,222 adds · AVAILABLE in my league
+- AJ Barner (TE, SEA) · 63,210 adds · AVAILABLE in my league
+- Cade Otton (TE, TB) · 61,782 adds · AVAILABLE in my league
+- Hunter Henry (TE, NE) · 61,419 adds · rostered by Young Blood
+- Dylan Sampson (RB, CLE) · 56,050 adds · AVAILABLE in my league
+- Dohnte Meyers (WR, CIN) · 53,730 adds · AVAILABLE in my league
+- Adonai Mitchell (WR, NYJ) · 53,440 adds · rostered by Team 8
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
