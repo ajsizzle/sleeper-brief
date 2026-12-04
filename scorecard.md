@@ -1,5 +1,5 @@
 # Scorecard: season to date
-Updated Friday December 04, 2026 01:06 AM ET. Rebuilt from Sleeper every run.
+Updated Friday December 04, 2026 10:03 AM ET. Rebuilt from Sleeper every run.
 
 Record 6-6 · 1275.5 pts scored · 1414.6 optimal · lineup efficiency 90.2% · avg left on bench 11.6 · waiver claims won 19/28 · FAAB spent $200 · trades 2
 
