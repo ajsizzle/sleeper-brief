@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T00:15:35.197899-05:00",
+  "generated": "2026-12-04T01:06:04.088942-05:00",
   "season": "2026",
   "week": 13,
   "league": {
@@ -32,20 +32,20 @@
     "starters": [
       "Sam Darnold (QB, SEA)",
       "Kenneth Walker III (RB, KC)",
-      "Samaje Perine (RB, CIN)",
-      "Mike Evans (WR, SF) [Questionable]",
+      "Saquon Barkley (RB, PHI) [Questionable]",
+      "Rashee Rice (WR, KC)",
       "Rome Odunze (WR, CHI)",
       "George Kittle (TE, SF)",
-      "Emmett Johnson (RB, KC)",
+      "Mike Evans (WR, SF) [Questionable]",
       "Jake Bates (K, DET)",
       "Houston Texans (DEF, HOU)"
     ],
     "bench": [
-      "Rashee Rice (WR, KC)",
       "J.J. McCarthy (QB, NYG)",
       "Omar Cooper Jr. (WR, NYJ) [Out]",
+      "Emmett Johnson (RB, KC)",
+      "Samaje Perine (RB, CIN)",
       "Mack Hollins (WR, NE) [Questionable]",
-      "Saquon Barkley (RB, PHI) [Questionable]",
       "Chase Brown (RB, CIN)"
     ],
     "ir": [
@@ -130,8 +130,8 @@
       "waiver_position": 5,
       "faab_used": 42,
       "starters": [
-        "Joe Burrow (QB, CIN) [Questionable]",
-        "James Cook III (RB, BUF)",
+        "Joe Burrow (QB, CIN)",
+        "James Cook III (RB, BUF) [Questionable]",
         "Bucky Irving (RB, TB)",
         "Amon-Ra St. Brown (WR, DET)",
         "Christian Watson (WR, GB) [Questionable]",
@@ -162,23 +162,23 @@
       "waiver_position": 3,
       "faab_used": 0,
       "starters": [
-        "Baker Mayfield (QB, TB)",
-        "Justice Hill (RB, BAL)",
-        "Kimani Vidal (RB, LAC) [Doubtful]",
+        "Michael Penix Jr. (QB, ATL)",
+        "Bhayshul Tuten (RB, JAX) [Questionable]",
+        "Josh Jacobs (RB, GB) [Questionable]",
         "Nico Collins (WR, HOU)",
-        "DK Metcalf (WR, PIT)",
-        "Brock Bowers (TE, LV) [Out]",
+        "DK Metcalf (WR, PIT) [Questionable]",
+        "AJ Barner (TE, SEA)",
         "Luther Burden III (WR, CHI)",
-        "Drew Stevens (K, WAS)",
-        "New England Patriots (DEF, NE)"
+        "Brandon McManus (K, LAR)",
+        "Green Bay Packers (DEF, GB)"
       ],
       "bench": [
-        "Emanuel Wilson (RB, SEA)",
         "MarShawn Lloyd (RB, GB)",
-        "Bhayshul Tuten (RB, JAX) [Questionable]",
+        "Brock Bowers (TE, LV) [Out]",
+        "Kimani Vidal (RB, LAC) [Doubtful]",
         "Jordyn Tyson (WR, NO)",
-        "Josh Jacobs (RB, GB) [Questionable]",
-        "Juwan Johnson (TE, NO) [Questionable]"
+        "Justice Hill (RB, BAL)",
+        "Sean Tucker (RB, TB)"
       ],
       "ir": [
         "Brian Robinson Jr. (RB, ATL) [IR]"
@@ -264,20 +264,20 @@
       "starters": [
         "Sam Darnold (QB, SEA)",
         "Kenneth Walker III (RB, KC)",
-        "Samaje Perine (RB, CIN)",
-        "Mike Evans (WR, SF) [Questionable]",
+        "Saquon Barkley (RB, PHI) [Questionable]",
+        "Rashee Rice (WR, KC)",
         "Rome Odunze (WR, CHI)",
         "George Kittle (TE, SF)",
-        "Emmett Johnson (RB, KC)",
+        "Mike Evans (WR, SF) [Questionable]",
         "Jake Bates (K, DET)",
         "Houston Texans (DEF, HOU)"
       ],
       "bench": [
-        "Rashee Rice (WR, KC)",
         "J.J. McCarthy (QB, NYG)",
         "Omar Cooper Jr. (WR, NYJ) [Out]",
+        "Emmett Johnson (RB, KC)",
+        "Samaje Perine (RB, CIN)",
         "Mack Hollins (WR, NE) [Questionable]",
-        "Saquon Barkley (RB, PHI) [Questionable]",
         "Chase Brown (RB, CIN)"
       ],
       "ir": [
@@ -308,14 +308,14 @@
       ],
       "bench": [
         "Tre Tucker (WR, LV)",
+        "Jonathon Brooks (RB, CAR)",
         "Devaughn Vele (WR, NO)",
         "Woody Marks (RB, HOU)",
         "Jared Goff (QB, DET)",
-        "Kenny Gainwell (RB, TB) [IR]",
         "Los Angeles Rams (DEF, LAR)"
       ],
       "ir": [
-        "Jonathon Brooks (RB, CAR)"
+        "Kenny Gainwell (RB, TB) [IR]"
       ]
     },
     {
@@ -336,17 +336,17 @@
         "Tee Higgins (WR, CIN) [Questionable]",
         "Drake London (WR, ATL)",
         "Mike Gesicki (TE, CIN)",
-        "Adonai Mitchell (WR, NYJ)",
+        "T.J. Hockenson (TE, MIN)",
         "Tyler Bass (K, BUF)",
         "Minnesota Vikings (DEF, MIN)"
       ],
       "bench": [
         "Michael Wilson (WR, ARI) [IR]",
+        "Adonai Mitchell (WR, NYJ)",
+        "Dylan Sampson (RB, CLE)",
         "Elic Ayomanor (WR, TEN)",
         "Kyle Monangai (RB, CHI)",
-        "Deshaun Watson (QB, CLE) [IR]",
-        "Dalton Schultz (TE, HOU)",
-        "T.J. Hockenson (TE, MIN)"
+        "Dalton Schultz (TE, HOU)"
       ],
       "ir": []
     },
@@ -374,7 +374,7 @@
       ],
       "bench": [
         "Cam Skattebo (RB, NYG) [Questionable]",
-        "Ollie Gordon II (RB, MIA) [Questionable]",
+        "Ollie Gordon II (RB, MIA)",
         "Colston Loveland (TE, CHI) [Out]",
         "Breece Hall (RB, NYJ)",
         "Zay Flowers (WR, BAL)",
@@ -407,7 +407,7 @@
       "bench": [
         "Bo Nix (QB, DEN)",
         "Tyler Warren (TE, IND)",
-        "Jadarian Price (RB, SEA)",
+        "Jadarian Price (RB, SEA) [Questionable]",
         "Chris Godwin Jr. (WR, TB)",
         "Austin Ekeler (RB, WAS) [Questionable]",
         "Zonovan Knight (RB, ARI) [Doubtful]"
@@ -442,8 +442,8 @@
         "Ashton Jeanty (RB, LV)",
         "Makai Lemon (WR, PHI)",
         "Denzel Boston (WR, CLE) [Questionable]",
-        "Matthew Stafford (QB, LAR)",
-        "Pat Freiermuth (TE, PIT)",
+        "Matthew Stafford (QB, LAR) [Questionable]",
+        "Pat Freiermuth (TE, PIT) [Questionable]",
         "Cleveland Browns (DEF, CLE)"
       ],
       "ir": []
@@ -483,23 +483,71 @@
     }
   ],
   "transactions": [
+    "Week 13 \u00b7 free_agent \u00b7 complete \u00b7 Thu Dec 03 09:05 PM \u00b7 Team 8 \u00b7 added: Dylan Sampson (RB, CLE) to Team 8 \u00b7 dropped: Deshaun Watson (QB, CLE) [IR] from Team 8",
+    "Week 13 \u00b7 free_agent \u00b7 complete \u00b7 Thu Dec 03 06:29 PM \u00b7 Make Miami Great Again \u00b7 added: Green Bay Packers (DEF, GB) to Make Miami Great Again \u00b7 dropped: New England Patriots (DEF, NE) from Make Miami Great Again",
+    "Week 13 \u00b7 free_agent \u00b7 complete \u00b7 Thu Dec 03 06:29 PM \u00b7 Make Miami Great Again \u00b7 added: Michael Penix Jr. (QB, ATL) to Make Miami Great Again \u00b7 dropped: Baker Mayfield (QB, TB) from Make Miami Great Again",
+    "Week 13 \u00b7 free_agent \u00b7 complete \u00b7 Thu Dec 03 06:28 PM \u00b7 Make Miami Great Again \u00b7 added: Brandon McManus (K, LAR) to Make Miami Great Again \u00b7 dropped: Drew Stevens (K, WAS) from Make Miami Great Again",
+    "Week 13 \u00b7 free_agent \u00b7 complete \u00b7 Thu Dec 03 06:27 PM \u00b7 Make Miami Great Again \u00b7 added: AJ Barner (TE, SEA) to Make Miami Great Again \u00b7 dropped: Juwan Johnson (TE, NO) [Questionable] from Make Miami Great Again",
+    "Week 13 \u00b7 free_agent \u00b7 complete \u00b7 Thu Dec 03 06:27 PM \u00b7 Make Miami Great Again \u00b7 added: Sean Tucker (RB, TB) to Make Miami Great Again \u00b7 dropped: Emanuel Wilson (RB, SEA) from Make Miami Great Again",
     "Week 13 \u00b7 free_agent \u00b7 complete \u00b7 Wed Dec 02 05:31 PM \u00b7 THE ACE OF SPADES \u00b7 added: Sam Darnold (QB, SEA) to THE ACE OF SPADES \u00b7 dropped: Drake Maye (QB, NE) [Out] from THE ACE OF SPADES",
     "Week 13 \u00b7 free_agent \u00b7 complete \u00b7 Wed Dec 02 05:04 AM \u00b7 Drunk To Taste This CHX \u00b7 added: Will Shipley (RB, PHI) [Questionable] to Drunk To Taste This CHX \u00b7 dropped: Antonio Williams (WR, WAS) [Out] from Drunk To Taste This CHX",
     "Week 12 \u00b7 waiver \u00b7 complete \u00b7 Tue Dec 01 08:27 PM \u00b7 Young Blood \u00b7 added: Sam Roush (TE, CHI) to Young Blood \u00b7 dropped: Brenton Strange (TE, JAX) [Questionable] from Young Blood \u00b7 bid $12 \u00b7 note: Your waiver claim was processed successfully!",
-    "Week 12 \u00b7 waiver \u00b7 complete \u00b7 Tue Dec 01 07:33 PM \u00b7 Whiskey Sippin Kings \u00b7 added: Matthew Stafford (QB, LAR) to Whiskey Sippin Kings \u00b7 bid $20 \u00b7 note: Your waiver claim was processed successfully!",
+    "Week 12 \u00b7 waiver \u00b7 complete \u00b7 Tue Dec 01 07:33 PM \u00b7 Whiskey Sippin Kings \u00b7 added: Matthew Stafford (QB, LAR) [Questionable] to Whiskey Sippin Kings \u00b7 bid $20 \u00b7 note: Your waiver claim was processed successfully!",
     "Week 12 \u00b7 free_agent \u00b7 complete \u00b7 Tue Dec 01 07:33 PM \u00b7 Whiskey Sippin Kings \u00b7 dropped: Tyler Shough (QB, NO) [Out] from Whiskey Sippin Kings",
     "Week 12 \u00b7 waiver \u00b7 complete \u00b7 Tue Dec 01 09:58 AM \u00b7 FuelTheJET \u00b7 added: Malachi Fields (WR, NYG) to FuelTheJET \u00b7 dropped: Ryan Flournoy (WR, DAL) from FuelTheJET \u00b7 bid $30 \u00b7 note: Your waiver claim was processed successfully!",
     "Week 12 \u00b7 free_agent \u00b7 complete \u00b7 Sun Nov 29 09:43 AM \u00b7 THE ACE OF SPADES \u00b7 added: Mack Hollins (WR, NE) [Questionable] to THE ACE OF SPADES",
     "Week 12 \u00b7 free_agent \u00b7 complete \u00b7 Sun Nov 29 09:22 AM \u00b7 Make Miami Great Again \u00b7 added: New England Patriots (DEF, NE) to Make Miami Great Again \u00b7 dropped: Carolina Panthers (DEF, CAR) from Make Miami Great Again",
     "Week 12 \u00b7 free_agent \u00b7 complete \u00b7 Sun Nov 29 09:20 AM \u00b7 Make Miami Great Again \u00b7 added: Kimani Vidal (RB, LAC) [Doubtful] to Make Miami Great Again \u00b7 dropped: Justin Herbert (QB, LAC) [Questionable] from Make Miami Great Again",
     "Week 12 \u00b7 free_agent \u00b7 complete \u00b7 Wed Nov 25 06:51 PM \u00b7 Thoroughbred Cheesehead \u00b7 added: Tyler Higbee (TE, LAR) to Thoroughbred Cheesehead \u00b7 dropped: Corey Kiner (RB, NE) from Thoroughbred Cheesehead",
-    "Week 12 \u00b7 free_agent \u00b7 complete \u00b7 Wed Nov 25 06:50 PM \u00b7 Thoroughbred Cheesehead \u00b7 dropped: J.K. Dobbins (RB, DEN) from Thoroughbred Cheesehead",
+    "Week 12 \u00b7 free_agent \u00b7 complete \u00b7 Wed Nov 25 06:50 PM \u00b7 Thoroughbred Cheesehead \u00b7 dropped: J.K. Dobbins (RB, FA) from Thoroughbred Cheesehead",
     "Week 12 \u00b7 free_agent \u00b7 complete \u00b7 Wed Nov 25 02:12 PM \u00b7 Springfield Atoms \u00b7 added: Khalil Shakir (WR, BUF) to Springfield Atoms \u00b7 dropped: Rachaad White (RB, WAS) from Springfield Atoms",
     "Week 12 \u00b7 free_agent \u00b7 complete \u00b7 Wed Nov 25 01:45 PM \u00b7 FuelTheJET \u00b7 dropped: Terrance Ferguson (TE, LAR) [IR] from FuelTheJET",
     "Week 12 \u00b7 free_agent \u00b7 complete \u00b7 Wed Nov 25 10:03 AM \u00b7 Holla \u00b7 added: Ka'imi Fairbairn (K, HOU) to Holla \u00b7 dropped: Spencer Shrader (K, IND) from Holla",
     "Week 12 \u00b7 free_agent \u00b7 complete \u00b7 Wed Nov 25 05:10 AM \u00b7 Drunk To Taste This CHX \u00b7 added: Antonio Williams (WR, WAS) [Out] to Drunk To Taste This CHX \u00b7 dropped: Quentin Johnston (WR, LAC) from Drunk To Taste This CHX"
   ],
   "dropped_unrostered": [
+    {
+      "player": "Deshaun Watson (QB, CLE) [IR]",
+      "dropped_by": "Team 8",
+      "dropped_at": "2026-12-03T21:05:45.359000-05:00",
+      "on_waivers_until": "2026-12-05T21:05:45.359000-05:00",
+      "waiver_status": "on waivers until Sat Dec 5, 9:05 PM ET"
+    },
+    {
+      "player": "New England Patriots (DEF, NE)",
+      "dropped_by": "Make Miami Great Again",
+      "dropped_at": "2026-12-03T18:29:29.912000-05:00",
+      "on_waivers_until": "2026-12-05T18:29:29.912000-05:00",
+      "waiver_status": "on waivers until Sat Dec 5, 6:29 PM ET"
+    },
+    {
+      "player": "Baker Mayfield (QB, TB)",
+      "dropped_by": "Make Miami Great Again",
+      "dropped_at": "2026-12-03T18:29:09.817000-05:00",
+      "on_waivers_until": "2026-12-05T18:29:09.817000-05:00",
+      "waiver_status": "on waivers until Sat Dec 5, 6:29 PM ET"
+    },
+    {
+      "player": "Drew Stevens (K, WAS)",
+      "dropped_by": "Make Miami Great Again",
+      "dropped_at": "2026-12-03T18:28:14.452000-05:00",
+      "on_waivers_until": "2026-12-05T18:28:14.452000-05:00",
+      "waiver_status": "on waivers until Sat Dec 5, 6:28 PM ET"
+    },
+    {
+      "player": "Juwan Johnson (TE, NO) [Questionable]",
+      "dropped_by": "Make Miami Great Again",
+      "dropped_at": "2026-12-03T18:27:55.289000-05:00",
+      "on_waivers_until": "2026-12-05T18:27:55.289000-05:00",
+      "waiver_status": "on waivers until Sat Dec 5, 6:27 PM ET"
+    },
+    {
+      "player": "Emanuel Wilson (RB, SEA)",
+      "dropped_by": "Make Miami Great Again",
+      "dropped_at": "2026-12-03T18:27:19.500000-05:00",
+      "on_waivers_until": "2026-12-05T18:27:19.500000-05:00",
+      "waiver_status": "on waivers until Sat Dec 5, 6:27 PM ET"
+    },
     {
       "player": "Drake Maye (QB, NE) [Out]",
       "dropped_by": "THE ACE OF SPADES",
@@ -532,8 +580,8 @@
       "player": "Tyler Shough (QB, NO) [Out]",
       "dropped_by": "Whiskey Sippin Kings",
       "dropped_at": "2026-12-01T19:33:03.701000-05:00",
-      "on_waivers_until": "2026-12-03T19:33:03.701000-05:00",
-      "waiver_status": "on waivers until Thu Dec 3, 7:33 PM ET"
+      "on_waivers_until": null,
+      "waiver_status": "free agent now"
     },
     {
       "player": "Carolina Panthers (DEF, CAR)",
@@ -557,7 +605,7 @@
       "waiver_status": "free agent now"
     },
     {
-      "player": "J.K. Dobbins (RB, DEN)",
+      "player": "J.K. Dobbins (RB, FA)",
       "dropped_by": "Thoroughbred Cheesehead",
       "dropped_at": "2026-11-25T18:50:18.394000-05:00",
       "on_waivers_until": null,
@@ -600,57 +648,57 @@
       {
         "player": "Sam Darnold (QB, SEA)",
         "slot": "QB",
-        "points": 27.1,
-        "rank": "QB2",
+        "points": 26.9,
+        "rank": "QB3",
         "scoring": "league"
       },
       {
         "player": "Kenneth Walker III (RB, KC)",
         "slot": "RB",
-        "points": 14.4,
+        "points": 14.3,
         "rank": "RB7",
         "scoring": "league"
       },
       {
-        "player": "Samaje Perine (RB, CIN)",
+        "player": "Saquon Barkley (RB, PHI) [Questionable]",
         "slot": "RB",
-        "points": 6.9,
-        "rank": "RB33",
+        "points": 9.3,
+        "rank": "RB25",
         "scoring": "league"
       },
       {
-        "player": "Mike Evans (WR, SF) [Questionable]",
+        "player": "Rashee Rice (WR, KC)",
         "slot": "WR",
-        "points": 11.1,
-        "rank": "WR8",
+        "points": 8.6,
+        "rank": "WR20",
         "scoring": "league"
       },
       {
         "player": "Rome Odunze (WR, CHI)",
         "slot": "WR",
-        "points": 8.7,
-        "rank": "WR19",
+        "points": 8.5,
+        "rank": "WR23",
         "scoring": "league"
       },
       {
         "player": "George Kittle (TE, SF)",
         "slot": "TE",
-        "points": 8.7,
+        "points": 8.6,
         "rank": "TE2",
         "scoring": "league"
       },
       {
-        "player": "Emmett Johnson (RB, KC)",
+        "player": "Mike Evans (WR, SF) [Questionable]",
         "slot": "FLEX",
-        "points": 5.8,
-        "rank": "RB39",
+        "points": 11.0,
+        "rank": "WR8",
         "scoring": "league"
       },
       {
         "player": "Jake Bates (K, DET)",
         "slot": "K",
         "points": 8.4,
-        "rank": "K6",
+        "rank": "K5",
         "scoring": "std"
       },
       {
@@ -661,17 +709,10 @@
         "scoring": "std"
       },
       {
-        "player": "Rashee Rice (WR, KC)",
-        "slot": "BN",
-        "points": 8.6,
-        "rank": "WR21",
-        "scoring": "league"
-      },
-      {
         "player": "J.J. McCarthy (QB, NYG)",
         "slot": "BN",
-        "points": 18.8,
-        "rank": "QB19",
+        "points": 18.7,
+        "rank": "QB20",
         "scoring": "league"
       },
       {
@@ -681,23 +722,30 @@
         "rank": null
       },
       {
+        "player": "Emmett Johnson (RB, KC)",
+        "slot": "BN",
+        "points": 5.8,
+        "rank": "RB39",
+        "scoring": "league"
+      },
+      {
+        "player": "Samaje Perine (RB, CIN)",
+        "slot": "BN",
+        "points": 7.1,
+        "rank": "RB33",
+        "scoring": "league"
+      },
+      {
         "player": "Mack Hollins (WR, NE) [Questionable]",
         "slot": "BN",
         "points": null,
         "rank": null
       },
       {
-        "player": "Saquon Barkley (RB, PHI) [Questionable]",
-        "slot": "BN",
-        "points": 9.3,
-        "rank": "RB25",
-        "scoring": "league"
-      },
-      {
         "player": "Chase Brown (RB, CIN)",
         "slot": "BN",
-        "points": 8.6,
-        "rank": "RB27",
+        "points": 8.8,
+        "rank": "RB26",
         "scoring": "league"
       }
     ],
@@ -705,14 +753,14 @@
       {
         "player": "Brock Purdy (QB, SF) [Questionable]",
         "slot": "QB",
-        "points": 26.2,
+        "points": 26.0,
         "rank": "QB6",
         "scoring": "league"
       },
       {
         "player": "Chris Rodriguez Jr. (RB, JAX)",
         "slot": "RB",
-        "points": 6.3,
+        "points": 6.2,
         "rank": "RB36",
         "scoring": "league"
       },
@@ -720,7 +768,7 @@
         "player": "Tyler Allgeier (RB, ARI)",
         "slot": "RB",
         "points": 10.9,
-        "rank": "RB17",
+        "rank": "RB16",
         "scoring": "league"
       },
       {
@@ -733,8 +781,8 @@
       {
         "player": "DJ Moore (WR, BUF)",
         "slot": "WR",
-        "points": 8.8,
-        "rank": "WR18",
+        "points": 8.9,
+        "rank": "WR16",
         "scoring": "league"
       },
       {
@@ -747,15 +795,15 @@
       {
         "player": "Alvin Kamara (RB, NO)",
         "slot": "FLEX",
-        "points": 2.8,
-        "rank": "RB53",
+        "points": 2.9,
+        "rank": "RB52",
         "scoring": "league"
       },
       {
         "player": "Cairo Santos (K, CHI)",
         "slot": "K",
-        "points": 7.5,
-        "rank": "K20",
+        "points": 7.4,
+        "rank": "K21",
         "scoring": "std"
       },
       {
@@ -769,47 +817,34 @@
     "best_available": {
       "QB": [
         {
-          "player": "Michael Penix Jr. (QB, ATL)",
-          "slot": null,
-          "points": 23.2,
-          "rank": "QB12",
-          "scoring": "league"
-        },
-        {
           "player": "Joe Milton (QB, PHI)",
           "slot": null,
           "points": 20.6,
-          "rank": "QB17",
+          "rank": "QB16",
           "scoring": "league"
+        },
+        {
+          "player": "Baker Mayfield (QB, TB)",
+          "slot": null,
+          "points": 20.4,
+          "rank": "QB18",
+          "scoring": "league",
+          "waiver_status": "on waivers until Sat Dec 5, 6:29 PM ET"
         },
         {
           "player": "Shedeur Sanders (QB, CLE)",
           "slot": null,
-          "points": 17.5,
+          "points": 17.2,
           "rank": "QB22",
           "scoring": "league"
         }
       ],
       "RB": [
         {
-          "player": "Dylan Sampson (RB, CLE)",
-          "slot": null,
-          "points": 6.4,
-          "rank": "RB35",
-          "scoring": "league"
-        },
-        {
           "player": "Tyrone Tracy Jr. (RB, NYG) [IR]",
           "slot": null,
           "points": 5.7,
           "rank": "RB41",
-          "scoring": "league"
-        },
-        {
-          "player": "Sean Tucker (RB, TB)",
-          "slot": null,
-          "points": 5.4,
-          "rank": "RB43",
           "scoring": "league"
         },
         {
@@ -826,28 +861,36 @@
           "rank": "RB46",
           "scoring": "league",
           "waiver_status": "free agent now"
+        },
+        {
+          "player": "Rachaad White (RB, WAS)",
+          "slot": null,
+          "points": 3.8,
+          "rank": "RB48",
+          "scoring": "league",
+          "waiver_status": "free agent now"
+        },
+        {
+          "player": "Keaton Mitchell (RB, LAC) [Questionable]",
+          "slot": null,
+          "points": 3.5,
+          "rank": "RB49",
+          "scoring": "league"
         }
       ],
       "WR": [
         {
           "player": "Chimere Dike (WR, TEN) [Questionable]",
           "slot": null,
-          "points": 6.7,
-          "rank": "WR29",
+          "points": 6.6,
+          "rank": "WR30",
           "scoring": "league"
         },
         {
           "player": "Josh Cameron (WR, JAX)",
           "slot": null,
-          "points": 6.3,
-          "rank": "WR31",
-          "scoring": "league"
-        },
-        {
-          "player": "Treylon Burks (WR, WAS) [Questionable]",
-          "slot": null,
-          "points": 5.9,
-          "rank": "WR35",
+          "points": 6.1,
+          "rank": "WR32",
           "scoring": "league"
         },
         {
@@ -855,6 +898,13 @@
           "slot": null,
           "points": 5.8,
           "rank": "WR37",
+          "scoring": "league"
+        },
+        {
+          "player": "Treylon Burks (WR, WAS) [Questionable]",
+          "slot": null,
+          "points": 5.8,
+          "rank": "WR38",
           "scoring": "league"
         },
         {
@@ -869,62 +919,64 @@
         {
           "player": "Chig Okonkwo (TE, WAS)",
           "slot": null,
-          "points": 6.1,
+          "points": 6.0,
           "rank": "TE10",
-          "scoring": "league"
-        },
-        {
-          "player": "AJ Barner (TE, SEA)",
-          "slot": null,
-          "points": 5.4,
-          "rank": "TE12",
           "scoring": "league"
         },
         {
           "player": "Brenton Strange (TE, JAX) [Questionable]",
           "slot": null,
-          "points": 5.2,
-          "rank": "TE13",
+          "points": 5.0,
+          "rank": "TE14",
           "scoring": "league",
           "waiver_status": "on waivers until Fri Dec 4, 3:09 AM ET"
+        },
+        {
+          "player": "Juwan Johnson (TE, NO) [Questionable]",
+          "slot": null,
+          "points": 4.6,
+          "rank": "TE17",
+          "scoring": "league",
+          "waiver_status": "on waivers until Sat Dec 5, 6:27 PM ET"
         }
       ],
       "K": [
         {
-          "player": "Trey Smack (K, GB)",
+          "player": "Drew Stevens (K, WAS)",
           "slot": null,
-          "points": 8.3,
-          "rank": "K7",
-          "scoring": "std"
+          "points": 8.4,
+          "rank": "K6",
+          "scoring": "std",
+          "waiver_status": "on waivers until Sat Dec 5, 6:28 PM ET"
         },
         {
-          "player": "Justin Tucker (K, KC)",
+          "player": "Trey Smack (K, GB)",
           "slot": null,
           "points": 8.2,
-          "rank": "K11",
+          "rank": "K9",
           "scoring": "std"
         }
       ],
       "DEF": [
         {
-          "player": "Green Bay Packers (DEF, GB)",
+          "player": "Philadelphia Eagles (DEF, PHI)",
           "slot": null,
           "points": 8.3,
           "rank": "DEF6",
           "scoring": "std"
         },
         {
-          "player": "Philadelphia Eagles (DEF, PHI)",
-          "slot": null,
-          "points": 8.3,
-          "rank": "DEF7",
-          "scoring": "std"
-        },
-        {
           "player": "Washington Commanders (DEF, WAS)",
           "slot": null,
           "points": 7.4,
-          "rank": "DEF11",
+          "rank": "DEF10",
+          "scoring": "std"
+        },
+        {
+          "player": "Arizona Cardinals (DEF, ARI)",
+          "slot": null,
+          "points": 6.4,
+          "rank": "DEF16",
           "scoring": "std"
         }
       ]
@@ -932,129 +984,129 @@
   },
   "trending_adds": [
     {
+      "player": "Sean Tucker (RB, TB)",
+      "adds": 852606,
+      "rostered_by": 7
+    },
+    {
+      "player": "Brandon McManus (K, LAR)",
+      "adds": 367936,
+      "rostered_by": 7
+    },
+    {
       "player": "Sam Roush (TE, CHI)",
-      "adds": 1130024,
+      "adds": 344008,
       "rostered_by": 12
     },
     {
-      "player": "Spencer Rattler (QB, NO)",
-      "adds": 591912,
+      "player": "AJ Barner (TE, SEA)",
+      "adds": 247896,
+      "rostered_by": 7
+    },
+    {
+      "player": "Justin Tucker (K, KC)",
+      "adds": 213744,
       "rostered_by": null
     },
     {
       "player": "Malachi Fields (WR, NYG)",
-      "adds": 584225,
+      "adds": 200290,
       "rostered_by": 6
     },
     {
-      "player": "Brandon McManus (K, LAR)",
-      "adds": 498240,
-      "rostered_by": null
-    },
-    {
-      "player": "Chimere Dike (WR, TEN) [Questionable]",
-      "adds": 480465,
-      "rostered_by": null
-    },
-    {
-      "player": "Shedeur Sanders (QB, CLE)",
-      "adds": 365960,
-      "rostered_by": null
-    },
-    {
-      "player": "AJ Barner (TE, SEA)",
-      "adds": 357132,
-      "rostered_by": null
-    },
-    {
-      "player": "Joe Milton (QB, PHI)",
-      "adds": 347848,
-      "rostered_by": null
-    },
-    {
-      "player": "Jerry Jeudy (WR, CLE) [Questionable]",
-      "adds": 341784,
-      "rostered_by": null
-    },
-    {
-      "player": "Justin Tucker (K, KC)",
-      "adds": 326190,
-      "rostered_by": null
-    },
-    {
       "player": "Konata Mumpfield (WR, LAR)",
-      "adds": 300510,
+      "adds": 192582,
       "rostered_by": 3
     },
     {
-      "player": "Tampa Bay Buccaneers (DEF, TB)",
-      "adds": 299445,
-      "rostered_by": 1
-    },
-    {
-      "player": "Kyle Pitts Sr. (TE, ATL)",
-      "adds": 269787,
-      "rostered_by": 10
-    },
-    {
-      "player": "Sean Tucker (RB, TB)",
-      "adds": 263502,
-      "rostered_by": null
-    },
-    {
-      "player": "Sam Darnold (QB, SEA)",
-      "adds": 243243,
-      "rostered_by": 11
-    },
-    {
-      "player": "Treylon Burks (WR, WAS) [Questionable]",
-      "adds": 233450,
+      "player": "Chimere Dike (WR, TEN) [Questionable]",
+      "adds": 173781,
       "rostered_by": null
     },
     {
       "player": "Detroit Lions (DEF, DET)",
-      "adds": 216783,
+      "adds": 173502,
       "rostered_by": 3
     },
     {
-      "player": "Jacory Croskey-Merritt (RB, WAS)",
-      "adds": 213192,
+      "player": "Tampa Bay Buccaneers (DEF, TB)",
+      "adds": 159380,
+      "rostered_by": 1
+    },
+    {
+      "player": "Kyle Pitts Sr. (TE, ATL)",
+      "adds": 153916,
+      "rostered_by": 10
+    },
+    {
+      "player": "Joe Milton (QB, PHI)",
+      "adds": 141372,
+      "rostered_by": null
+    },
+    {
+      "player": "Cooper Kupp (WR, SEA) [Questionable]",
+      "adds": 137790,
+      "rostered_by": null
+    },
+    {
+      "player": "Washington Commanders (DEF, WAS)",
+      "adds": 132524,
+      "rostered_by": null
+    },
+    {
+      "player": "Treylon Burks (WR, WAS) [Questionable]",
+      "adds": 130242,
+      "rostered_by": null
+    },
+    {
+      "player": "Tyler Higbee (TE, LAR)",
+      "adds": 126351,
       "rostered_by": 4
     },
     {
-      "player": "Cooper Kupp (WR, SEA)",
-      "adds": 205158,
+      "player": "Spencer Rattler (QB, NO)",
+      "adds": 126128,
+      "rostered_by": null
+    },
+    {
+      "player": "Chase McLaughlin (K, TB)",
+      "adds": 125376,
+      "rostered_by": 10
+    },
+    {
+      "player": "Trey Smack (K, GB)",
+      "adds": 115532,
+      "rostered_by": null
+    },
+    {
+      "player": "Shedeur Sanders (QB, CLE)",
+      "adds": 115240,
       "rostered_by": null
     },
     {
       "player": "Devaughn Vele (WR, NO)",
-      "adds": 180047,
+      "adds": 113659,
       "rostered_by": 5
     },
     {
-      "player": "Will Shipley (RB, PHI) [Questionable]",
-      "adds": 174524,
-      "rostered_by": 3
+      "player": "Jacory Croskey-Merritt (RB, WAS)",
+      "adds": 106704,
+      "rostered_by": 4
     },
     {
-      "player": "Jordan Addison (WR, MIN) [Questionable]",
-      "adds": 168696,
+      "player": "Sam Darnold (QB, SEA)",
+      "adds": 106413,
+      "rostered_by": 11
+    },
+    {
+      "player": "RJ Harvey (RB, DEN) [IR]",
+      "adds": 94416,
+      "rostered_by": 9
+    },
+    {
+      "player": "Jerry Jeudy (WR, CLE) [Questionable]",
+      "adds": 94140,
       "rostered_by": null
-    },
-    {
-      "player": "Josh Cameron (WR, JAX)",
-      "adds": 155646,
-      "rostered_by": null
-    },
-    {
-      "player": "Simi Fehoko (WR, ARI)",
-      "adds": 154184,
-      "rostered_by": null
-    },
-    {
-      "player": "Drew Stevens (K, WAS)",
-      "adds": 147050,
-      "rostered_by": 7
     }
   ]
 }
