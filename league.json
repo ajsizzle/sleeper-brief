@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T17:36:53.591013-05:00",
+  "generated": "2026-12-04T23:29:24.715664-05:00",
   "season": "2026",
   "week": 13,
   "league": {
@@ -656,8 +656,8 @@
       {
         "player": "Sam Darnold (QB, SEA)",
         "slot": "QB",
-        "points": 26.7,
-        "rank": "QB3",
+        "points": 26.5,
+        "rank": "QB4",
         "scoring": "league"
       },
       {
@@ -678,7 +678,7 @@
         "player": "Rashee Rice (WR, KC)",
         "slot": "WR",
         "points": 8.6,
-        "rank": "WR18",
+        "rank": "WR17",
         "scoring": "league"
       },
       {
@@ -691,14 +691,14 @@
       {
         "player": "George Kittle (TE, SF)",
         "slot": "TE",
-        "points": 9.3,
+        "points": 9.1,
         "rank": "TE1",
         "scoring": "league"
       },
       {
         "player": "Mike Evans (WR, SF) [Questionable]",
         "slot": "FLEX",
-        "points": 12.2,
+        "points": 12.0,
         "rank": "WR4",
         "scoring": "league"
       },
@@ -712,14 +712,14 @@
       {
         "player": "Houston Texans (DEF, HOU)",
         "slot": "DEF",
-        "points": 7.7,
+        "points": 7.6,
         "rank": "DEF9",
         "scoring": "std"
       },
       {
         "player": "J.J. McCarthy (QB, NYG)",
         "slot": "BN",
-        "points": 20.3,
+        "points": 20.0,
         "rank": "QB18",
         "scoring": "league"
       },
@@ -752,7 +752,7 @@
       {
         "player": "Chase Brown (RB, CIN)",
         "slot": "BN",
-        "points": 8.6,
+        "points": 8.5,
         "rank": "RB27",
         "scoring": "league"
       }
@@ -761,28 +761,28 @@
       {
         "player": "Brock Purdy (QB, SF) [Questionable]",
         "slot": "QB",
-        "points": 26.6,
-        "rank": "QB5",
+        "points": 25.9,
+        "rank": "QB6",
         "scoring": "league"
       },
       {
         "player": "Chris Rodriguez Jr. (RB, JAX)",
         "slot": "RB",
-        "points": 11.9,
+        "points": 11.7,
         "rank": "RB13",
         "scoring": "league"
       },
       {
         "player": "Tyler Allgeier (RB, ARI)",
         "slot": "RB",
-        "points": 10.6,
+        "points": 10.7,
         "rank": "RB17",
         "scoring": "league"
       },
       {
         "player": "Jaylen Waddle (WR, DEN)",
         "slot": "WR",
-        "points": 7.9,
+        "points": 7.8,
         "rank": "WR24",
         "scoring": "league"
       },
@@ -810,8 +810,8 @@
       {
         "player": "Cairo Santos (K, CHI)",
         "slot": "K",
-        "points": 7.4,
-        "rank": "K21",
+        "points": 7.3,
+        "rank": "K22",
         "scoring": "std"
       },
       {
@@ -827,14 +827,14 @@
         {
           "player": "Joe Milton (QB, PHI)",
           "slot": null,
-          "points": 20.5,
+          "points": 20.4,
           "rank": "QB16",
           "scoring": "league"
         },
         {
           "player": "Baker Mayfield (QB, TB)",
           "slot": null,
-          "points": 20.5,
+          "points": 20.4,
           "rank": "QB17",
           "scoring": "league",
           "waiver_status": "on waivers until Sat Dec 5, 6:29 PM ET"
@@ -860,7 +860,7 @@
           "player": "Ameer Abdullah (RB, JAX)",
           "slot": null,
           "points": 4.8,
-          "rank": "RB43",
+          "rank": "RB42",
           "scoring": "league"
         },
         {
@@ -874,7 +874,7 @@
         {
           "player": "Evan Hull (RB, ARI)",
           "slot": null,
-          "points": 4.0,
+          "points": 4.1,
           "rank": "RB45",
           "scoring": "league"
         },
@@ -891,8 +891,8 @@
         {
           "player": "Josh Cameron (WR, JAX)",
           "slot": null,
-          "points": 5.9,
-          "rank": "WR32",
+          "points": 5.8,
+          "rank": "WR33",
           "scoring": "league"
         },
         {
@@ -906,7 +906,7 @@
           "player": "Jordan Addison (WR, MIN) [Questionable]",
           "slot": null,
           "points": 5.7,
-          "rank": "WR36",
+          "rank": "WR35",
           "scoring": "league"
         },
         {
@@ -919,7 +919,7 @@
         {
           "player": "Keenan Allen (WR, SF)",
           "slot": null,
-          "points": 5.5,
+          "points": 5.4,
           "rank": "WR38",
           "scoring": "league"
         }
@@ -976,8 +976,8 @@
         {
           "player": "Arizona Cardinals (DEF, ARI)",
           "slot": null,
-          "points": 6.4,
-          "rank": "DEF16",
+          "points": 7.4,
+          "rank": "DEF11",
           "scoring": "std"
         },
         {
@@ -992,129 +992,129 @@
   },
   "trending_adds": [
     {
-      "player": "Sean Tucker (RB, TB)",
-      "adds": 694512,
-      "rostered_by": 7
-    },
-    {
       "player": "Devin Singletary (RB, NYG)",
-      "adds": 658368,
+      "adds": 1075554,
       "rostered_by": null
     },
     {
+      "player": "Sean Tucker (RB, TB)",
+      "adds": 385416,
+      "rostered_by": 7
+    },
+    {
       "player": "Sam Roush (TE, CHI)",
-      "adds": 256935,
+      "adds": 132888,
       "rostered_by": 12
     },
     {
       "player": "AJ Barner (TE, SEA)",
-      "adds": 226032,
-      "rostered_by": 7
-    },
-    {
-      "player": "Brandon McManus (K, LAR)",
-      "adds": 214832,
+      "adds": 131004,
       "rostered_by": 7
     },
     {
       "player": "Malachi Fields (WR, NYG)",
-      "adds": 183420,
+      "adds": 125145,
       "rostered_by": 6
     },
     {
-      "player": "Detroit Lions (DEF, DET)",
-      "adds": 144045,
-      "rostered_by": 3
-    },
-    {
       "player": "Treylon Burks (WR, WAS) [Questionable]",
-      "adds": 143556,
+      "adds": 121331,
       "rostered_by": null
     },
     {
-      "player": "Justin Tucker (K, KC)",
-      "adds": 135132,
+      "player": "Elic Ayomanor (WR, TEN)",
+      "adds": 113960,
+      "rostered_by": 8
+    },
+    {
+      "player": "Chris Rodriguez Jr. (RB, JAX)",
+      "adds": 112041,
+      "rostered_by": 9
+    },
+    {
+      "player": "Devaughn Vele (WR, NO)",
+      "adds": 98238,
+      "rostered_by": 5
+    },
+    {
+      "player": "Joe Milton (QB, PHI)",
+      "adds": 74800,
+      "rostered_by": null
+    },
+    {
+      "player": "Simi Fehoko (WR, ARI)",
+      "adds": 71032,
       "rostered_by": null
     },
     {
       "player": "Kyle Pitts Sr. (TE, ATL)",
-      "adds": 133238,
+      "adds": 70798,
       "rostered_by": 10
-    },
-    {
-      "player": "Devaughn Vele (WR, NO)",
-      "adds": 126581,
-      "rostered_by": 5
     },
     {
       "player": "Chase McLaughlin (K, TB)",
-      "adds": 124528,
+      "adds": 63960,
       "rostered_by": 10
     },
     {
-      "player": "Joe Milton (QB, PHI)",
-      "adds": 116988,
-      "rostered_by": null
-    },
-    {
-      "player": "Konata Mumpfield (WR, LAR)",
-      "adds": 114237,
+      "player": "Detroit Lions (DEF, DET)",
+      "adds": 61884,
       "rostered_by": 3
     },
     {
-      "player": "Tampa Bay Buccaneers (DEF, TB)",
-      "adds": 112985,
-      "rostered_by": 1
-    },
-    {
-      "player": "Washington Commanders (DEF, WAS)",
-      "adds": 109018,
+      "player": "Jordan Addison (WR, MIN) [Questionable]",
+      "adds": 60390,
       "rostered_by": null
     },
     {
-      "player": "Trey Smack (K, GB)",
-      "adds": 108148,
+      "player": "Pat Bryant (WR, DEN)",
+      "adds": 58648,
       "rostered_by": null
     },
     {
-      "player": "Chimere Dike (WR, TEN) [Questionable]",
-      "adds": 104787,
+      "player": "Jerry Jeudy (WR, CLE) [Questionable]",
+      "adds": 54711,
       "rostered_by": null
     },
     {
-      "player": "Cooper Kupp (WR, SEA) [Questionable]",
-      "adds": 99312,
-      "rostered_by": null
-    },
-    {
-      "player": "Chris Rodriguez Jr. (RB, JAX)",
-      "adds": 94374,
-      "rostered_by": 9
-    },
-    {
-      "player": "Elic Ayomanor (WR, TEN)",
-      "adds": 92556,
-      "rostered_by": 8
-    },
-    {
-      "player": "Spencer Rattler (QB, NO)",
-      "adds": 90560,
+      "player": "Tank Bigsby (RB, PHI) [IR]",
+      "adds": 53949,
       "rostered_by": null
     },
     {
       "player": "Shedeur Sanders (QB, CLE)",
-      "adds": 90144,
+      "adds": 52568,
       "rostered_by": null
     },
     {
-      "player": "Jacory Croskey-Merritt (RB, WAS)",
-      "adds": 88578,
-      "rostered_by": 4
+      "player": "Washington Commanders (DEF, WAS)",
+      "adds": 50197,
+      "rostered_by": null
     },
     {
-      "player": "Simi Fehoko (WR, ARI)",
-      "adds": 87184,
+      "player": "Trey Smack (K, GB)",
+      "adds": 49684,
       "rostered_by": null
+    },
+    {
+      "player": "Sam Darnold (QB, SEA)",
+      "adds": 48462,
+      "rostered_by": 11
+    },
+    {
+      "player": "Cooper Kupp (WR, SEA) [Questionable]",
+      "adds": 47064,
+      "rostered_by": null
+    },
+    {
+      "player": "Spencer Rattler (QB, NO)",
+      "adds": 44984,
+      "rostered_by": null
+    },
+    {
+      "player": "RJ Harvey (RB, DEN) [IR]",
+      "adds": 44320,
+      "rostered_by": 9
     }
   ]
 }
