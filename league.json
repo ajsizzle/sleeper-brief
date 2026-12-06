@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T17:22:53.724082-05:00",
+  "generated": "2026-12-05T23:01:49.025431-05:00",
   "season": "2026",
   "week": 13,
   "league": {
@@ -534,43 +534,43 @@
       "player": "Deshaun Watson (QB, CLE) [IR]",
       "dropped_by": "Team 8",
       "dropped_at": "2026-12-03T21:05:45.359000-05:00",
-      "on_waivers_until": "2026-12-05T21:05:45.359000-05:00",
-      "waiver_status": "on waivers until Sat Dec 5, 9:05 PM ET"
+      "on_waivers_until": null,
+      "waiver_status": "free agent now"
     },
     {
       "player": "New England Patriots (DEF, NE)",
       "dropped_by": "Make Miami Great Again",
       "dropped_at": "2026-12-03T18:29:29.912000-05:00",
-      "on_waivers_until": "2026-12-05T18:29:29.912000-05:00",
-      "waiver_status": "on waivers until Sat Dec 5, 6:29 PM ET"
+      "on_waivers_until": null,
+      "waiver_status": "free agent now"
     },
     {
       "player": "Baker Mayfield (QB, TB)",
       "dropped_by": "Make Miami Great Again",
       "dropped_at": "2026-12-03T18:29:09.817000-05:00",
-      "on_waivers_until": "2026-12-05T18:29:09.817000-05:00",
-      "waiver_status": "on waivers until Sat Dec 5, 6:29 PM ET"
+      "on_waivers_until": null,
+      "waiver_status": "free agent now"
     },
     {
       "player": "Drew Stevens (K, WAS)",
       "dropped_by": "Make Miami Great Again",
       "dropped_at": "2026-12-03T18:28:14.452000-05:00",
-      "on_waivers_until": "2026-12-05T18:28:14.452000-05:00",
-      "waiver_status": "on waivers until Sat Dec 5, 6:28 PM ET"
+      "on_waivers_until": null,
+      "waiver_status": "free agent now"
     },
     {
       "player": "Juwan Johnson (TE, NO)",
       "dropped_by": "Make Miami Great Again",
       "dropped_at": "2026-12-03T18:27:55.289000-05:00",
-      "on_waivers_until": "2026-12-05T18:27:55.289000-05:00",
-      "waiver_status": "on waivers until Sat Dec 5, 6:27 PM ET"
+      "on_waivers_until": null,
+      "waiver_status": "free agent now"
     },
     {
       "player": "Emanuel Wilson (RB, SEA)",
       "dropped_by": "Make Miami Great Again",
       "dropped_at": "2026-12-03T18:27:19.500000-05:00",
-      "on_waivers_until": "2026-12-05T18:27:19.500000-05:00",
-      "waiver_status": "on waivers until Sat Dec 5, 6:27 PM ET"
+      "on_waivers_until": null,
+      "waiver_status": "free agent now"
     },
     {
       "player": "Drake Maye (QB, NE) [Out]",
@@ -665,7 +665,7 @@
       {
         "player": "Sam Darnold (QB, SEA)",
         "slot": "QB",
-        "points": 25.8,
+        "points": 25.4,
         "rank": "QB6",
         "scoring": "league"
       },
@@ -673,7 +673,7 @@
         "player": "Kenneth Walker III (RB, KC)",
         "slot": "RB",
         "points": 14.3,
-        "rank": "RB7",
+        "rank": "RB8",
         "scoring": "league"
       },
       {
@@ -693,22 +693,22 @@
       {
         "player": "Rome Odunze (WR, CHI)",
         "slot": "WR",
-        "points": 8.2,
-        "rank": "WR23",
+        "points": 8.3,
+        "rank": "WR22",
         "scoring": "league"
       },
       {
         "player": "George Kittle (TE, SF)",
         "slot": "TE",
-        "points": 9.3,
+        "points": 9.4,
         "rank": "TE1",
         "scoring": "league"
       },
       {
         "player": "Mike Evans (WR, SF) [Questionable]",
         "slot": "FLEX",
-        "points": 12.3,
-        "rank": "WR4",
+        "points": 12.4,
+        "rank": "WR3",
         "scoring": "league"
       },
       {
@@ -728,7 +728,7 @@
       {
         "player": "J.J. McCarthy (QB, NYG)",
         "slot": "BN",
-        "points": 20.2,
+        "points": 19.7,
         "rank": "QB18",
         "scoring": "league"
       },
@@ -770,21 +770,21 @@
       {
         "player": "Brock Purdy (QB, SF) [Questionable]",
         "slot": "QB",
-        "points": 26.6,
-        "rank": "QB4",
+        "points": 27.0,
+        "rank": "QB3",
         "scoring": "league"
       },
       {
         "player": "Chris Rodriguez Jr. (RB, JAX)",
         "slot": "RB",
         "points": 11.6,
-        "rank": "RB13",
+        "rank": "RB14",
         "scoring": "league"
       },
       {
         "player": "Tyler Allgeier (RB, ARI)",
         "slot": "RB",
-        "points": 10.7,
+        "points": 10.8,
         "rank": "RB17",
         "scoring": "league"
       },
@@ -834,19 +834,19 @@
     "best_available": {
       "QB": [
         {
-          "player": "Joe Milton (QB, PHI)",
-          "slot": null,
-          "points": 20.4,
-          "rank": "QB16",
-          "scoring": "league"
-        },
-        {
           "player": "Baker Mayfield (QB, TB)",
           "slot": null,
           "points": 20.4,
-          "rank": "QB17",
+          "rank": "QB16",
           "scoring": "league",
-          "waiver_status": "on waivers until Sat Dec 5, 6:29 PM ET"
+          "waiver_status": "free agent now"
+        },
+        {
+          "player": "Joe Milton (QB, PHI)",
+          "slot": null,
+          "points": 20.3,
+          "rank": "QB17",
+          "scoring": "league"
         },
         {
           "player": "Justin Herbert (QB, LAC) [Questionable]",
@@ -861,16 +861,16 @@
         {
           "player": "Emanuel Wilson (RB, SEA)",
           "slot": null,
-          "points": 5.5,
-          "rank": "RB39",
+          "points": 5.3,
+          "rank": "RB41",
           "scoring": "league",
-          "waiver_status": "on waivers until Sat Dec 5, 6:27 PM ET"
+          "waiver_status": "free agent now"
         },
         {
           "player": "Ameer Abdullah (RB, JAX)",
           "slot": null,
-          "points": 4.7,
-          "rank": "RB43",
+          "points": 4.9,
+          "rank": "RB42",
           "scoring": "league"
         },
         {
@@ -899,35 +899,35 @@
       ],
       "WR": [
         {
-          "player": "Josh Cameron (WR, JAX)",
+          "player": "Pat Bryant (WR, DEN)",
           "slot": null,
           "points": 5.8,
           "rank": "WR33",
           "scoring": "league"
         },
         {
-          "player": "Pat Bryant (WR, DEN)",
+          "player": "Jordan Addison (WR, MIN) [Questionable]",
           "slot": null,
-          "points": 5.8,
+          "points": 5.7,
           "rank": "WR34",
           "scoring": "league"
         },
         {
-          "player": "Jordan Addison (WR, MIN) [Questionable]",
+          "player": "Josh Cameron (WR, JAX)",
           "slot": null,
           "points": 5.7,
           "rank": "WR35",
           "scoring": "league"
         },
         {
-          "player": "Treylon Burks (WR, WAS)",
+          "player": "Keenan Allen (WR, SF)",
           "slot": null,
           "points": 5.6,
           "rank": "WR37",
           "scoring": "league"
         },
         {
-          "player": "Keenan Allen (WR, SF)",
+          "player": "Cooper Kupp (WR, SEA) [Questionable]",
           "slot": null,
           "points": 5.5,
           "rank": "WR38",
@@ -948,13 +948,13 @@
           "points": 4.6,
           "rank": "TE16",
           "scoring": "league",
-          "waiver_status": "on waivers until Sat Dec 5, 6:27 PM ET"
+          "waiver_status": "free agent now"
         },
         {
           "player": "Nate Boerkircher (TE, JAX)",
           "slot": null,
-          "points": 3.8,
-          "rank": "TE21",
+          "points": 4.0,
+          "rank": "TE20",
           "scoring": "league"
         }
       ],
@@ -965,7 +965,7 @@
           "points": 8.3,
           "rank": "K6",
           "scoring": "std",
-          "waiver_status": "on waivers until Sat Dec 5, 6:28 PM ET"
+          "waiver_status": "free agent now"
         },
         {
           "player": "Trey Smack (K, GB)",
@@ -979,7 +979,7 @@
         {
           "player": "Arizona Cardinals (DEF, ARI)",
           "slot": null,
-          "points": 7.4,
+          "points": 7.5,
           "rank": "DEF10",
           "scoring": "std"
         },
@@ -1004,127 +1004,127 @@
   "trending_adds": [
     {
       "player": "Devin Singletary (RB, NYG)",
-      "adds": 1327491,
+      "adds": 979254,
       "rostered_by": 10
     },
     {
       "player": "Emanuel Wilson (RB, SEA)",
-      "adds": 456804,
+      "adds": 714141,
       "rostered_by": null
     },
     {
       "player": "Sean Tucker (RB, TB)",
-      "adds": 223821,
+      "adds": 173556,
       "rostered_by": 7
     },
     {
       "player": "Treylon Burks (WR, WAS)",
-      "adds": 158291,
+      "adds": 137949,
       "rostered_by": null
     },
     {
-      "player": "Chris Rodriguez Jr. (RB, JAX)",
-      "adds": 118800,
-      "rostered_by": 9
-    },
-    {
       "player": "AJ Barner (TE, SEA)",
-      "adds": 116322,
+      "adds": 98340,
       "rostered_by": 7
     },
     {
+      "player": "Chris Rodriguez Jr. (RB, JAX)",
+      "adds": 88029,
+      "rostered_by": 9
+    },
+    {
+      "player": "Romeo Doubs (WR, NE) [IR]",
+      "adds": 82536,
+      "rostered_by": null
+    },
+    {
+      "player": "Keenan Allen (WR, SF)",
+      "adds": 74488,
+      "rostered_by": null
+    },
+    {
       "player": "Elic Ayomanor (WR, TEN)",
-      "adds": 91360,
+      "adds": 72588,
       "rostered_by": 8
     },
     {
-      "player": "Malachi Fields (WR, NYG)",
-      "adds": 90430,
-      "rostered_by": 6
-    },
-    {
       "player": "Sam Roush (TE, CHI)",
-      "adds": 90384,
+      "adds": 68859,
       "rostered_by": 12
     },
     {
       "player": "Devaughn Vele (WR, NO)",
-      "adds": 82096,
+      "adds": 67466,
       "rostered_by": 5
     },
     {
-      "player": "Keenan Allen (WR, SF)",
-      "adds": 79272,
-      "rostered_by": null
+      "player": "Malachi Fields (WR, NYG)",
+      "adds": 66355,
+      "rostered_by": 6
     },
     {
-      "player": "Joe Milton (QB, PHI)",
-      "adds": 70672,
+      "player": "Jerry Jeudy (WR, CLE)",
+      "adds": 64854,
       "rostered_by": null
     },
     {
       "player": "Ameer Abdullah (RB, JAX)",
-      "adds": 67719,
-      "rostered_by": null
-    },
-    {
-      "player": "Jerry Jeudy (WR, CLE)",
-      "adds": 66267,
-      "rostered_by": null
-    },
-    {
-      "player": "Romeo Doubs (WR, NE) [IR]",
-      "adds": 65872,
-      "rostered_by": null
-    },
-    {
-      "player": "Simi Fehoko (WR, ARI)",
-      "adds": 62960,
+      "adds": 63720,
       "rostered_by": null
     },
     {
       "player": "Jordan Addison (WR, MIN) [Questionable]",
-      "adds": 60885,
+      "adds": 59760,
+      "rostered_by": null
+    },
+    {
+      "player": "Joe Milton (QB, PHI)",
+      "adds": 57528,
+      "rostered_by": null
+    },
+    {
+      "player": "Simi Fehoko (WR, ARI)",
+      "adds": 53192,
       "rostered_by": null
     },
     {
       "player": "Pat Bryant (WR, DEN)",
-      "adds": 57144,
-      "rostered_by": null
-    },
-    {
-      "player": "Kyle Pitts Sr. (TE, ATL)",
-      "adds": 52920,
-      "rostered_by": 10
-    },
-    {
-      "player": "Tank Bigsby (RB, PHI) [IR]",
-      "adds": 50722,
-      "rostered_by": null
-    },
-    {
-      "player": "Shedeur Sanders (QB, CLE)",
-      "adds": 48880,
+      "adds": 51352,
       "rostered_by": null
     },
     {
       "player": "Chase McLaughlin (K, TB)",
-      "adds": 47320,
+      "adds": 45728,
       "rostered_by": 10
     },
     {
       "player": "Nate Boerkircher (TE, JAX)",
-      "adds": 47240,
+      "adds": 45708,
       "rostered_by": null
     },
     {
-      "player": "Sam Darnold (QB, SEA)",
-      "adds": 46773,
-      "rostered_by": 11
+      "player": "Kyle Pitts Sr. (TE, ATL)",
+      "adds": 42315,
+      "rostered_by": 10
+    },
+    {
+      "player": "Shedeur Sanders (QB, CLE)",
+      "adds": 41128,
+      "rostered_by": null
+    },
+    {
+      "player": "Tank Bigsby (RB, PHI) [IR]",
+      "adds": 40005,
+      "rostered_by": null
     },
     {
       "player": "Gunnar Helm (TE, TEN)",
-      "adds": 44051,
+      "adds": 38885,
+      "rostered_by": null
+    },
+    {
+      "player": "Cooper Kupp (WR, SEA) [Questionable]",
+      "adds": 38370,
       "rostered_by": null
     }
   ]
