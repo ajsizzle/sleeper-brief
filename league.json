@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T22:37:06.747949-05:00",
+  "generated": "2026-12-07T10:43:56.795397-05:00",
   "season": "2026",
   "week": 13,
   "league": {
@@ -341,7 +341,6 @@
         "Minnesota Vikings (DEF, MIN)"
       ],
       "bench": [
-        "Michael Wilson (WR, ARI) [IR]",
         "Adonai Mitchell (WR, NYJ)",
         "Dylan Sampson (RB, CLE)",
         "Kyle Monangai (RB, CHI)",
@@ -483,6 +482,7 @@
     }
   ],
   "transactions": [
+    "Week 13 \u00b7 free_agent \u00b7 complete \u00b7 Mon Dec 07 07:37 AM \u00b7 Team 8 \u00b7 dropped: Michael Wilson (WR, ARI) [IR] from Team 8",
     "Week 13 \u00b7 free_agent \u00b7 complete \u00b7 Sun Dec 06 03:34 AM \u00b7 Whiskey Sippin Kings \u00b7 added: Joe Milton (QB, PHI) to Whiskey Sippin Kings \u00b7 dropped: Matthew Stafford (QB, LAR) [Questionable] from Whiskey Sippin Kings",
     "Week 13 \u00b7 free_agent \u00b7 complete \u00b7 Sat Dec 05 03:52 PM \u00b7 Strokin My Ditka \u00b7 added: Devin Singletary (RB, NYG) to Strokin My Ditka \u00b7 dropped: Jadarian Price (RB, SEA) [Out] from Strokin My Ditka",
     "Week 13 \u00b7 free_agent \u00b7 complete \u00b7 Sat Dec 05 01:26 PM \u00b7 FuelTheJET \u00b7 added: Brenton Strange (TE, JAX) [Out] to FuelTheJET \u00b7 dropped: Chicago Bears (DEF, CHI) from FuelTheJET",
@@ -510,6 +510,13 @@
     "Week 12 \u00b7 free_agent \u00b7 complete \u00b7 Wed Nov 25 05:10 AM \u00b7 Drunk To Taste This CHX \u00b7 added: Antonio Williams (WR, WAS) [Out] to Drunk To Taste This CHX \u00b7 dropped: Quentin Johnston (WR, LAC) from Drunk To Taste This CHX"
   ],
   "dropped_unrostered": [
+    {
+      "player": "Michael Wilson (WR, ARI) [IR]",
+      "dropped_by": "Team 8",
+      "dropped_at": "2026-12-07T07:37:09.888000-05:00",
+      "on_waivers_until": "2026-12-09T07:37:09.888000-05:00",
+      "waiver_status": "on waivers until Wed Dec 9, 7:37 AM ET"
+    },
     {
       "player": "Matthew Stafford (QB, LAR) [Questionable]",
       "dropped_by": "Whiskey Sippin Kings",
@@ -673,7 +680,7 @@
       {
         "player": "Sam Darnold (QB, SEA)",
         "slot": "QB",
-        "points": 25.5,
+        "points": 25.4,
         "rank": "QB6",
         "scoring": "league"
       },
@@ -1011,128 +1018,128 @@
   "trending_adds": [
     {
       "player": "Emanuel Wilson (RB, SEA)",
-      "adds": 764145,
+      "adds": 559953,
       "rostered_by": null
     },
     {
       "player": "Devin Singletary (RB, NYG)",
-      "adds": 758349,
+      "adds": 427932,
       "rostered_by": 10
     },
     {
-      "player": "Cooper Kupp (WR, SEA)",
-      "adds": 351360,
+      "player": "Pat Bryant (WR, DEN)",
+      "adds": 346888,
       "rostered_by": null
     },
     {
       "player": "Sione Vaki (RB, DET)",
-      "adds": 289086,
+      "adds": 332661,
       "rostered_by": null
     },
     {
-      "player": "Pat Bryant (WR, DEN)",
-      "adds": 287528,
+      "player": "Cooper Kupp (WR, SEA)",
+      "adds": 307290,
+      "rostered_by": null
+    },
+    {
+      "player": "Shedeur Sanders (QB, CLE)",
+      "adds": 184536,
       "rostered_by": null
     },
     {
       "player": "AJ Barner (TE, SEA)",
-      "adds": 230568,
+      "adds": 183636,
       "rostered_by": 7
     },
     {
-      "player": "Shedeur Sanders (QB, CLE)",
-      "adds": 155496,
-      "rostered_by": null
-    },
-    {
       "player": "Keenan Allen (WR, SF) [Questionable]",
-      "adds": 134376,
+      "adds": 110840,
       "rostered_by": null
     },
     {
       "player": "Devaughn Vele (WR, NO)",
-      "adds": 125608,
+      "adds": 105819,
       "rostered_by": 5
     },
     {
-      "player": "Jerry Jeudy (WR, CLE)",
-      "adds": 125451,
+      "player": "Jason Myers (K, SEA)",
+      "adds": 89650,
+      "rostered_by": 3
+    },
+    {
+      "player": "Eli Raridon (TE, NE)",
+      "adds": 88186,
       "rostered_by": null
     },
     {
-      "player": "Sean Tucker (RB, TB)",
-      "adds": 124047,
-      "rostered_by": 7
-    },
-    {
-      "player": "Romeo Doubs (WR, NE)",
-      "adds": 114792,
+      "player": "Jerry Jeudy (WR, CLE)",
+      "adds": 87012,
       "rostered_by": null
     },
     {
       "player": "Chase McLaughlin (K, TB)",
-      "adds": 110600,
+      "adds": 77216,
       "rostered_by": 10
     },
     {
-      "player": "Jason Myers (K, SEA)",
-      "adds": 105360,
-      "rostered_by": 3
-    },
-    {
-      "player": "Joe Milton (QB, PHI)",
-      "adds": 99036,
-      "rostered_by": 1
-    },
-    {
-      "player": "Treylon Burks (WR, WAS)",
-      "adds": 97300,
-      "rostered_by": null
-    },
-    {
-      "player": "Detroit Lions (DEF, DET)",
-      "adds": 97218,
-      "rostered_by": 3
-    },
-    {
-      "player": "Trey Smack (K, GB)",
-      "adds": 96340,
-      "rostered_by": null
-    },
-    {
-      "player": "Sam Roush (TE, CHI)",
-      "adds": 95781,
-      "rostered_by": 12
-    },
-    {
-      "player": "Jordan Addison (WR, MIN)",
-      "adds": 91044,
-      "rostered_by": null
-    },
-    {
-      "player": "Simi Fehoko (WR, ARI)",
-      "adds": 89296,
-      "rostered_by": null
-    },
-    {
-      "player": "Chris Rodriguez Jr. (RB, JAX)",
-      "adds": 87075,
-      "rostered_by": 9
-    },
-    {
-      "player": "Washington Commanders (DEF, WAS)",
-      "adds": 82376,
-      "rostered_by": null
-    },
-    {
-      "player": "Ameer Abdullah (RB, JAX)",
-      "adds": 77031,
+      "player": "Romeo Doubs (WR, NE)",
+      "adds": 76424,
       "rostered_by": null
     },
     {
       "player": "Andrei Iosivas (WR, CIN)",
-      "adds": 74736,
+      "adds": 74304,
       "rostered_by": null
+    },
+    {
+      "player": "Detroit Lions (DEF, DET)",
+      "adds": 74106,
+      "rostered_by": 3
+    },
+    {
+      "player": "Isiah Pacheco (RB, DET) [IR]",
+      "adds": 73528,
+      "rostered_by": null
+    },
+    {
+      "player": "Trey Smack (K, GB)",
+      "adds": 73028,
+      "rostered_by": null
+    },
+    {
+      "player": "Joe Milton (QB, PHI)",
+      "adds": 72132,
+      "rostered_by": 1
+    },
+    {
+      "player": "Jordan Addison (WR, MIN)",
+      "adds": 70497,
+      "rostered_by": null
+    },
+    {
+      "player": "Sean Tucker (RB, TB)",
+      "adds": 66852,
+      "rostered_by": 7
+    },
+    {
+      "player": "Darren Waller (TE, CAR)",
+      "adds": 66582,
+      "rostered_by": 9
+    },
+    {
+      "player": "Simi Fehoko (WR, ARI)",
+      "adds": 62544,
+      "rostered_by": null
+    },
+    {
+      "player": "Treylon Burks (WR, WAS)",
+      "adds": 61075,
+      "rostered_by": null
+    },
+    {
+      "player": "Sam Roush (TE, CHI)",
+      "adds": 60571,
+      "rostered_by": 12
     }
   ]
 }
