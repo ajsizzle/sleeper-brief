@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T16:57:17.547049-05:00",
+  "generated": "2026-12-06T22:37:06.747949-05:00",
   "season": "2026",
   "week": 13,
   "league": {
@@ -1010,129 +1010,129 @@
   },
   "trending_adds": [
     {
-      "player": "Devin Singletary (RB, NYG)",
-      "adds": 1005705,
-      "rostered_by": 10
-    },
-    {
       "player": "Emanuel Wilson (RB, SEA)",
-      "adds": 991413,
+      "adds": 764145,
       "rostered_by": null
     },
     {
+      "player": "Devin Singletary (RB, NYG)",
+      "adds": 758349,
+      "rostered_by": 10
+    },
+    {
       "player": "Cooper Kupp (WR, SEA)",
-      "adds": 338202,
+      "adds": 351360,
+      "rostered_by": null
+    },
+    {
+      "player": "Sione Vaki (RB, DET)",
+      "adds": 289086,
+      "rostered_by": null
+    },
+    {
+      "player": "Pat Bryant (WR, DEN)",
+      "adds": 287528,
       "rostered_by": null
     },
     {
       "player": "AJ Barner (TE, SEA)",
-      "adds": 241830,
+      "adds": 230568,
       "rostered_by": 7
     },
     {
-      "player": "Sione Vaki (RB, DET)",
-      "adds": 219919,
-      "rostered_by": null
-    },
-    {
-      "player": "Sean Tucker (RB, TB)",
-      "adds": 164988,
-      "rostered_by": 7
-    },
-    {
-      "player": "Pat Bryant (WR, DEN)",
-      "adds": 148512,
+      "player": "Shedeur Sanders (QB, CLE)",
+      "adds": 155496,
       "rostered_by": null
     },
     {
       "player": "Keenan Allen (WR, SF) [Questionable]",
-      "adds": 140700,
-      "rostered_by": null
-    },
-    {
-      "player": "Jerry Jeudy (WR, CLE)",
-      "adds": 137007,
-      "rostered_by": null
-    },
-    {
-      "player": "Romeo Doubs (WR, NE)",
-      "adds": 136104,
+      "adds": 134376,
       "rostered_by": null
     },
     {
       "player": "Devaughn Vele (WR, NO)",
-      "adds": 131705,
+      "adds": 125608,
       "rostered_by": 5
     },
     {
-      "player": "Treylon Burks (WR, WAS)",
-      "adds": 129836,
+      "player": "Jerry Jeudy (WR, CLE)",
+      "adds": 125451,
+      "rostered_by": null
+    },
+    {
+      "player": "Sean Tucker (RB, TB)",
+      "adds": 124047,
+      "rostered_by": 7
+    },
+    {
+      "player": "Romeo Doubs (WR, NE)",
+      "adds": 114792,
       "rostered_by": null
     },
     {
       "player": "Chase McLaughlin (K, TB)",
-      "adds": 122888,
+      "adds": 110600,
       "rostered_by": 10
     },
     {
-      "player": "Sam Roush (TE, CHI)",
-      "adds": 117495,
-      "rostered_by": 12
-    },
-    {
-      "player": "Chris Rodriguez Jr. (RB, JAX)",
-      "adds": 111348,
-      "rostered_by": 9
+      "player": "Jason Myers (K, SEA)",
+      "adds": 105360,
+      "rostered_by": 3
     },
     {
       "player": "Joe Milton (QB, PHI)",
-      "adds": 108708,
+      "adds": 99036,
       "rostered_by": 1
     },
     {
-      "player": "Jordan Addison (WR, MIN)",
-      "adds": 103788,
-      "rostered_by": null
-    },
-    {
-      "player": "Simi Fehoko (WR, ARI)",
-      "adds": 103616,
-      "rostered_by": null
-    },
-    {
-      "player": "Trey Smack (K, GB)",
-      "adds": 102992,
+      "player": "Treylon Burks (WR, WAS)",
+      "adds": 97300,
       "rostered_by": null
     },
     {
       "player": "Detroit Lions (DEF, DET)",
-      "adds": 102852,
+      "adds": 97218,
       "rostered_by": 3
     },
     {
-      "player": "Shedeur Sanders (QB, CLE)",
-      "adds": 101728,
+      "player": "Trey Smack (K, GB)",
+      "adds": 96340,
       "rostered_by": null
     },
     {
-      "player": "Jason Myers (K, SEA)",
-      "adds": 96065,
-      "rostered_by": 3
+      "player": "Sam Roush (TE, CHI)",
+      "adds": 95781,
+      "rostered_by": 12
+    },
+    {
+      "player": "Jordan Addison (WR, MIN)",
+      "adds": 91044,
+      "rostered_by": null
+    },
+    {
+      "player": "Simi Fehoko (WR, ARI)",
+      "adds": 89296,
+      "rostered_by": null
+    },
+    {
+      "player": "Chris Rodriguez Jr. (RB, JAX)",
+      "adds": 87075,
+      "rostered_by": 9
     },
     {
       "player": "Washington Commanders (DEF, WAS)",
-      "adds": 94017,
+      "adds": 82376,
       "rostered_by": null
     },
     {
       "player": "Ameer Abdullah (RB, JAX)",
-      "adds": 92079,
+      "adds": 77031,
       "rostered_by": null
     },
     {
-      "player": "Kyle Pitts Sr. (TE, ATL)",
-      "adds": 82859,
-      "rostered_by": 10
+      "player": "Andrei Iosivas (WR, CIN)",
+      "adds": 74736,
+      "rostered_by": null
     }
   ]
 }

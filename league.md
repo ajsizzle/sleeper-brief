@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Sunday December 06, 2026 04:57 PM ET · Season 2026 · NFL week 13
+Generated Sunday December 06, 2026 10:37 PM ET · Season 2026 · NFL week 13
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -200,30 +200,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - Arizona Cardinals (DEF, ARI) · 6.5 projected (Sleeper standard) · DEF16
 
 ## Trending adds across Sleeper, last 24 hours
-- Devin Singletary (RB, NYG) · 1,005,705 adds · rostered by Strokin My Ditka
-- Emanuel Wilson (RB, SEA) · 991,413 adds · AVAILABLE in my league
-- Cooper Kupp (WR, SEA) · 338,202 adds · AVAILABLE in my league
-- AJ Barner (TE, SEA) · 241,830 adds · rostered by Make Miami Great Again
-- Sione Vaki (RB, DET) · 219,919 adds · AVAILABLE in my league
-- Sean Tucker (RB, TB) · 164,988 adds · rostered by Make Miami Great Again
-- Pat Bryant (WR, DEN) · 148,512 adds · AVAILABLE in my league
-- Keenan Allen (WR, SF) [Questionable] · 140,700 adds · AVAILABLE in my league
-- Jerry Jeudy (WR, CLE) · 137,007 adds · AVAILABLE in my league
-- Romeo Doubs (WR, NE) · 136,104 adds · AVAILABLE in my league
-- Devaughn Vele (WR, NO) · 131,705 adds · rostered by Springfield Atoms
-- Treylon Burks (WR, WAS) · 129,836 adds · AVAILABLE in my league
-- Chase McLaughlin (K, TB) · 122,888 adds · rostered by Strokin My Ditka
-- Sam Roush (TE, CHI) · 117,495 adds · rostered by Young Blood
-- Chris Rodriguez Jr. (RB, JAX) · 111,348 adds · rostered by Team 9
-- Joe Milton (QB, PHI) · 108,708 adds · rostered by Whiskey Sippin Kings
-- Jordan Addison (WR, MIN) · 103,788 adds · AVAILABLE in my league
-- Simi Fehoko (WR, ARI) · 103,616 adds · AVAILABLE in my league
-- Trey Smack (K, GB) · 102,992 adds · AVAILABLE in my league
-- Detroit Lions (DEF, DET) · 102,852 adds · rostered by Drunk To Taste This CHX
-- Shedeur Sanders (QB, CLE) · 101,728 adds · AVAILABLE in my league
-- Jason Myers (K, SEA) · 96,065 adds · rostered by Drunk To Taste This CHX
-- Washington Commanders (DEF, WAS) · 94,017 adds · AVAILABLE in my league
-- Ameer Abdullah (RB, JAX) · 92,079 adds · AVAILABLE in my league
-- Kyle Pitts Sr. (TE, ATL) · 82,859 adds · rostered by Strokin My Ditka
+- Emanuel Wilson (RB, SEA) · 764,145 adds · AVAILABLE in my league
+- Devin Singletary (RB, NYG) · 758,349 adds · rostered by Strokin My Ditka
+- Cooper Kupp (WR, SEA) · 351,360 adds · AVAILABLE in my league
+- Sione Vaki (RB, DET) · 289,086 adds · AVAILABLE in my league
+- Pat Bryant (WR, DEN) · 287,528 adds · AVAILABLE in my league
+- AJ Barner (TE, SEA) · 230,568 adds · rostered by Make Miami Great Again
+- Shedeur Sanders (QB, CLE) · 155,496 adds · AVAILABLE in my league
+- Keenan Allen (WR, SF) [Questionable] · 134,376 adds · AVAILABLE in my league
+- Devaughn Vele (WR, NO) · 125,608 adds · rostered by Springfield Atoms
+- Jerry Jeudy (WR, CLE) · 125,451 adds · AVAILABLE in my league
+- Sean Tucker (RB, TB) · 124,047 adds · rostered by Make Miami Great Again
+- Romeo Doubs (WR, NE) · 114,792 adds · AVAILABLE in my league
+- Chase McLaughlin (K, TB) · 110,600 adds · rostered by Strokin My Ditka
+- Jason Myers (K, SEA) · 105,360 adds · rostered by Drunk To Taste This CHX
+- Joe Milton (QB, PHI) · 99,036 adds · rostered by Whiskey Sippin Kings
+- Treylon Burks (WR, WAS) · 97,300 adds · AVAILABLE in my league
+- Detroit Lions (DEF, DET) · 97,218 adds · rostered by Drunk To Taste This CHX
+- Trey Smack (K, GB) · 96,340 adds · AVAILABLE in my league
+- Sam Roush (TE, CHI) · 95,781 adds · rostered by Young Blood
+- Jordan Addison (WR, MIN) · 91,044 adds · AVAILABLE in my league
+- Simi Fehoko (WR, ARI) · 89,296 adds · AVAILABLE in my league
+- Chris Rodriguez Jr. (RB, JAX) · 87,075 adds · rostered by Team 9
+- Washington Commanders (DEF, WAS) · 82,376 adds · AVAILABLE in my league
+- Ameer Abdullah (RB, JAX) · 77,031 adds · AVAILABLE in my league
+- Andrei Iosivas (WR, CIN) · 74,736 adds · AVAILABLE in my league
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
