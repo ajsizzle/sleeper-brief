@@ -1,7 +1,7 @@
 # Scorecard: season to date
-Updated Monday December 07, 2026 10:43 AM ET. Rebuilt from Sleeper every run.
+Updated Tuesday December 08, 2026 12:11 AM ET. Rebuilt from Sleeper every run.
 
-Record 6-6 · 1275.5 pts scored · 1414.6 optimal · lineup efficiency 90.2% · avg left on bench 11.6 · waiver claims won 19/28 · FAAB spent $200 · trades 2
+Record 7-6 · 1389.2 pts scored · 1546.2 optimal · lineup efficiency 89.8% · avg left on bench 12.1 · waiver claims won 19/28 · FAAB spent $200 · trades 2
 
 | Week | Result | Me | Opponent | Optimal | Left on bench | Pts rank (of 12) | Waivers won/lost | Trades |
 |---|---|---|---|---|---|---|---|---|
@@ -17,5 +17,6 @@ Record 6-6 · 1275.5 pts scored · 1414.6 optimal · lineup efficiency 90.2% · 
 | 10 | L vs Thoroughbred Cheesehead | 94.3 | 149.65 | 120.85 | 26.55 | 11 | 1/0 ($0) | 0 |
 | 11 | W vs Holla | 112.55 | 104.6 | 127.85 | 15.3 | 3 | 1/0 ($0) | 0 |
 | 12 | L vs Young Blood | 76.9 | 145.75 | 107.6 | 30.7 | 10 | 0/0 | 0 |
+| 13 | W vs Team 9 | 113.75 | 102.1 | 131.6 | 17.85 | 6 | 0/0 | 0 |
 
 Left on bench is optimal minus actual: the cost of start/sit calls that week. Lineup efficiency is actual divided by optimal for the season. Points rank is where my score landed among all teams that week.
