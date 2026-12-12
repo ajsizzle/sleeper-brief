@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Friday December 11, 2026 11:33 AM ET · Season 2026 · NFL week 14
+Generated Saturday December 12, 2026 03:50 AM ET · Season 2026 · NFL week 14
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -28,7 +28,7 @@ Record 7-6 · 1389.2 pts · waiver priority 12 · FAAB used $200
 ### Their starters
 - QB: C.J. Stroud (QB, HOU)
 - RB: Derrick Henry (RB, BAL)
-- RB: Kyren Williams (RB, LAR) [Questionable]
+- RB: Kyren Williams (RB, LAR)
 - WR: Jameson Williams (WR, DET)
 - WR: Carnell Tate (WR, TEN)
 - TE: Travis Kelce (TE, KC)
@@ -45,20 +45,20 @@ Record 7-6 · 1389.2 pts · waiver priority 12 · FAAB used $200
 
 ## All teams (by record)
 ### FuelTheJET · 12-1 · 1783.8 pts · waiver priority 8
-Starters: Jordan Love (QB, GB); Jahmyr Gibbs (RB, DET) [Questionable]; Blake Corum (RB, LAR); DeVonta Smith (WR, PHI) [Questionable]; Matthew Golden (WR, GB) [Questionable]; Trey McBride (TE, ARI); Jonah Coleman (RB, DEN); Cam Little (K, JAX); Seattle Seahawks (DEF, SEA)
-Bench: Malik Nabers (WR, NYG) [Questionable]; Cam Ward (QB, TEN); Malachi Fields (WR, NYG); Kaelon Black (RB, SF); Brenton Strange (TE, JAX); Parker Washington (WR, JAX) [Questionable]
+Starters: Jordan Love (QB, GB); Jahmyr Gibbs (RB, DET) [Questionable]; Blake Corum (RB, LAR); DeVonta Smith (WR, PHI); Matthew Golden (WR, GB); Trey McBride (TE, ARI); Jonah Coleman (RB, DEN); Cam Little (K, JAX); Seattle Seahawks (DEF, SEA)
+Bench: Malik Nabers (WR, NYG); Cam Ward (QB, TEN); Malachi Fields (WR, NYG); Kaelon Black (RB, SF); Brenton Strange (TE, JAX); Parker Washington (WR, JAX) [Questionable]
 
 ### Thoroughbred Cheesehead · 10-3 · 1669.3 pts · waiver priority 4
-Starters: Joe Burrow (QB, CIN); James Cook III (RB, BUF); Bucky Irving (RB, TB); Amon-Ra St. Brown (WR, DET); Christian Watson (WR, GB) [Questionable]; Dalton Kincaid (TE, BUF); Jacory Croskey-Merritt (RB, WAS); Cameron Dicker (K, LAC); Jacksonville Jaguars (DEF, JAX)
+Starters: Joe Burrow (QB, CIN); James Cook III (RB, BUF); Bucky Irving (RB, TB); Amon-Ra St. Brown (WR, DET); Christian Watson (WR, GB); Dalton Kincaid (TE, BUF); Jacory Croskey-Merritt (RB, WAS); Cameron Dicker (K, LAC); Jacksonville Jaguars (DEF, JAX)
 Bench: Marvin Harrison Jr. (WR, HOU); Caleb Douglas (WR, MIA); Tyler Higbee (TE, LAR); Deebo Samuel Sr. (WR, SF) [Questionable]; Rico Dowdle (RB, PIT) [Questionable]; Tank Dell (WR, HOU) [Questionable]
 
 ### Drunk To Taste This CHX · 8-5 · 1352.0 pts · waiver priority 6
-Starters: C.J. Stroud (QB, HOU); Derrick Henry (RB, BAL); Kyren Williams (RB, LAR) [Questionable]; Jameson Williams (WR, DET); Carnell Tate (WR, TEN); Travis Kelce (TE, KC); Josh Downs (WR, KC); Jason Myers (K, SEA); Detroit Lions (DEF, DET)
+Starters: C.J. Stroud (QB, HOU); Derrick Henry (RB, BAL); Kyren Williams (RB, LAR); Jameson Williams (WR, DET); Carnell Tate (WR, TEN); Travis Kelce (TE, KC); Josh Downs (WR, KC); Jason Myers (K, SEA); Detroit Lions (DEF, DET)
 Bench: Braelon Allen (RB, NYJ); Will Shipley (RB, PHI); Ladd McConkey (WR, LAC); Jason Sanders (K, NYJ); J.K. Dobbins (RB, JAX); Garrett Wilson (WR, NYJ)
 
 ### Make Miami Great Again · 8-5 · 1308.8 pts · waiver priority 3
 Starters: Anthony Richardson Sr. (QB, IND); Bhayshul Tuten (RB, JAX) [Questionable]; Josh Jacobs (RB, GB) [Questionable]; Nico Collins (WR, HOU); DK Metcalf (WR, PIT); Brock Bowers (TE, LV) [Questionable]; Luther Burden III (WR, CHI); Brandon McManus (K, LAR); Green Bay Packers (DEF, GB)
-Bench: MarShawn Lloyd (RB, GB); AJ Barner (TE, SEA); Kimani Vidal (RB, LAC) [Doubtful]; Jordyn Tyson (WR, NO); Justice Hill (RB, BAL); Sean Tucker (RB, TB)
+Bench: MarShawn Lloyd (RB, GB); AJ Barner (TE, SEA); Kimani Vidal (RB, LAC) [Out]; Jordyn Tyson (WR, NO); Justice Hill (RB, BAL); Sean Tucker (RB, TB)
 IR: Brian Robinson Jr. (RB, ATL) [IR]
 
 ### Young Blood · 7-6 · 1445.0 pts · waiver priority 10
@@ -78,11 +78,11 @@ IR: Kenny Gainwell (RB, TB) [IR]
 
 ### Holla · 5-8 · 1472.7 pts · waiver priority 7
 Starters: Patrick Mahomes (QB, KC); Christian McCaffrey (RB, SF); Zach Charbonnet (RB, SEA); Ja'Marr Chase (WR, CIN); Jakobi Meyers (WR, JAX) [Questionable]; Tucker Kraft (TE, GB); Jordan Mason (RB, MIN); Ka'imi Fairbairn (K, HOU); Kansas City Chiefs (DEF, KC)
-Bench: Cam Skattebo (RB, NYG) [Questionable]; Ollie Gordon II (RB, MIA) [Questionable]; Colston Loveland (TE, CHI) [Out]; Breece Hall (RB, NYJ); Zay Flowers (WR, BAL); Cincinnati Bengals (DEF, CIN)
+Bench: Cam Skattebo (RB, NYG); Ollie Gordon II (RB, MIA) [Doubtful]; Colston Loveland (TE, CHI) [Out]; Breece Hall (RB, NYJ); Zay Flowers (WR, BAL); Cincinnati Bengals (DEF, CIN)
 
 ### Team 8 · 5-8 · 1429.2 pts · waiver priority 2
-Starters: Trevor Lawrence (QB, JAX); Bijan Robinson (RB, ATL); Javonte Williams (RB, DAL) [Questionable]; Elic Ayomanor (WR, TEN); Drake London (WR, ATL); Mike Gesicki (TE, CIN); T.J. Hockenson (TE, MIN); Tyler Bass (K, BUF); Minnesota Vikings (DEF, MIN)
-Bench: Adonai Mitchell (WR, NYJ); Dylan Sampson (RB, CLE); Kyle Monangai (RB, CHI); Dalton Schultz (TE, HOU); Tee Higgins (WR, CIN)
+Starters: Trevor Lawrence (QB, JAX); Bijan Robinson (RB, ATL); Kyle Monangai (RB, CHI); Tee Higgins (WR, CIN); Drake London (WR, ATL); Mike Gesicki (TE, CIN); T.J. Hockenson (TE, MIN); Tyler Bass (K, BUF); Minnesota Vikings (DEF, MIN)
+Bench: Emanuel Wilson (RB, SEA); Adonai Mitchell (WR, NYJ); Dylan Sampson (RB, CLE); Elic Ayomanor (WR, TEN); Dalton Schultz (TE, HOU); Javonte Williams (RB, DAL) [Questionable]
 
 ### Strokin My Ditka · 4-9 · 1296.2 pts · waiver priority 11
 Starters: Bo Nix (QB, DEN); Omarion Hampton (RB, LAC); Jaylen Warren (RB, PIT); Jaxon Smith-Njigba (WR, SEA); Tetairoa McMillan (WR, CAR); Tyler Warren (TE, IND); Stefon Diggs (WR, WAS); Chase McLaughlin (K, TB); Philadelphia Eagles (DEF, PHI)
@@ -90,15 +90,16 @@ Bench: Jayden Daniels (QB, WAS); Audric Estime (RB, NO); Chris Godwin Jr. (WR, T
 IR: TreVeyon Henderson (RB, NE) [IR]
 
 ### Whiskey Sippin Kings · 3-10 · 1256.7 pts · waiver priority 9
-Starters: Bryce Young (QB, CAR); Chuba Hubbard (RB, CAR); Rhamondre Stevenson (RB, NE); Chris Olave (WR, NO); Emeka Egbuka (WR, TB); Harold Fannin Jr. (TE, CLE) [Questionable]; Quinshon Judkins (RB, CLE) [Questionable]; Evan McPherson (K, CIN); Tampa Bay Buccaneers (DEF, TB)
-Bench: Joe Milton (QB, PHI); Ashton Jeanty (RB, LV); Makai Lemon (WR, PHI); Denzel Boston (WR, CLE) [Questionable]; Pat Freiermuth (TE, PIT); Cleveland Browns (DEF, CLE)
+Starters: Bryce Young (QB, CAR); Chuba Hubbard (RB, CAR); Rhamondre Stevenson (RB, NE); Chris Olave (WR, NO); Emeka Egbuka (WR, TB); Harold Fannin Jr. (TE, CLE); Quinshon Judkins (RB, CLE) [Out]; Evan McPherson (K, CIN); Tampa Bay Buccaneers (DEF, TB)
+Bench: Joe Milton (QB, PHI); Ashton Jeanty (RB, LV); Makai Lemon (WR, PHI); Denzel Boston (WR, CLE); Pat Freiermuth (TE, PIT); Cleveland Browns (DEF, CLE)
 
 ### Team 9 · 2-11 · 1199.7 pts · waiver priority 1
 Starters: Brock Purdy (QB, SF); Chris Rodriguez Jr. (RB, JAX); Tyler Allgeier (RB, ARI); Jaylen Waddle (WR, DEN); DJ Moore (WR, BUF); Darren Waller (TE, CAR) [Questionable]; Alvin Kamara (RB, NO); Cairo Santos (K, CHI); Buffalo Bills (DEF, BUF)
-Bench: Keon Coleman (WR, BUF); Jeremiyah Love (RB, ARI) [IR]; KC Concepcion Jr. (WR, CLE) [Questionable]; Dak Prescott (QB, DAL); Puka Nacua (WR, LAR) [IR]
+Bench: Keon Coleman (WR, BUF); Jeremiyah Love (RB, ARI) [IR]; KC Concepcion Jr. (WR, CLE); Dak Prescott (QB, DAL); Puka Nacua (WR, LAR) [IR]
 IR: RJ Harvey (RB, DEN)
 
 ## Transactions, weeks 13 to 14, newest first
+- Week 14 · free_agent · complete · Fri Dec 11 07:34 PM · Team 8 · added: Emanuel Wilson (RB, SEA) to Team 8
 - Week 14 · free_agent · complete · Fri Dec 11 08:44 AM · THE ACE OF SPADES · added: Fernando Mendoza (QB, LV) to THE ACE OF SPADES · dropped: Omar Cooper Jr. (WR, NYJ) from THE ACE OF SPADES
 - Week 14 · free_agent · complete · Thu Dec 10 05:40 PM · Make Miami Great Again · added: Anthony Richardson Sr. (QB, IND) to Make Miami Great Again
 - Week 14 · free_agent · complete · Thu Dec 10 05:35 PM · Make Miami Great Again · dropped: Michael Penix Jr. (QB, ATL) [IR] from Make Miami Great Again
@@ -121,7 +122,7 @@ IR: RJ Harvey (RB, DEN)
 - Week 13 · free_agent · complete · Thu Dec 03 06:29 PM · Make Miami Great Again · added: Michael Penix Jr. (QB, ATL) [IR] to Make Miami Great Again · dropped: Baker Mayfield (QB, TB) from Make Miami Great Again
 - Week 13 · free_agent · complete · Thu Dec 03 06:28 PM · Make Miami Great Again · added: Brandon McManus (K, LAR) to Make Miami Great Again · dropped: Drew Stevens (K, WAS) from Make Miami Great Again
 - Week 13 · free_agent · complete · Thu Dec 03 06:27 PM · Make Miami Great Again · added: AJ Barner (TE, SEA) to Make Miami Great Again · dropped: Juwan Johnson (TE, NO) from Make Miami Great Again
-- Week 13 · free_agent · complete · Thu Dec 03 06:27 PM · Make Miami Great Again · added: Sean Tucker (RB, TB) to Make Miami Great Again · dropped: Emanuel Wilson (RB, SEA) [Questionable] from Make Miami Great Again
+- Week 13 · free_agent · complete · Thu Dec 03 06:27 PM · Make Miami Great Again · added: Sean Tucker (RB, TB) to Make Miami Great Again · dropped: Emanuel Wilson (RB, SEA) from Make Miami Great Again
 - Week 13 · free_agent · complete · Wed Dec 02 05:31 PM · THE ACE OF SPADES · added: Sam Darnold (QB, SEA) to THE ACE OF SPADES · dropped: Drake Maye (QB, NE) [Out] from THE ACE OF SPADES
 - Week 13 · free_agent · complete · Wed Dec 02 05:04 AM · Drunk To Taste This CHX · added: Will Shipley (RB, PHI) to Drunk To Taste This CHX · dropped: Antonio Williams (WR, WAS) [Out] from Drunk To Taste This CHX
 
@@ -144,20 +145,19 @@ IR: RJ Harvey (RB, DEN)
 - Baker Mayfield (QB, TB) · dropped by Make Miami Great Again on Thu Dec 3, 6:29 PM ET · free agent now
 - Drew Stevens (K, WAS) · dropped by Make Miami Great Again on Thu Dec 3, 6:28 PM ET · free agent now
 - Juwan Johnson (TE, NO) · dropped by Make Miami Great Again on Thu Dec 3, 6:27 PM ET · free agent now
-- Emanuel Wilson (RB, SEA) [Questionable] · dropped by Make Miami Great Again on Thu Dec 3, 6:27 PM ET · free agent now
 - Drake Maye (QB, NE) [Out] · dropped by THE ACE OF SPADES on Wed Dec 2, 5:31 PM ET · free agent now
 - Antonio Williams (WR, WAS) [Out] · dropped by Drunk To Taste This CHX on Wed Dec 2, 5:04 AM ET · free agent now
 
 ## Projections, week 14
 Sleeper's weekly projections (provider: rotowire), scored with this league's scoring settings. A model, not expert consensus. Per-game bonuses (100-yard games, long plays) are mostly not projected, so they are left out. K and DEF use Sleeper's standard scoring. Rank is among every projected player at the position.
 ### My roster
-- QB: Fernando Mendoza (QB, LV) · 23.8 projected · QB9
+- QB: Fernando Mendoza (QB, LV) · 23.8 projected · QB10
 - RB: Kenneth Walker III (RB, KC) · 19.4 projected · RB2
-- RB: Saquon Barkley (RB, PHI) · 12.0 projected · RB16
+- RB: Saquon Barkley (RB, PHI) · 12.0 projected · RB15
 - WR: Rashee Rice (WR, KC) · 8.2 projected · WR23
-- WR: Rome Odunze (WR, CHI) · 8.4 projected · WR21
-- TE: George Kittle (TE, SF) · 9.1 projected · TE2
-- FLEX: Mike Evans (WR, SF) [Questionable] · 10.6 projected · WR8
+- WR: Rome Odunze (WR, CHI) · 9.3 projected · WR16
+- TE: George Kittle (TE, SF) · 9.0 projected · TE2
+- FLEX: Mike Evans (WR, SF) [Questionable] · 10.5 projected · WR9
 - K: Jake Bates (K, DET) · 9.1 projected (Sleeper standard) · K3
 - DEF: Chicago Bears (DEF, CHI) · 11.4 projected (Sleeper standard) · DEF1
 - BN: Sione Vaki (RB, DET) · 4.7 projected · RB47
@@ -169,7 +169,7 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 ### Opponent's starters
 - QB: C.J. Stroud (QB, HOU) · 26.9 projected · QB1
 - RB: Derrick Henry (RB, BAL) · 13.1 projected · RB11
-- RB: Kyren Williams (RB, LAR) [Questionable] · 7.2 projected · RB32
+- RB: Kyren Williams (RB, LAR) · 7.0 projected · RB32
 - WR: Jameson Williams (WR, DET) · 9.6 projected · WR14
 - WR: Carnell Tate (WR, TEN) · 9.7 projected · WR13
 - TE: Travis Kelce (TE, KC) · 8.3 projected · TE3
@@ -180,18 +180,18 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - Geno Smith (QB, NYJ) · 22.9 projected · QB13
 - Justin Herbert (QB, LAC) · 20.6 projected · QB16
 - Baker Mayfield (QB, TB) · 19.5 projected · QB20 · free agent now
-- Samaje Perine (RB, CIN) · 6.3 projected · RB38 · free agent now
+- Raheim Sanders (RB, CLE) · 7.7 projected · RB30
+- Samaje Perine (RB, CIN) · 6.2 projected · RB38 · free agent now
 - Keaton Mitchell (RB, LAC) · 5.7 projected · RB40
-- Emanuel Wilson (RB, SEA) [Questionable] · 5.1 projected · RB43 · free agent now
-- Mike Washington Jr. (RB, LV) · 4.9 projected · RB45
+- Mike Washington Jr. (RB, LV) · 4.8 projected · RB45
 - Emari Demercado (RB, HOU) · 4.5 projected · RB48
-- Jordan Addison (WR, MIN) · 6.8 projected · WR29
+- Jordan Addison (WR, MIN) · 6.8 projected · WR30
 - Omar Cooper Jr. (WR, NYJ) · 6.2 projected · WR34 · on waivers until Sun Dec 13, 8:44 AM ET
-- Konata Mumpfield (WR, LAR) · 6.0 projected · WR36 · free agent now
+- Konata Mumpfield (WR, LAR) · 5.9 projected · WR37 · free agent now
 - Treylon Burks (WR, WAS) · 5.7 projected · WR40
 - Mack Hollins (WR, NE) · 5.6 projected · WR41 · free agent now
 - Chig Okonkwo (TE, WAS) · 5.3 projected · TE12
-- David Njoku (TE, LAC) [Questionable] · 4.2 projected · TE21
+- David Njoku (TE, LAC) · 4.2 projected · TE21
 - Mark Andrews (TE, BAL) · 4.0 projected · TE22
 - Spencer Shrader (K, IND) · 9.3 projected (Sleeper standard) · K1
 - Justin Tucker (K, KC) · 8.2 projected (Sleeper standard) · K9
@@ -200,30 +200,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - Las Vegas Raiders (DEF, LV) · 7.8 projected (Sleeper standard) · DEF10
 
 ## Trending adds across Sleeper, last 24 hours
-- Sione Vaki (RB, DET) · 339,227 adds · on my roster
-- Isiah Pacheco (RB, DET) [IR] · 302,000 adds · AVAILABLE in my league
-- Cleveland Browns (DEF, CLE) · 264,915 adds · rostered by Whiskey Sippin Kings
-- Matt Gay (K, LV) · 235,650 adds · rostered by Springfield Atoms
-- Fernando Mendoza (QB, LV) · 178,536 adds · on my roster
-- Las Vegas Raiders (DEF, LV) · 169,044 adds · AVAILABLE in my league
-- Shedeur Sanders (QB, CLE) · 147,752 adds · AVAILABLE in my league
-- Darren Waller (TE, CAR) [Questionable] · 140,526 adds · rostered by Team 9
-- Brenton Strange (TE, JAX) · 136,620 adds · rostered by FuelTheJET
-- Pat Bryant (WR, DEN) · 134,640 adds · on my roster
-- Jordan Addison (WR, MIN) · 125,091 adds · AVAILABLE in my league
-- Cairo Santos (K, CHI) · 116,823 adds · rostered by Team 9
-- Audric Estime (RB, NO) · 113,496 adds · rostered by Strokin My Ditka
-- Justin Tucker (K, KC) · 110,940 adds · AVAILABLE in my league
-- Omar Cooper Jr. (WR, NYJ) · 107,200 adds · AVAILABLE in my league
-- Jacksonville Jaguars (DEF, JAX) · 92,142 adds · rostered by Thoroughbred Cheesehead
-- Tyler Higbee (TE, LAR) · 84,870 adds · rostered by Thoroughbred Cheesehead
-- Eli Raridon (TE, NE) · 83,167 adds · AVAILABLE in my league
-- Konata Mumpfield (WR, LAR) · 82,044 adds · AVAILABLE in my league
-- Dylan Sampson (RB, CLE) · 80,840 adds · rostered by Team 8
-- Keaton Mitchell (RB, LAC) · 57,213 adds · AVAILABLE in my league
-- Tre Tucker (WR, LV) · 56,682 adds · rostered by Springfield Atoms
-- Detroit Lions (DEF, DET) · 56,331 adds · rostered by Drunk To Taste This CHX
-- AJ Barner (TE, SEA) · 52,530 adds · rostered by Make Miami Great Again
-- Jake Bates (K, DET) · 51,488 adds · on my roster
+- Raheim Sanders (RB, CLE) · 365,464 adds · AVAILABLE in my league
+- Dylan Sampson (RB, CLE) · 265,600 adds · rostered by Team 8
+- Sione Vaki (RB, DET) · 124,971 adds · on my roster
+- Isiah Pacheco (RB, DET) [IR] · 95,944 adds · AVAILABLE in my league
+- Brenton Strange (TE, JAX) · 71,460 adds · rostered by FuelTheJET
+- Cleveland Browns (DEF, CLE) · 65,513 adds · rostered by Whiskey Sippin Kings
+- Jaylen Wright (RB, MIA) · 64,582 adds · AVAILABLE in my league
+- Fernando Mendoza (QB, LV) · 51,720 adds · on my roster
+- Matt Gay (K, LV) · 50,120 adds · rostered by Springfield Atoms
+- Omar Cooper Jr. (WR, NYJ) · 48,552 adds · AVAILABLE in my league
+- Las Vegas Raiders (DEF, LV) · 46,230 adds · AVAILABLE in my league
+- Shedeur Sanders (QB, CLE) · 45,000 adds · AVAILABLE in my league
+- Audric Estime (RB, NO) · 41,421 adds · rostered by Strokin My Ditka
+- Pat Bryant (WR, DEN) · 39,440 adds · on my roster
+- Konata Mumpfield (WR, LAR) · 35,694 adds · AVAILABLE in my league
+- Darren Waller (TE, CAR) [Questionable] · 34,029 adds · rostered by Team 9
+- Tyler Higbee (TE, LAR) · 31,347 adds · rostered by Thoroughbred Cheesehead
+- Cairo Santos (K, CHI) · 27,503 adds · rostered by Team 9
+- Jacksonville Jaguars (DEF, JAX) · 27,444 adds · rostered by Thoroughbred Cheesehead
+- Emanuel Wilson (RB, SEA) · 27,189 adds · rostered by Team 8
+- Tre Tucker (WR, LV) · 25,818 adds · rostered by Springfield Atoms
+- Justin Tucker (K, KC) · 25,668 adds · AVAILABLE in my league
+- Keaton Mitchell (RB, LAC) · 25,515 adds · AVAILABLE in my league
+- Michael Mayer (TE, LV) · 24,687 adds · AVAILABLE in my league
+- Cade Otton (TE, TB) · 20,868 adds · AVAILABLE in my league
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
