@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Wednesday December 16, 2026 04:53 AM ET · Season 2026 · NFL week 15
+Generated Wednesday December 16, 2026 02:57 PM ET · Season 2026 · NFL week 15
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -53,8 +53,8 @@ Starters: Joe Burrow (QB, CIN); James Cook III (RB, BUF); Bucky Irving (RB, TB);
 Bench: Marvin Harrison Jr. (WR, HOU); Caleb Douglas (WR, MIA) [Questionable]; Deebo Samuel Sr. (WR, SF) [Questionable]; Rico Dowdle (RB, PIT); Sean Tucker (RB, TB); New Orleans Saints (DEF, NO)
 
 ### Drunk To Taste This CHX · 9-5 · 1462.2 pts · waiver priority 5
-Starters: C.J. Stroud (QB, HOU); Derrick Henry (RB, BAL); Kyren Williams (RB, LAR); Jameson Williams (WR, DET); Carnell Tate (WR, TEN); Travis Kelce (TE, KC); Ladd McConkey (WR, LAC); Jason Myers (K, SEA); Detroit Lions (DEF, DET)
-Bench: Braelon Allen (RB, NYJ); Will Shipley (RB, PHI); Jason Sanders (K, NYJ); J.K. Dobbins (RB, JAX); Garrett Wilson (WR, NYJ); Josh Downs (WR, KC)
+Starters: C.J. Stroud (QB, HOU); Derrick Henry (RB, BAL); Kyren Williams (RB, LAR); Jameson Williams (WR, DET); Carnell Tate (WR, TEN); Travis Kelce (TE, KC); Garrett Wilson (WR, NYJ); Jason Myers (K, SEA); Detroit Lions (DEF, DET)
+Bench: Braelon Allen (RB, NYJ); Will Shipley (RB, PHI); Ladd McConkey (WR, LAC); Jason Sanders (K, NYJ); J.K. Dobbins (RB, JAX); Josh Downs (WR, KC)
 
 ### Make Miami Great Again · 9-5 · 1425.5 pts · waiver priority 3
 Starters: Anthony Richardson Sr. (QB, IND); Bhayshul Tuten (RB, JAX); Josh Jacobs (RB, GB); Nico Collins (WR, HOU); DK Metcalf (WR, PIT); Brock Bowers (TE, LV); Luther Burden III (WR, CHI); Brandon McManus (K, LAR); Green Bay Packers (DEF, GB)
@@ -62,8 +62,8 @@ Bench: MarShawn Lloyd (RB, GB); AJ Barner (TE, SEA); Raheim Sanders (RB, CLE); J
 IR: Brian Robinson Jr. (RB, ATL) [IR]
 
 ### Springfield Atoms · 8-6 · 1448.5 pts · waiver priority 4
-Starters: Josh Allen (QB, BUF); Travis Etienne Jr. (RB, NO); Woody Marks (RB, HOU); Tre Tucker (WR, LV); Khalil Shakir (WR, BUF); Sam LaPorta (TE, DET); Isaiah Likely (TE, NYG); Matt Gay (K, LV); Denver Broncos (DEF, DEN)
-Bench: Brandon Aubrey (K, DAL); Jonathon Brooks (RB, CAR); Devaughn Vele (WR, NO); Jared Goff (QB, DET); David Montgomery (RB, HOU) [IR]; CeeDee Lamb (WR, DAL) [Questionable]
+Starters: Josh Allen (QB, BUF); Travis Etienne Jr. (RB, NO); Woody Marks (RB, HOU); CeeDee Lamb (WR, DAL) [Questionable]; Khalil Shakir (WR, BUF); Isaiah Likely (TE, NYG); Tre Tucker (WR, LV); Matt Gay (K, LV); Denver Broncos (DEF, DEN)
+Bench: Sam LaPorta (TE, DET); Brandon Aubrey (K, DAL); Jonathon Brooks (RB, CAR); Devaughn Vele (WR, NO); Josh Williams (RB, TB); Jared Goff (QB, DET)
 IR: Kenny Gainwell (RB, TB) [IR]
 
 ### Young Blood · 7-7 · 1513.0 pts · waiver priority 8
@@ -99,6 +99,7 @@ Bench: Keon Coleman (WR, BUF); Jeremiyah Love (RB, ARI) [IR]; KC Concepcion Jr. 
 IR: RJ Harvey (RB, DEN)
 
 ## Transactions, weeks 14 to 15, newest first
+- Week 15 · free_agent · complete · Wed Dec 16 06:37 AM · Springfield Atoms · added: Josh Williams (RB, TB) to Springfield Atoms · dropped: David Montgomery (RB, HOU) [IR] from Springfield Atoms
 - Week 14 · waiver · complete · Tue Dec 15 11:08 PM · Thoroughbred Cheesehead · added: Sean Tucker (RB, TB) to Thoroughbred Cheesehead · dropped: Tyler Higbee (TE, LAR) from Thoroughbred Cheesehead · bid $128 · note: Your waiver claim was processed successfully!
 - Week 14 · waiver · complete · Tue Dec 15 11:07 PM · Thoroughbred Cheesehead · added: New Orleans Saints (DEF, NO) to Thoroughbred Cheesehead · dropped: Tank Dell (WR, HOU) from Thoroughbred Cheesehead · bid $0 · note: Your waiver claim was processed successfully!
 - Week 14 · waiver · complete · Mon Dec 14 02:19 PM · FuelTheJET · added: Ted Hurst III (WR, TB) to FuelTheJET · dropped: Brenton Strange (TE, JAX) from FuelTheJET · bid $11 · note: Your waiver claim was processed successfully!
@@ -112,6 +113,7 @@ IR: RJ Harvey (RB, DEN)
 - Week 14 · free_agent · complete · Wed Dec 09 07:53 AM · Springfield Atoms · added: Matt Gay (K, LV) to Springfield Atoms · dropped: Los Angeles Rams (DEF, LAR) from Springfield Atoms
 
 ## Dropped in the last 14 days, still unrostered
+- David Montgomery (RB, HOU) [IR] · dropped by Springfield Atoms on Wed Dec 16, 6:37 AM ET · on waivers until Fri Dec 18, 6:37 AM ET
 - Tyler Higbee (TE, LAR) · dropped by Thoroughbred Cheesehead on Wed Dec 16, 3:08 AM ET · on waivers until Fri Dec 18, 3:08 AM ET
 - Tank Dell (WR, HOU) · dropped by Thoroughbred Cheesehead on Wed Dec 16, 3:08 AM ET · on waivers until Fri Dec 18, 3:08 AM ET
 - Brenton Strange (TE, JAX) · dropped by FuelTheJET on Wed Dec 16, 3:08 AM ET · on waivers until Fri Dec 18, 3:08 AM ET
@@ -124,47 +126,47 @@ IR: RJ Harvey (RB, DEN)
 ## Projections, week 15
 Sleeper's weekly projections (provider: rotowire), scored with this league's scoring settings. A model, not expert consensus. Per-game bonuses (100-yard games, long plays) are mostly not projected, so they are left out. K and DEF use Sleeper's standard scoring. Rank is among every projected player at the position.
 ### My roster
-- QB: Fernando Mendoza (QB, LV) · 21.4 projected · QB19
-- RB: Kenneth Walker III (RB, KC) · 18.7 projected · RB1
-- RB: Saquon Barkley (RB, PHI) · 8.7 projected · RB28
-- WR: Rome Odunze (WR, CHI) · 9.4 projected · WR19
-- WR: Mike Evans (WR, SF) [Questionable] · 11.6 projected · WR10
-- TE: George Kittle (TE, SF) · 10.0 projected · TE2
-- FLEX: Sione Vaki (RB, DET) [Questionable] · 1.3 projected · RB77
-- K: Jake Bates (K, DET) · 7.6 projected (Sleeper standard) · K22
+- QB: Fernando Mendoza (QB, LV) · 21.5 projected · QB19
+- RB: Kenneth Walker III (RB, KC) · 19.7 projected · RB1
+- RB: Saquon Barkley (RB, PHI) · 8.8 projected · RB27
+- WR: Rome Odunze (WR, CHI) · 9.9 projected · WR17
+- WR: Mike Evans (WR, SF) [Questionable] · 11.5 projected · WR9
+- TE: George Kittle (TE, SF) · 10.1 projected · TE2
+- FLEX: Sione Vaki (RB, DET) [Questionable] · 1.2 projected · RB77
+- K: Jake Bates (K, DET) · 7.5 projected (Sleeper standard) · K22
 - DEF: Chicago Bears (DEF, CHI) · 4.7 projected (Sleeper standard) · DEF28
-- BN: Rashee Rice (WR, KC) · 7.9 projected · WR28
-- BN: Pat Bryant (WR, DEN) · 7.1 projected · WR35
-- BN: Emmett Johnson (RB, KC) · 5.3 projected · RB44
-- BN: Sam Darnold (QB, SEA) · 22.4 projected · QB16
-- BN: Chase Brown (RB, CIN) · 9.8 projected · RB23
+- BN: Rashee Rice (WR, KC) · 6.9 projected · WR37
+- BN: Pat Bryant (WR, DEN) · 7.5 projected · WR28
+- BN: Emmett Johnson (RB, KC) · 5.2 projected · RB45
+- BN: Sam Darnold (QB, SEA) · 24.0 projected · QB11
+- BN: Chase Brown (RB, CIN) · 10.7 projected · RB19
 - BN: Houston Texans (DEF, HOU) · 7.7 projected (Sleeper standard) · DEF12
 ### Opponent's starters
-- QB: Bo Nix (QB, DEN) · 22.8 projected · QB14
-- RB: Omarion Hampton (RB, LAC) · 9.8 projected · RB22
-- RB: Jaylen Warren (RB, PIT) · 10.0 projected · RB21
-- WR: Jaxon Smith-Njigba (WR, SEA) · 17.8 projected · WR1
-- WR: Tetairoa McMillan (WR, CAR) · 10.9 projected · WR12
+- QB: Bo Nix (QB, DEN) · 23.1 projected · QB16
+- RB: Omarion Hampton (RB, LAC) · 9.8 projected · RB24
+- RB: Jaylen Warren (RB, PIT) · 9.8 projected · RB25
+- WR: Jaxon Smith-Njigba (WR, SEA) · 18.3 projected · WR1
+- WR: Tetairoa McMillan (WR, CAR) · 11.1 projected · WR10
 - TE: Tyler Warren (TE, IND) · 6.3 projected · TE9
-- FLEX: Stefon Diggs (WR, WAS) · 7.6 projected · WR29
+- FLEX: Stefon Diggs (WR, WAS) · 7.5 projected · WR29
 - K: Chase McLaughlin (K, TB) · 8.4 projected (Sleeper standard) · K10
 - DEF: Philadelphia Eagles (DEF, PHI) · 5.3 projected (Sleeper standard) · DEF26
 ### Best available by projection (on no roster in my league)
-- Geno Smith (QB, NYJ) · 26.2 projected · QB5
-- Matthew Stafford (QB, LAR) · 25.0 projected · QB8
-- Baker Mayfield (QB, TB) · 22.1 projected · QB17
-- Samaje Perine (RB, CIN) · 9.0 projected · RB27
-- Jawhar Jordan (RB, HOU) · 8.0 projected · RB32
-- Tyrone Tracy Jr. (RB, NYG) · 7.6 projected · RB36
-- Seth McGowan (RB, IND) [Questionable] · 5.0 projected · RB45
-- Mike Washington Jr. (RB, LV) · 4.3 projected · RB51
-- Omar Cooper Jr. (WR, NYJ) · 7.3 projected · WR33 · free agent now
-- Jordan Addison (WR, MIN) · 6.7 projected · WR38
-- Harrison Wallace III (WR, ARI) · 5.9 projected · WR43
-- Quentin Johnston (WR, LAC) · 5.7 projected · WR46
-- Treylon Burks (WR, WAS) · 5.5 projected · WR48
+- Geno Smith (QB, NYJ) · 26.2 projected · QB6
+- Matthew Stafford (QB, LAR) · 25.5 projected · QB7
+- Baker Mayfield (QB, TB) · 24.1 projected · QB9
+- Samaje Perine (RB, CIN) · 8.1 projected · RB31
+- Jawhar Jordan (RB, HOU) · 7.5 projected · RB36
+- Tyrone Tracy Jr. (RB, NYG) · 7.5 projected · RB37
+- Seth McGowan (RB, IND) [Questionable] · 5.1 projected · RB46
+- Austin Ekeler (RB, WAS) · 4.3 projected · RB53
+- Omar Cooper Jr. (WR, NYJ) · 7.2 projected · WR35 · free agent now
+- Konata Mumpfield (WR, LAR) · 7.0 projected · WR36
+- Jordan Addison (WR, MIN) · 6.6 projected · WR39
+- Quentin Johnston (WR, LAC) · 5.9 projected · WR44
+- Harrison Wallace III (WR, ARI) · 5.8 projected · WR46
 - Brenton Strange (TE, JAX) · 5.4 projected · TE14 · on waivers until Fri Dec 18, 3:08 AM ET
-- Tyler Higbee (TE, LAR) · 5.2 projected · TE16 · on waivers until Fri Dec 18, 3:08 AM ET
+- Tyler Higbee (TE, LAR) · 5.2 projected · TE15 · on waivers until Fri Dec 18, 3:08 AM ET
 - Chig Okonkwo (TE, WAS) · 5.0 projected · TE17
 - Spencer Shrader (K, IND) · 9.8 projected (Sleeper standard) · K1
 - Trey Smack (K, GB) · 8.7 projected (Sleeper standard) · K6
@@ -173,30 +175,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - New York Jets (DEF, NYJ) · 8.0 projected (Sleeper standard) · DEF9
 
 ## Trending adds across Sleeper, last 24 hours
-- Sean Tucker (RB, TB) · 4,834,080 adds · rostered by Thoroughbred Cheesehead
-- Josh Williams (RB, TB) · 1,516,158 adds · AVAILABLE in my league
-- Raheim Sanders (RB, CLE) · 1,331,832 adds · rostered by Make Miami Great Again
-- Ted Hurst III (WR, TB) · 764,784 adds · rostered by FuelTheJET
-- Cade Otton (TE, TB) · 693,618 adds · AVAILABLE in my league
-- Tommy Tremble (TE, CAR) · 444,056 adds · AVAILABLE in my league
-- Quentin Johnston (WR, LAC) · 429,996 adds · AVAILABLE in my league
-- Jason Sanders (K, NYJ) · 408,510 adds · rostered by Drunk To Taste This CHX
-- Washington Commanders (DEF, WAS) · 397,110 adds · AVAILABLE in my league
-- Tyler Higbee (TE, LAR) · 210,150 adds · AVAILABLE in my league
-- Pat Bryant (WR, DEN) · 201,784 adds · on my roster
-- Tampa Bay Buccaneers (DEF, TB) · 200,525 adds · rostered by Whiskey Sippin Kings
-- Isiah Pacheco (RB, DET) · 190,928 adds · rostered by Make Miami Great Again
-- Xavier Hutchinson (WR, HOU) · 189,574 adds · AVAILABLE in my league
-- Jonnu Smith (TE, GB) · 177,821 adds · AVAILABLE in my league
-- Justice Hill (RB, BAL) · 137,691 adds · rostered by Make Miami Great Again
-- Green Bay Packers (DEF, GB) · 134,197 adds · rostered by Make Miami Great Again
-- Shedeur Sanders (QB, CLE) · 126,024 adds · AVAILABLE in my league
-- Kaelon Black (RB, SF) · 97,741 adds · rostered by FuelTheJET
-- Spencer Rattler (QB, NO) · 96,600 adds · AVAILABLE in my league
-- Khalil Shakir (WR, BUF) · 96,237 adds · rostered by Springfield Atoms
-- New York Jets (DEF, NYJ) · 94,084 adds · AVAILABLE in my league
-- Omar Cooper Jr. (WR, NYJ) · 88,928 adds · AVAILABLE in my league
-- San Francisco 49ers (DEF, SF) · 87,792 adds · rostered by Young Blood
-- Matthew Stafford (QB, LAR) · 87,507 adds · AVAILABLE in my league
+- Sean Tucker (RB, TB) · 5,947,830 adds · rostered by Thoroughbred Cheesehead
+- Josh Williams (RB, TB) · 2,656,962 adds · rostered by Springfield Atoms
+- Raheim Sanders (RB, CLE) · 1,050,592 adds · rostered by Make Miami Great Again
+- Ted Hurst III (WR, TB) · 741,504 adds · rostered by FuelTheJET
+- Cade Otton (TE, TB) · 631,368 adds · AVAILABLE in my league
+- Washington Commanders (DEF, WAS) · 490,098 adds · AVAILABLE in my league
+- Quentin Johnston (WR, LAC) · 464,212 adds · AVAILABLE in my league
+- Jason Sanders (K, NYJ) · 402,850 adds · rostered by Drunk To Taste This CHX
+- Tommy Tremble (TE, CAR) · 384,844 adds · AVAILABLE in my league
+- Tampa Bay Buccaneers (DEF, TB) · 192,355 adds · rostered by Whiskey Sippin Kings
+- Tyler Higbee (TE, LAR) · 188,883 adds · AVAILABLE in my league
+- Jonnu Smith (TE, GB) · 185,941 adds · AVAILABLE in my league
+- Xavier Hutchinson (WR, HOU) · 174,153 adds · AVAILABLE in my league
+- Pat Bryant (WR, DEN) · 170,840 adds · on my roster
+- Isiah Pacheco (RB, DET) · 165,080 adds · rostered by Make Miami Great Again
+- Justice Hill (RB, BAL) · 136,944 adds · rostered by Make Miami Great Again
+- Shedeur Sanders (QB, CLE) · 126,216 adds · AVAILABLE in my league
+- New York Jets (DEF, NYJ) · 114,078 adds · AVAILABLE in my league
+- Khalil Shakir (WR, BUF) · 113,418 adds · rostered by Springfield Atoms
+- Green Bay Packers (DEF, GB) · 112,720 adds · rostered by Make Miami Great Again
+- Kaelon Black (RB, SF) · 97,216 adds · rostered by FuelTheJET
+- Matthew Stafford (QB, LAR) · 94,239 adds · AVAILABLE in my league
+- Emanuel Wilson (RB, SEA) · 89,541 adds · rostered by Team 8
+- Spencer Rattler (QB, NO) · 88,640 adds · AVAILABLE in my league
+- Omar Cooper Jr. (WR, NYJ) · 85,000 adds · AVAILABLE in my league
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
