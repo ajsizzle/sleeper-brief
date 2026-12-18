@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Thursday December 17, 2026 07:47 PM ET · Season 2026 · NFL week 15
+Generated Friday December 18, 2026 01:46 AM ET · Season 2026 · NFL week 15
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -67,8 +67,8 @@ Bench: Sam LaPorta (TE, DET); Brandon Aubrey (K, DAL); Jonathon Brooks (RB, CAR)
 IR: Kenny Gainwell (RB, TB) [IR]
 
 ### Young Blood · 7-7 · 1513.0 pts · waiver priority 8
-Starters: Kirk Cousins (QB, MIN); Jonathan Taylor (RB, IND); D'Andre Swift (RB, CHI); George Pickens (WR, DAL); Justin Jefferson (WR, MIN); Hunter Henry (TE, NE); Aaron Jones Sr. (RB, MIN); Will Reichard (K, MIN); San Francisco 49ers (DEF, SF)
-Bench: Caleb Williams (QB, CHI); Jalen Coker (WR, CAR); Sam Roush (TE, CHI); Tony Pollard (RB, TEN) [Questionable]; Tutu Atwell (WR, LAR); Pittsburgh Steelers (DEF, PIT)
+Starters: Caleb Williams (QB, CHI); Jonathan Taylor (RB, IND); D'Andre Swift (RB, CHI); George Pickens (WR, DAL); Justin Jefferson (WR, MIN); Hunter Henry (TE, NE); Tony Pollard (RB, TEN) [Questionable]; Will Reichard (K, MIN); San Francisco 49ers (DEF, SF)
+Bench: Jalen Coker (WR, CAR); Kirk Cousins (QB, MIN); Sam Roush (TE, CHI); Aaron Jones Sr. (RB, MIN); Tutu Atwell (WR, LAR); Pittsburgh Steelers (DEF, PIT)
 IR: Davante Adams (WR, LAR) [IR]
 
 ### THE ACE OF SPADES (me) · 7-7 · 1454.8 pts · waiver priority 10
@@ -129,7 +129,7 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - QB: Sam Darnold (QB, SEA) · 23.6 projected · QB13
 - RB: Kenneth Walker III (RB, KC) · 19.7 projected · RB1
 - RB: Saquon Barkley (RB, PHI) · 9.0 projected · RB27
-- WR: Rome Odunze (WR, CHI) · 9.8 projected · WR17
+- WR: Rome Odunze (WR, CHI) · 9.9 projected · WR17
 - WR: Mike Evans (WR, SF) [Questionable] · 11.2 projected · WR9
 - TE: George Kittle (TE, SF) · 9.8 projected · TE2
 - FLEX: Chase Brown (RB, CIN) · 10.7 projected · RB18
@@ -139,7 +139,7 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - BN: Sione Vaki (RB, DET) [Questionable] · 1.2 projected · RB77
 - BN: Pat Bryant (WR, DEN) · 7.5 projected · WR28
 - BN: Fernando Mendoza (QB, LV) · 21.5 projected · QB18
-- BN: Emmett Johnson (RB, KC) · 5.2 projected · RB46
+- BN: Emmett Johnson (RB, KC) · 5.2 projected · RB47
 - BN: Houston Texans (DEF, HOU) · 7.7 projected (Sleeper standard) · DEF12
 ### Opponent's starters
 - QB: Bo Nix (QB, DEN) · 23.1 projected · QB15
@@ -156,7 +156,7 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - Matthew Stafford (QB, LAR) · 25.4 projected · QB7
 - Baker Mayfield (QB, TB) · 24.1 projected · QB9
 - Samaje Perine (RB, CIN) · 8.1 projected · RB31
-- Jawhar Jordan (RB, HOU) · 7.6 projected · RB36
+- Jawhar Jordan (RB, HOU) · 7.8 projected · RB34
 - Tyrone Tracy Jr. (RB, NYG) · 7.4 projected · RB37
 - Seth McGowan (RB, IND) [Questionable] · 5.3 projected · RB45
 - Austin Ekeler (RB, WAS) · 4.3 projected · RB53
@@ -175,30 +175,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - New York Giants (DEF, NYG) · 8.0 projected (Sleeper standard) · DEF9
 
 ## Trending adds across Sleeper, last 24 hours
-- Josh Williams (RB, TB) · 810,333 adds · rostered by Springfield Atoms
-- Sean Tucker (RB, TB) · 512,343 adds · rostered by Thoroughbred Cheesehead
-- Cade Otton (TE, TB) · 236,844 adds · AVAILABLE in my league
-- Tommy Tremble (TE, CAR) · 209,876 adds · AVAILABLE in my league
-- Washington Commanders (DEF, WAS) · 200,382 adds · AVAILABLE in my league
-- Jason Sanders (K, NYJ) · 160,120 adds · rostered by Drunk To Taste This CHX
-- Raheim Sanders (RB, CLE) · 149,432 adds · rostered by Make Miami Great Again
-- Ted Hurst III (WR, TB) · 147,294 adds · rostered by FuelTheJET
-- Quentin Johnston (WR, LAC) · 92,477 adds · AVAILABLE in my league
-- Emanuel Wilson (RB, SEA) · 72,180 adds · rostered by Team 8
-- Tyler Higbee (TE, LAR) · 69,687 adds · AVAILABLE in my league
-- Konata Mumpfield (WR, LAR) [Questionable] · 63,810 adds · AVAILABLE in my league
-- Pat Bryant (WR, DEN) · 61,968 adds · on my roster
-- Shedeur Sanders (QB, CLE) · 58,232 adds · AVAILABLE in my league
-- Tampa Bay Buccaneers (DEF, TB) · 56,745 adds · rostered by Whiskey Sippin Kings
-- Matthew Stafford (QB, LAR) · 50,877 adds · AVAILABLE in my league
-- Jonnu Smith (TE, GB) · 46,326 adds · AVAILABLE in my league
-- Omar Cooper Jr. (WR, NYJ) · 41,104 adds · AVAILABLE in my league
-- Isiah Pacheco (RB, DET) · 40,464 adds · rostered by Make Miami Great Again
-- Khalil Shakir (WR, BUF) · 40,374 adds · rostered by Springfield Atoms
-- Geno Smith (QB, NYJ) · 40,140 adds · AVAILABLE in my league
-- New York Jets (DEF, NYJ) · 39,802 adds · AVAILABLE in my league
-- Justice Hill (RB, BAL) · 37,314 adds · rostered by Make Miami Great Again
-- Jacory Croskey-Merritt (RB, WAS) · 35,280 adds · rostered by Thoroughbred Cheesehead
-- Kaelon Black (RB, SF) · 34,328 adds · rostered by FuelTheJET
+- Josh Williams (RB, TB) · 703,422 adds · rostered by Springfield Atoms
+- Sean Tucker (RB, TB) · 361,422 adds · rostered by Thoroughbred Cheesehead
+- Tommy Tremble (TE, CAR) · 336,992 adds · AVAILABLE in my league
+- Cade Otton (TE, TB) · 211,422 adds · AVAILABLE in my league
+- Washington Commanders (DEF, WAS) · 210,735 adds · AVAILABLE in my league
+- Jason Sanders (K, NYJ) · 160,935 adds · rostered by Drunk To Taste This CHX
+- Raheim Sanders (RB, CLE) · 132,464 adds · rostered by Make Miami Great Again
+- Ted Hurst III (WR, TB) · 125,700 adds · rostered by FuelTheJET
+- Emanuel Wilson (RB, SEA) · 100,287 adds · rostered by Team 8
+- Quentin Johnston (WR, LAC) · 81,837 adds · AVAILABLE in my league
+- Konata Mumpfield (WR, LAR) [Questionable] · 78,075 adds · AVAILABLE in my league
+- Tyler Higbee (TE, LAR) · 64,854 adds · AVAILABLE in my league
+- Shedeur Sanders (QB, CLE) · 61,576 adds · AVAILABLE in my league
+- Tampa Bay Buccaneers (DEF, TB) · 58,945 adds · rostered by Whiskey Sippin Kings
+- Pat Bryant (WR, DEN) · 58,824 adds · on my roster
+- Matthew Stafford (QB, LAR) · 53,928 adds · AVAILABLE in my league
+- Geno Smith (QB, NYJ) · 43,928 adds · AVAILABLE in my league
+- New York Jets (DEF, NYJ) · 43,034 adds · AVAILABLE in my league
+- Jonnu Smith (TE, GB) · 41,174 adds · AVAILABLE in my league
+- Kaelon Black (RB, SF) · 40,481 adds · rostered by FuelTheJET
+- Khalil Shakir (WR, BUF) · 38,448 adds · rostered by Springfield Atoms
+- Omar Cooper Jr. (WR, NYJ) · 38,168 adds · AVAILABLE in my league
+- Justice Hill (RB, BAL) · 35,073 adds · rostered by Make Miami Great Again
+- Jacory Croskey-Merritt (RB, WAS) · 34,668 adds · rostered by Thoroughbred Cheesehead
+- Quinn Ewers (QB, JAX) · 34,308 adds · AVAILABLE in my league
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
