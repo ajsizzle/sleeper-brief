@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Friday December 18, 2026 09:19 PM ET · Season 2026 · NFL week 15
+Generated Saturday December 19, 2026 03:14 AM ET · Season 2026 · NFL week 15
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -176,30 +176,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - New York Giants (DEF, NYG) · 8.0 projected (Sleeper standard) · DEF9
 
 ## Trending adds across Sleeper, last 24 hours
-- Tommy Tremble (TE, CAR) · 349,348 adds · AVAILABLE in my league
-- Josh Williams (RB, TB) · 332,847 adds · rostered by Springfield Atoms
-- Raheim Sanders (RB, CLE) · 293,096 adds · rostered by Make Miami Great Again
-- Sean Tucker (RB, TB) · 136,629 adds · rostered by Thoroughbred Cheesehead
-- Quinn Ewers (QB, JAX) · 133,956 adds · AVAILABLE in my league
-- Emanuel Wilson (RB, SEA) · 108,225 adds · rostered by Team 8
-- Washington Commanders (DEF, WAS) · 97,874 adds · AVAILABLE in my league
-- Jason Sanders (K, NYJ) · 86,030 adds · rostered by Drunk To Taste This CHX
-- Ted Hurst III (WR, TB) · 72,810 adds · rostered by FuelTheJET
-- Cade Otton (TE, TB) · 72,048 adds · AVAILABLE in my league
-- Shedeur Sanders (QB, CLE) · 68,816 adds · AVAILABLE in my league
-- Konata Mumpfield (WR, LAR) · 63,441 adds · AVAILABLE in my league
-- Matthew Stafford (QB, LAR) · 52,659 adds · AVAILABLE in my league
-- Geno Smith (QB, NYJ) · 44,176 adds · AVAILABLE in my league
-- Dylan Sampson (RB, CLE) · 36,075 adds · rostered by Team 8
-- Seth McGowan (RB, IND) · 33,672 adds · AVAILABLE in my league
-- Pat Bryant (WR, DEN) · 33,512 adds · on my roster
-- Tampa Bay Buccaneers (DEF, TB) · 31,065 adds · rostered by Whiskey Sippin Kings
-- Tyler Higbee (TE, LAR) · 30,663 adds · AVAILABLE in my league
-- Houston Texans (DEF, HOU) · 27,375 adds · on my roster
-- Spencer Rattler (QB, NO) · 25,776 adds · AVAILABLE in my league
-- Brandon McManus (K, LAR) · 23,976 adds · rostered by Make Miami Great Again
-- Justice Hill (RB, BAL) · 23,229 adds · rostered by Make Miami Great Again
-- Bryce Young (QB, CAR) · 22,772 adds · rostered by Whiskey Sippin Kings
-- Jonnu Smith (TE, GB) · 22,148 adds · AVAILABLE in my league
+- Raheim Sanders (RB, CLE) · 335,928 adds · rostered by Make Miami Great Again
+- Tommy Tremble (TE, CAR) · 267,104 adds · AVAILABLE in my league
+- Josh Williams (RB, TB) · 238,437 adds · rostered by Springfield Atoms
+- Quinn Ewers (QB, JAX) · 140,958 adds · AVAILABLE in my league
+- Sean Tucker (RB, TB) · 96,705 adds · rostered by Thoroughbred Cheesehead
+- Emanuel Wilson (RB, SEA) · 88,578 adds · rostered by Team 8
+- Washington Commanders (DEF, WAS) · 63,238 adds · AVAILABLE in my league
+- Jason Sanders (K, NYJ) · 62,880 adds · rostered by Drunk To Taste This CHX
+- Shedeur Sanders (QB, CLE) · 60,704 adds · AVAILABLE in my league
+- Ted Hurst III (WR, TB) · 57,642 adds · rostered by FuelTheJET
+- Cade Otton (TE, TB) · 51,588 adds · AVAILABLE in my league
+- Konata Mumpfield (WR, LAR) · 46,593 adds · AVAILABLE in my league
+- Matthew Stafford (QB, LAR) · 43,110 adds · AVAILABLE in my league
+- Geno Smith (QB, NYJ) · 36,460 adds · AVAILABLE in my league
+- Dylan Sampson (RB, CLE) · 36,440 adds · rostered by Team 8
+- Seth McGowan (RB, IND) · 33,432 adds · AVAILABLE in my league
+- Pat Bryant (WR, DEN) · 25,560 adds · on my roster
+- Houston Texans (DEF, HOU) · 25,515 adds · on my roster
+- Spencer Rattler (QB, NO) · 23,952 adds · AVAILABLE in my league
+- Tyler Higbee (TE, LAR) · 23,526 adds · AVAILABLE in my league
+- Tampa Bay Buccaneers (DEF, TB) · 20,375 adds · rostered by Whiskey Sippin Kings
+- Brandon McManus (K, LAR) · 20,128 adds · rostered by Make Miami Great Again
+- Kedon Slovis (QB, ARI) · 19,414 adds · AVAILABLE in my league
+- Justice Hill (RB, BAL) · 18,675 adds · rostered by Make Miami Great Again
+- Bryce Young (QB, CAR) · 18,576 adds · rostered by Whiskey Sippin Kings
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.

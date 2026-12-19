@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T21:19:53.352552-05:00",
+  "generated": "2026-12-19T03:14:21.930411-05:00",
   "season": "2026",
   "week": 15,
   "league": {
@@ -905,129 +905,129 @@
   },
   "trending_adds": [
     {
+      "player": "Raheim Sanders (RB, CLE)",
+      "adds": 335928,
+      "rostered_by": 7
+    },
+    {
       "player": "Tommy Tremble (TE, CAR)",
-      "adds": 349348,
+      "adds": 267104,
       "rostered_by": null
     },
     {
       "player": "Josh Williams (RB, TB)",
-      "adds": 332847,
+      "adds": 238437,
       "rostered_by": 5
     },
     {
-      "player": "Raheim Sanders (RB, CLE)",
-      "adds": 293096,
-      "rostered_by": 7
-    },
-    {
-      "player": "Sean Tucker (RB, TB)",
-      "adds": 136629,
-      "rostered_by": 4
-    },
-    {
       "player": "Quinn Ewers (QB, JAX)",
-      "adds": 133956,
+      "adds": 140958,
       "rostered_by": null
     },
     {
+      "player": "Sean Tucker (RB, TB)",
+      "adds": 96705,
+      "rostered_by": 4
+    },
+    {
       "player": "Emanuel Wilson (RB, SEA)",
-      "adds": 108225,
+      "adds": 88578,
       "rostered_by": 8
     },
     {
       "player": "Washington Commanders (DEF, WAS)",
-      "adds": 97874,
+      "adds": 63238,
       "rostered_by": null
     },
     {
       "player": "Jason Sanders (K, NYJ)",
-      "adds": 86030,
+      "adds": 62880,
       "rostered_by": 3
     },
     {
+      "player": "Shedeur Sanders (QB, CLE)",
+      "adds": 60704,
+      "rostered_by": null
+    },
+    {
       "player": "Ted Hurst III (WR, TB)",
-      "adds": 72810,
+      "adds": 57642,
       "rostered_by": 6
     },
     {
       "player": "Cade Otton (TE, TB)",
-      "adds": 72048,
-      "rostered_by": null
-    },
-    {
-      "player": "Shedeur Sanders (QB, CLE)",
-      "adds": 68816,
+      "adds": 51588,
       "rostered_by": null
     },
     {
       "player": "Konata Mumpfield (WR, LAR)",
-      "adds": 63441,
+      "adds": 46593,
       "rostered_by": null
     },
     {
       "player": "Matthew Stafford (QB, LAR)",
-      "adds": 52659,
+      "adds": 43110,
       "rostered_by": null
     },
     {
       "player": "Geno Smith (QB, NYJ)",
-      "adds": 44176,
+      "adds": 36460,
       "rostered_by": null
     },
     {
       "player": "Dylan Sampson (RB, CLE)",
-      "adds": 36075,
+      "adds": 36440,
       "rostered_by": 8
     },
     {
       "player": "Seth McGowan (RB, IND)",
-      "adds": 33672,
+      "adds": 33432,
       "rostered_by": null
     },
     {
       "player": "Pat Bryant (WR, DEN)",
-      "adds": 33512,
+      "adds": 25560,
       "rostered_by": 11
     },
     {
-      "player": "Tampa Bay Buccaneers (DEF, TB)",
-      "adds": 31065,
-      "rostered_by": 1
-    },
-    {
-      "player": "Tyler Higbee (TE, LAR)",
-      "adds": 30663,
-      "rostered_by": null
-    },
-    {
       "player": "Houston Texans (DEF, HOU)",
-      "adds": 27375,
+      "adds": 25515,
       "rostered_by": 11
     },
     {
       "player": "Spencer Rattler (QB, NO)",
-      "adds": 25776,
+      "adds": 23952,
       "rostered_by": null
     },
     {
+      "player": "Tyler Higbee (TE, LAR)",
+      "adds": 23526,
+      "rostered_by": null
+    },
+    {
+      "player": "Tampa Bay Buccaneers (DEF, TB)",
+      "adds": 20375,
+      "rostered_by": 1
+    },
+    {
       "player": "Brandon McManus (K, LAR)",
-      "adds": 23976,
+      "adds": 20128,
       "rostered_by": 7
     },
     {
+      "player": "Kedon Slovis (QB, ARI)",
+      "adds": 19414,
+      "rostered_by": null
+    },
+    {
       "player": "Justice Hill (RB, BAL)",
-      "adds": 23229,
+      "adds": 18675,
       "rostered_by": 7
     },
     {
       "player": "Bryce Young (QB, CAR)",
-      "adds": 22772,
+      "adds": 18576,
       "rostered_by": 1
-    },
-    {
-      "player": "Jonnu Smith (TE, GB)",
-      "adds": 22148,
-      "rostered_by": null
     }
   ]
 }
