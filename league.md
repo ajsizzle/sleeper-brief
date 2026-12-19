@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Saturday December 19, 2026 03:14 AM ET · Season 2026 · NFL week 15
+Generated Saturday December 19, 2026 09:21 AM ET · Season 2026 · NFL week 15
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -127,15 +127,15 @@ IR: RJ Harvey (RB, DEN)
 ## Projections, week 15
 Sleeper's weekly projections (provider: rotowire), scored with this league's scoring settings. A model, not expert consensus. Per-game bonuses (100-yard games, long plays) are mostly not projected, so they are left out. K and DEF use Sleeper's standard scoring. Rank is among every projected player at the position.
 ### My roster
-- QB: Sam Darnold (QB, SEA) · 22.0 projected · QB17
+- QB: Sam Darnold (QB, SEA) · 22.1 projected · QB17
 - RB: Kenneth Walker III (RB, KC) · 18.9 projected · RB1
 - RB: Saquon Barkley (RB, PHI) · 9.0 projected · RB29
-- WR: Rome Odunze (WR, CHI) · 9.8 projected · WR17
+- WR: Rome Odunze (WR, CHI) · 9.6 projected · WR18
 - WR: Mike Evans (WR, SF) [Out] · 11.2 projected · WR10
 - TE: George Kittle (TE, SF) · 9.8 projected · TE2
 - FLEX: Chase Brown (RB, CIN) · 12.9 projected · RB12
 - K: Jake Bates (K, DET) · 7.5 projected (Sleeper standard) · K22
-- DEF: Chicago Bears (DEF, CHI) · 4.7 projected (Sleeper standard) · DEF28
+- DEF: Chicago Bears (DEF, CHI) · 4.6 projected (Sleeper standard) · DEF29
 - BN: Rashee Rice (WR, KC) · 6.5 projected · WR42
 - BN: Sione Vaki (RB, DET) [Questionable] · no projection (bye, out, or not projected)
 - BN: Pat Bryant (WR, DEN) · 7.9 projected · WR26
@@ -146,10 +146,10 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - QB: Bo Nix (QB, DEN) · 22.5 projected · QB16
 - RB: Omarion Hampton (RB, LAC) · 10.1 projected · RB24
 - RB: Jaylen Warren (RB, PIT) · 11.2 projected · RB19
-- WR: Jaxon Smith-Njigba (WR, SEA) · 17.3 projected · WR1
+- WR: Jaxon Smith-Njigba (WR, SEA) · 17.4 projected · WR1
 - WR: Tetairoa McMillan (WR, CAR) · 11.2 projected · WR11
 - TE: Tyler Warren (TE, IND) · 6.5 projected · TE9
-- FLEX: Stefon Diggs (WR, WAS) · 7.5 projected · WR29
+- FLEX: Stefon Diggs (WR, WAS) · 7.5 projected · WR28
 - K: Chase McLaughlin (K, TB) · 8.4 projected (Sleeper standard) · K10
 - DEF: Philadelphia Eagles (DEF, PHI) · 5.3 projected (Sleeper standard) · DEF26
 ### Best available by projection (on no roster in my league)
@@ -176,30 +176,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - New York Giants (DEF, NYG) · 8.0 projected (Sleeper standard) · DEF9
 
 ## Trending adds across Sleeper, last 24 hours
-- Raheim Sanders (RB, CLE) · 335,928 adds · rostered by Make Miami Great Again
-- Tommy Tremble (TE, CAR) · 267,104 adds · AVAILABLE in my league
-- Josh Williams (RB, TB) · 238,437 adds · rostered by Springfield Atoms
-- Quinn Ewers (QB, JAX) · 140,958 adds · AVAILABLE in my league
-- Sean Tucker (RB, TB) · 96,705 adds · rostered by Thoroughbred Cheesehead
-- Emanuel Wilson (RB, SEA) · 88,578 adds · rostered by Team 8
-- Washington Commanders (DEF, WAS) · 63,238 adds · AVAILABLE in my league
-- Jason Sanders (K, NYJ) · 62,880 adds · rostered by Drunk To Taste This CHX
-- Shedeur Sanders (QB, CLE) · 60,704 adds · AVAILABLE in my league
-- Ted Hurst III (WR, TB) · 57,642 adds · rostered by FuelTheJET
-- Cade Otton (TE, TB) · 51,588 adds · AVAILABLE in my league
-- Konata Mumpfield (WR, LAR) · 46,593 adds · AVAILABLE in my league
-- Matthew Stafford (QB, LAR) · 43,110 adds · AVAILABLE in my league
-- Geno Smith (QB, NYJ) · 36,460 adds · AVAILABLE in my league
-- Dylan Sampson (RB, CLE) · 36,440 adds · rostered by Team 8
-- Seth McGowan (RB, IND) · 33,432 adds · AVAILABLE in my league
-- Pat Bryant (WR, DEN) · 25,560 adds · on my roster
-- Houston Texans (DEF, HOU) · 25,515 adds · on my roster
-- Spencer Rattler (QB, NO) · 23,952 adds · AVAILABLE in my league
-- Tyler Higbee (TE, LAR) · 23,526 adds · AVAILABLE in my league
-- Tampa Bay Buccaneers (DEF, TB) · 20,375 adds · rostered by Whiskey Sippin Kings
-- Brandon McManus (K, LAR) · 20,128 adds · rostered by Make Miami Great Again
-- Kedon Slovis (QB, ARI) · 19,414 adds · AVAILABLE in my league
-- Justice Hill (RB, BAL) · 18,675 adds · rostered by Make Miami Great Again
-- Bryce Young (QB, CAR) · 18,576 adds · rostered by Whiskey Sippin Kings
+- Raheim Sanders (RB, CLE) · 371,272 adds · rostered by Make Miami Great Again
+- Tommy Tremble (TE, CAR) · 257,644 adds · AVAILABLE in my league
+- Josh Williams (RB, TB) · 221,094 adds · rostered by Springfield Atoms
+- Quinn Ewers (QB, JAX) · 146,637 adds · AVAILABLE in my league
+- Sean Tucker (RB, TB) · 91,719 adds · rostered by Thoroughbred Cheesehead
+- Emanuel Wilson (RB, SEA) · 85,284 adds · rostered by Team 8
+- Jason Sanders (K, NYJ) · 60,985 adds · rostered by Drunk To Taste This CHX
+- Shedeur Sanders (QB, CLE) · 60,648 adds · AVAILABLE in my league
+- Washington Commanders (DEF, WAS) · 60,438 adds · AVAILABLE in my league
+- Ted Hurst III (WR, TB) · 56,184 adds · rostered by FuelTheJET
+- Cade Otton (TE, TB) · 49,716 adds · AVAILABLE in my league
+- Konata Mumpfield (WR, LAR) · 43,659 adds · AVAILABLE in my league
+- Matthew Stafford (QB, LAR) · 42,012 adds · AVAILABLE in my league
+- Dylan Sampson (RB, CLE) · 37,115 adds · rostered by Team 8
+- Geno Smith (QB, NYJ) · 35,488 adds · AVAILABLE in my league
+- Seth McGowan (RB, IND) · 35,048 adds · AVAILABLE in my league
+- Houston Texans (DEF, HOU) · 26,295 adds · on my roster
+- Pat Bryant (WR, DEN) · 25,520 adds · on my roster
+- Spencer Rattler (QB, NO) · 24,416 adds · AVAILABLE in my league
+- Tyler Higbee (TE, LAR) · 23,166 adds · AVAILABLE in my league
+- Brandon McManus (K, LAR) · 20,416 adds · rostered by Make Miami Great Again
+- Kedon Slovis (QB, ARI) · 19,328 adds · AVAILABLE in my league
+- Tampa Bay Buccaneers (DEF, TB) · 19,165 adds · rostered by Whiskey Sippin Kings
+- Justice Hill (RB, BAL) · 18,072 adds · rostered by Make Miami Great Again
+- Bryce Young (QB, CAR) · 17,928 adds · rostered by Whiskey Sippin Kings
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
