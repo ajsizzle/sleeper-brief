@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T14:09:50.500487-05:00",
+  "generated": "2026-12-19T17:19:09.781325-05:00",
   "season": "2026",
   "week": 15,
   "league": {
@@ -572,7 +572,7 @@
       {
         "player": "Sam Darnold (QB, SEA)",
         "slot": "QB",
-        "points": 22.1,
+        "points": 22.4,
         "rank": "QB17",
         "scoring": "league"
       },
@@ -586,7 +586,7 @@
       {
         "player": "Saquon Barkley (RB, PHI)",
         "slot": "RB",
-        "points": 9.0,
+        "points": 9.1,
         "rank": "RB29",
         "scoring": "league"
       },
@@ -636,7 +636,7 @@
         "player": "Rashee Rice (WR, KC)",
         "slot": "BN",
         "points": 6.5,
-        "rank": "WR42",
+        "rank": "WR41",
         "scoring": "league"
       },
       {
@@ -649,7 +649,7 @@
         "player": "Pat Bryant (WR, DEN)",
         "slot": "BN",
         "points": 7.9,
-        "rank": "WR26",
+        "rank": "WR27",
         "scoring": "league"
       },
       {
@@ -669,8 +669,8 @@
       {
         "player": "Houston Texans (DEF, HOU)",
         "slot": "BN",
-        "points": 7.9,
-        "rank": "DEF11",
+        "points": 8.0,
+        "rank": "DEF10",
         "scoring": "std"
       }
     ],
@@ -692,14 +692,14 @@
       {
         "player": "Jaylen Warren (RB, PIT)",
         "slot": "RB",
-        "points": 11.2,
+        "points": 11.3,
         "rank": "RB19",
         "scoring": "league"
       },
       {
         "player": "Jaxon Smith-Njigba (WR, SEA)",
         "slot": "WR",
-        "points": 17.4,
+        "points": 17.5,
         "rank": "WR1",
         "scoring": "league"
       },
@@ -721,7 +721,7 @@
         "player": "Stefon Diggs (WR, WAS)",
         "slot": "FLEX",
         "points": 7.5,
-        "rank": "WR28",
+        "rank": "WR29",
         "scoring": "league"
       },
       {
@@ -744,7 +744,7 @@
         {
           "player": "Geno Smith (QB, NYJ)",
           "slot": null,
-          "points": 24.7,
+          "points": 24.6,
           "rank": "QB6",
           "scoring": "league"
         },
@@ -820,7 +820,7 @@
           "player": "Konata Mumpfield (WR, LAR)",
           "slot": null,
           "points": 6.5,
-          "rank": "WR41",
+          "rank": "WR40",
           "scoring": "league"
         },
         {
@@ -854,12 +854,11 @@
           "scoring": "league"
         },
         {
-          "player": "Tyler Higbee (TE, LAR)",
+          "player": "Jake Ferguson (TE, DAL) [Questionable]",
           "slot": null,
-          "points": 4.9,
+          "points": 5.0,
           "rank": "TE16",
-          "scoring": "league",
-          "waiver_status": "free agent now"
+          "scoring": "league"
         }
       ],
       "K": [
@@ -874,7 +873,7 @@
           "player": "Trey Smack (K, GB)",
           "slot": null,
           "points": 8.7,
-          "rank": "K6",
+          "rank": "K5",
           "scoring": "std"
         }
       ],
@@ -906,128 +905,128 @@
   "trending_adds": [
     {
       "player": "Raheim Sanders (RB, CLE)",
-      "adds": 397488,
+      "adds": 355320,
       "rostered_by": 7
     },
     {
       "player": "Tommy Tremble (TE, CAR)",
-      "adds": 231440,
+      "adds": 222156,
       "rostered_by": null
     },
     {
       "player": "Josh Williams (RB, TB)",
-      "adds": 146187,
+      "adds": 108531,
       "rostered_by": 5
     },
     {
       "player": "Quinn Ewers (QB, JAX)",
-      "adds": 84204,
+      "adds": 73755,
       "rostered_by": null
     },
     {
       "player": "Sean Tucker (RB, TB)",
-      "adds": 76401,
+      "adds": 70605,
       "rostered_by": 4
     },
     {
       "player": "Emanuel Wilson (RB, SEA)",
-      "adds": 72756,
+      "adds": 67203,
       "rostered_by": 8
     },
     {
-      "player": "Jason Sanders (K, NYJ)",
-      "adds": 58625,
-      "rostered_by": 3
-    },
-    {
       "player": "Washington Commanders (DEF, WAS)",
-      "adds": 58289,
+      "adds": 65583,
       "rostered_by": null
     },
     {
+      "player": "Jason Sanders (K, NYJ)",
+      "adds": 60810,
+      "rostered_by": 3
+    },
+    {
       "player": "Ted Hurst III (WR, TB)",
-      "adds": 48336,
+      "adds": 45684,
       "rostered_by": 6
     },
     {
       "player": "Cade Otton (TE, TB)",
-      "adds": 45132,
+      "adds": 44382,
       "rostered_by": null
     },
     {
       "player": "Shedeur Sanders (QB, CLE)",
-      "adds": 40984,
+      "adds": 40440,
       "rostered_by": null
     },
     {
       "player": "Seth McGowan (RB, IND)",
-      "adds": 35840,
+      "adds": 33704,
       "rostered_by": null
     },
     {
       "player": "Konata Mumpfield (WR, LAR)",
-      "adds": 32931,
-      "rostered_by": null
-    },
-    {
-      "player": "Dylan Sampson (RB, CLE)",
-      "adds": 31015,
-      "rostered_by": 8
-    },
-    {
-      "player": "Pat Bryant (WR, DEN)",
-      "adds": 24040,
-      "rostered_by": 11
-    },
-    {
-      "player": "Matthew Stafford (QB, LAR)",
-      "adds": 22410,
+      "adds": 28494,
       "rostered_by": null
     },
     {
       "player": "Brandon McManus (K, LAR)",
-      "adds": 22048,
+      "adds": 26032,
       "rostered_by": 7
     },
     {
+      "player": "Pat Bryant (WR, DEN)",
+      "adds": 23320,
+      "rostered_by": 11
+    },
+    {
       "player": "Houston Texans (DEF, HOU)",
-      "adds": 21920,
+      "adds": 22095,
       "rostered_by": 11
     },
     {
       "player": "Tyler Higbee (TE, LAR)",
-      "adds": 21861,
-      "rostered_by": null
-    },
-    {
-      "player": "Spencer Rattler (QB, NO)",
-      "adds": 18128,
+      "adds": 21996,
       "rostered_by": null
     },
     {
       "player": "Tampa Bay Buccaneers (DEF, TB)",
-      "adds": 18095,
+      "adds": 19350,
       "rostered_by": 1
     },
     {
       "player": "Jacory Croskey-Merritt (RB, WAS)",
-      "adds": 17514,
+      "adds": 18441,
       "rostered_by": 4
     },
     {
-      "player": "Geno Smith (QB, NYJ)",
-      "adds": 17032,
+      "player": "Spencer Rattler (QB, NO)",
+      "adds": 18280,
+      "rostered_by": null
+    },
+    {
+      "player": "Caleb Douglas (WR, MIA)",
+      "adds": 17888,
+      "rostered_by": 4
+    },
+    {
+      "player": "Matthew Stafford (QB, LAR)",
+      "adds": 17883,
+      "rostered_by": null
+    },
+    {
+      "player": "Dylan Sampson (RB, CLE)",
+      "adds": 15920,
+      "rostered_by": 8
+    },
+    {
+      "player": "Anthony Gould (WR, IND)",
+      "adds": 15848,
       "rostered_by": null
     },
     {
       "player": "Omar Cooper Jr. (WR, NYJ)",
-      "adds": 16128,
+      "adds": 15560,
       "rostered_by": null
-    },
-    {
-      "player": "Justice Hill (RB, BAL)",
-      "adds": 15840,
-      "rostered_by": 7
     }
   ]
 }
