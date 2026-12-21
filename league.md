@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Monday December 21, 2026 05:53 AM ET · Season 2026 · NFL week 15
+Generated Monday December 21, 2026 03:19 PM ET · Season 2026 · NFL week 15
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -136,7 +136,7 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - FLEX: Chase Brown (RB, CIN) [Questionable] · 13.1 projected · RB12
 - K: Jake Bates (K, DET) · 7.7 projected (Sleeper standard) · K18
 - DEF: Chicago Bears (DEF, CHI) · 4.6 projected (Sleeper standard) · DEF29
-- BN: Rashee Rice (WR, KC) · 6.5 projected · WR42
+- BN: Rashee Rice (WR, KC) · 6.4 projected · WR43
 - BN: Sione Vaki (RB, DET) [Out] · no projection (bye, out, or not projected)
 - BN: Pat Bryant (WR, DEN) · 7.8 projected · WR27
 - BN: Fernando Mendoza (QB, LV) · 21.4 projected · QB18
@@ -176,30 +176,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - New York Giants (DEF, NYG) · 7.9 projected (Sleeper standard) · DEF11
 
 ## Trending adds across Sleeper, last 24 hours
-- Tommy Tremble (TE, CAR) · 202,356 adds · AVAILABLE in my league
-- Raheim Sanders (RB, CLE) · 186,608 adds · rostered by Make Miami Great Again
-- Emanuel Wilson (RB, SEA) · 160,137 adds · rostered by Team 8
-- Jason Sanders (K, NYJ) · 93,700 adds · rostered by Drunk To Taste This CHX
-- Brandon McManus (K, LAR) · 84,112 adds · rostered by Make Miami Great Again
-- Fernando Mendoza (QB, LV) · 68,824 adds · on my roster
-- Brian Robinson Jr. (RB, ATL) · 60,702 adds · rostered by Make Miami Great Again
-- Sean Tucker (RB, TB) · 59,094 adds · rostered by Thoroughbred Cheesehead
-- Gunnar Helm (TE, TEN) · 57,925 adds · AVAILABLE in my league
-- Elic Ayomanor (WR, TEN) · 57,756 adds · rostered by Team 8
-- New Orleans Saints (DEF, NO) · 54,665 adds · rostered by Thoroughbred Cheesehead
-- Josh Williams (RB, TB) · 49,851 adds · rostered by Springfield Atoms
-- Pat Bryant (WR, DEN) · 40,496 adds · on my roster
-- Washington Commanders (DEF, WAS) · 39,186 adds · AVAILABLE in my league
-- Jordan Addison (WR, MIN) · 38,979 adds · AVAILABLE in my league
-- Matt Gay (K, LV) · 37,655 adds · rostered by Springfield Atoms
-- Khalil Shakir (WR, BUF) · 36,855 adds · rostered by Springfield Atoms
-- Tyler Higbee (TE, LAR) · 35,946 adds · AVAILABLE in my league
-- Konata Mumpfield (WR, LAR) · 35,028 adds · AVAILABLE in my league
-- Trey Smack (K, GB) · 34,496 adds · AVAILABLE in my league
-- Ted Hurst III (WR, TB) · 33,882 adds · rostered by FuelTheJET
-- Detroit Lions (DEF, DET) · 33,003 adds · rostered by Drunk To Taste This CHX
-- Houston Texans (DEF, HOU) · 32,900 adds · on my roster
-- Shedeur Sanders (QB, CLE) · 31,056 adds · AVAILABLE in my league
-- Seth McGowan (RB, IND) · 29,488 adds · AVAILABLE in my league
+- Emanuel Wilson (RB, SEA) · 223,110 adds · rostered by Team 8
+- Tommy Tremble (TE, CAR) · 143,428 adds · AVAILABLE in my league
+- Brian Robinson Jr. (RB, ATL) · 109,716 adds · rostered by Make Miami Great Again
+- Fernando Mendoza (QB, LV) · 91,616 adds · on my roster
+- Elic Ayomanor (WR, TEN) · 81,288 adds · rostered by Team 8
+- Gunnar Helm (TE, TEN) · 78,120 adds · AVAILABLE in my league
+- New Orleans Saints (DEF, NO) · 76,785 adds · rostered by Thoroughbred Cheesehead
+- Raheim Sanders (RB, CLE) · 58,512 adds · rostered by Make Miami Great Again
+- Jordan Addison (WR, MIN) · 49,185 adds · AVAILABLE in my league
+- Sean Tucker (RB, TB) · 41,292 adds · rostered by Thoroughbred Cheesehead
+- Pat Bryant (WR, DEN) · 40,704 adds · on my roster
+- Detroit Lions (DEF, DET) · 40,410 adds · rostered by Drunk To Taste This CHX
+- Khalil Shakir (WR, BUF) · 38,628 adds · rostered by Springfield Atoms
+- Matt Gay (K, LV) · 29,965 adds · rostered by Springfield Atoms
+- Houston Texans (DEF, HOU) · 28,935 adds · on my roster
+- Quentin Johnston (WR, LAC) · 26,691 adds · AVAILABLE in my league
+- Kyle Pitts Sr. (TE, ATL) · 23,618 adds · rostered by Strokin My Ditka
+- Braelon Allen (RB, NYJ) · 21,996 adds · rostered by Drunk To Taste This CHX
+- Colby Parkinson (TE, LAR) · 21,552 adds · AVAILABLE in my league
+- Konata Mumpfield (WR, LAR) · 21,510 adds · AVAILABLE in my league
+- Spencer Rattler (QB, NO) · 20,568 adds · AVAILABLE in my league
+- Jason Sanders (K, NYJ) · 20,170 adds · rostered by Drunk To Taste This CHX
+- Audric Estime (RB, NO) · 16,140 adds · rostered by Strokin My Ditka
+- Seth McGowan (RB, IND) · 15,552 adds · AVAILABLE in my league
+- Tyler Higbee (TE, LAR) · 15,372 adds · AVAILABLE in my league
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
