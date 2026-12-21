@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Sunday December 20, 2026 09:20 PM ET · Season 2026 · NFL week 15
+Generated Monday December 21, 2026 05:53 AM ET · Season 2026 · NFL week 15
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -176,30 +176,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - New York Giants (DEF, NYG) · 7.9 projected (Sleeper standard) · DEF11
 
 ## Trending adds across Sleeper, last 24 hours
-- Raheim Sanders (RB, CLE) · 246,688 adds · rostered by Make Miami Great Again
-- Tommy Tremble (TE, CAR) · 218,024 adds · AVAILABLE in my league
-- Emanuel Wilson (RB, SEA) · 152,955 adds · rostered by Team 8
-- Jason Sanders (K, NYJ) · 106,610 adds · rostered by Drunk To Taste This CHX
-- Brandon McManus (K, LAR) · 92,952 adds · rostered by Make Miami Great Again
-- Josh Williams (RB, TB) · 66,015 adds · rostered by Springfield Atoms
-- Sean Tucker (RB, TB) · 62,550 adds · rostered by Thoroughbred Cheesehead
-- Washington Commanders (DEF, WAS) · 55,272 adds · AVAILABLE in my league
-- Ted Hurst III (WR, TB) · 45,756 adds · rostered by FuelTheJET
-- Shedeur Sanders (QB, CLE) · 44,616 adds · AVAILABLE in my league
-- Fernando Mendoza (QB, LV) · 42,968 adds · on my roster
-- Tyler Higbee (TE, LAR) · 42,660 adds · AVAILABLE in my league
-- Brian Robinson Jr. (RB, ATL) · 42,420 adds · rostered by Make Miami Great Again
-- Quinn Ewers (QB, JAX) · 41,400 adds · AVAILABLE in my league
-- Cade Otton (TE, TB) · 39,162 adds · AVAILABLE in my league
-- Trey Smack (K, GB) · 37,880 adds · AVAILABLE in my league
-- Konata Mumpfield (WR, LAR) · 37,206 adds · AVAILABLE in my league
-- Khalil Shakir (WR, BUF) · 35,523 adds · rostered by Springfield Atoms
-- Gunnar Helm (TE, TEN) · 35,399 adds · AVAILABLE in my league
-- Pat Bryant (WR, DEN) · 35,120 adds · on my roster
-- Seth McGowan (RB, IND) · 33,656 adds · AVAILABLE in my league
-- Elic Ayomanor (WR, TEN) · 33,240 adds · rostered by Team 8
-- New Orleans Saints (DEF, NO) · 32,475 adds · rostered by Thoroughbred Cheesehead
-- Matt Gay (K, LV) · 31,855 adds · rostered by Springfield Atoms
-- Houston Texans (DEF, HOU) · 30,965 adds · on my roster
+- Tommy Tremble (TE, CAR) · 202,356 adds · AVAILABLE in my league
+- Raheim Sanders (RB, CLE) · 186,608 adds · rostered by Make Miami Great Again
+- Emanuel Wilson (RB, SEA) · 160,137 adds · rostered by Team 8
+- Jason Sanders (K, NYJ) · 93,700 adds · rostered by Drunk To Taste This CHX
+- Brandon McManus (K, LAR) · 84,112 adds · rostered by Make Miami Great Again
+- Fernando Mendoza (QB, LV) · 68,824 adds · on my roster
+- Brian Robinson Jr. (RB, ATL) · 60,702 adds · rostered by Make Miami Great Again
+- Sean Tucker (RB, TB) · 59,094 adds · rostered by Thoroughbred Cheesehead
+- Gunnar Helm (TE, TEN) · 57,925 adds · AVAILABLE in my league
+- Elic Ayomanor (WR, TEN) · 57,756 adds · rostered by Team 8
+- New Orleans Saints (DEF, NO) · 54,665 adds · rostered by Thoroughbred Cheesehead
+- Josh Williams (RB, TB) · 49,851 adds · rostered by Springfield Atoms
+- Pat Bryant (WR, DEN) · 40,496 adds · on my roster
+- Washington Commanders (DEF, WAS) · 39,186 adds · AVAILABLE in my league
+- Jordan Addison (WR, MIN) · 38,979 adds · AVAILABLE in my league
+- Matt Gay (K, LV) · 37,655 adds · rostered by Springfield Atoms
+- Khalil Shakir (WR, BUF) · 36,855 adds · rostered by Springfield Atoms
+- Tyler Higbee (TE, LAR) · 35,946 adds · AVAILABLE in my league
+- Konata Mumpfield (WR, LAR) · 35,028 adds · AVAILABLE in my league
+- Trey Smack (K, GB) · 34,496 adds · AVAILABLE in my league
+- Ted Hurst III (WR, TB) · 33,882 adds · rostered by FuelTheJET
+- Detroit Lions (DEF, DET) · 33,003 adds · rostered by Drunk To Taste This CHX
+- Houston Texans (DEF, HOU) · 32,900 adds · on my roster
+- Shedeur Sanders (QB, CLE) · 31,056 adds · AVAILABLE in my league
+- Seth McGowan (RB, IND) · 29,488 adds · AVAILABLE in my league
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.

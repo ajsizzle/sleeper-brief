@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T21:20:39.839144-05:00",
+  "generated": "2026-12-21T05:53:35.306884-05:00",
   "season": "2026",
   "week": 15,
   "league": {
@@ -904,129 +904,129 @@
   },
   "trending_adds": [
     {
-      "player": "Raheim Sanders (RB, CLE)",
-      "adds": 246688,
-      "rostered_by": 7
-    },
-    {
       "player": "Tommy Tremble (TE, CAR)",
-      "adds": 218024,
+      "adds": 202356,
       "rostered_by": null
     },
     {
+      "player": "Raheim Sanders (RB, CLE)",
+      "adds": 186608,
+      "rostered_by": 7
+    },
+    {
       "player": "Emanuel Wilson (RB, SEA)",
-      "adds": 152955,
+      "adds": 160137,
       "rostered_by": 8
     },
     {
       "player": "Jason Sanders (K, NYJ)",
-      "adds": 106610,
+      "adds": 93700,
       "rostered_by": 3
     },
     {
       "player": "Brandon McManus (K, LAR)",
-      "adds": 92952,
+      "adds": 84112,
       "rostered_by": 7
-    },
-    {
-      "player": "Josh Williams (RB, TB)",
-      "adds": 66015,
-      "rostered_by": 5
-    },
-    {
-      "player": "Sean Tucker (RB, TB)",
-      "adds": 62550,
-      "rostered_by": 4
-    },
-    {
-      "player": "Washington Commanders (DEF, WAS)",
-      "adds": 55272,
-      "rostered_by": null
-    },
-    {
-      "player": "Ted Hurst III (WR, TB)",
-      "adds": 45756,
-      "rostered_by": 6
-    },
-    {
-      "player": "Shedeur Sanders (QB, CLE)",
-      "adds": 44616,
-      "rostered_by": null
     },
     {
       "player": "Fernando Mendoza (QB, LV)",
-      "adds": 42968,
+      "adds": 68824,
       "rostered_by": 11
-    },
-    {
-      "player": "Tyler Higbee (TE, LAR)",
-      "adds": 42660,
-      "rostered_by": null
     },
     {
       "player": "Brian Robinson Jr. (RB, ATL)",
-      "adds": 42420,
+      "adds": 60702,
       "rostered_by": 7
     },
     {
-      "player": "Quinn Ewers (QB, JAX)",
-      "adds": 41400,
-      "rostered_by": null
-    },
-    {
-      "player": "Cade Otton (TE, TB)",
-      "adds": 39162,
-      "rostered_by": null
-    },
-    {
-      "player": "Trey Smack (K, GB)",
-      "adds": 37880,
-      "rostered_by": null
-    },
-    {
-      "player": "Konata Mumpfield (WR, LAR)",
-      "adds": 37206,
-      "rostered_by": null
-    },
-    {
-      "player": "Khalil Shakir (WR, BUF)",
-      "adds": 35523,
-      "rostered_by": 5
+      "player": "Sean Tucker (RB, TB)",
+      "adds": 59094,
+      "rostered_by": 4
     },
     {
       "player": "Gunnar Helm (TE, TEN)",
-      "adds": 35399,
-      "rostered_by": null
-    },
-    {
-      "player": "Pat Bryant (WR, DEN)",
-      "adds": 35120,
-      "rostered_by": 11
-    },
-    {
-      "player": "Seth McGowan (RB, IND)",
-      "adds": 33656,
+      "adds": 57925,
       "rostered_by": null
     },
     {
       "player": "Elic Ayomanor (WR, TEN)",
-      "adds": 33240,
+      "adds": 57756,
       "rostered_by": 8
     },
     {
       "player": "New Orleans Saints (DEF, NO)",
-      "adds": 32475,
+      "adds": 54665,
       "rostered_by": 4
     },
     {
-      "player": "Matt Gay (K, LV)",
-      "adds": 31855,
+      "player": "Josh Williams (RB, TB)",
+      "adds": 49851,
       "rostered_by": 5
     },
     {
-      "player": "Houston Texans (DEF, HOU)",
-      "adds": 30965,
+      "player": "Pat Bryant (WR, DEN)",
+      "adds": 40496,
       "rostered_by": 11
+    },
+    {
+      "player": "Washington Commanders (DEF, WAS)",
+      "adds": 39186,
+      "rostered_by": null
+    },
+    {
+      "player": "Jordan Addison (WR, MIN)",
+      "adds": 38979,
+      "rostered_by": null
+    },
+    {
+      "player": "Matt Gay (K, LV)",
+      "adds": 37655,
+      "rostered_by": 5
+    },
+    {
+      "player": "Khalil Shakir (WR, BUF)",
+      "adds": 36855,
+      "rostered_by": 5
+    },
+    {
+      "player": "Tyler Higbee (TE, LAR)",
+      "adds": 35946,
+      "rostered_by": null
+    },
+    {
+      "player": "Konata Mumpfield (WR, LAR)",
+      "adds": 35028,
+      "rostered_by": null
+    },
+    {
+      "player": "Trey Smack (K, GB)",
+      "adds": 34496,
+      "rostered_by": null
+    },
+    {
+      "player": "Ted Hurst III (WR, TB)",
+      "adds": 33882,
+      "rostered_by": 6
+    },
+    {
+      "player": "Detroit Lions (DEF, DET)",
+      "adds": 33003,
+      "rostered_by": 3
+    },
+    {
+      "player": "Houston Texans (DEF, HOU)",
+      "adds": 32900,
+      "rostered_by": 11
+    },
+    {
+      "player": "Shedeur Sanders (QB, CLE)",
+      "adds": 31056,
+      "rostered_by": null
+    },
+    {
+      "player": "Seth McGowan (RB, IND)",
+      "adds": 29488,
+      "rostered_by": null
     }
   ]
 }
