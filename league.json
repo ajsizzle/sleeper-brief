@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T17:33:55.802963-05:00",
+  "generated": "2026-12-20T21:20:39.839144-05:00",
   "season": "2026",
   "week": 15,
   "league": {
@@ -744,7 +744,7 @@
           "player": "Geno Smith (QB, NYJ)",
           "slot": null,
           "points": 24.6,
-          "rank": "QB6",
+          "rank": "QB7",
           "scoring": "league"
         },
         {
@@ -905,128 +905,128 @@
   "trending_adds": [
     {
       "player": "Raheim Sanders (RB, CLE)",
-      "adds": 290400,
+      "adds": 246688,
       "rostered_by": 7
     },
     {
       "player": "Tommy Tremble (TE, CAR)",
-      "adds": 226880,
+      "adds": 218024,
       "rostered_by": null
     },
     {
       "player": "Emanuel Wilson (RB, SEA)",
-      "adds": 178164,
+      "adds": 152955,
       "rostered_by": 8
     },
     {
       "player": "Jason Sanders (K, NYJ)",
-      "adds": 114325,
+      "adds": 106610,
       "rostered_by": 3
     },
     {
       "player": "Brandon McManus (K, LAR)",
-      "adds": 98488,
+      "adds": 92952,
       "rostered_by": 7
     },
     {
       "player": "Josh Williams (RB, TB)",
-      "adds": 79650,
+      "adds": 66015,
       "rostered_by": 5
     },
     {
-      "player": "Washington Commanders (DEF, WAS)",
-      "adds": 72030,
-      "rostered_by": null
-    },
-    {
       "player": "Sean Tucker (RB, TB)",
-      "adds": 65133,
+      "adds": 62550,
       "rostered_by": 4
     },
     {
-      "player": "Shedeur Sanders (QB, CLE)",
-      "adds": 55288,
+      "player": "Washington Commanders (DEF, WAS)",
+      "adds": 55272,
       "rostered_by": null
     },
     {
       "player": "Ted Hurst III (WR, TB)",
-      "adds": 53064,
+      "adds": 45756,
       "rostered_by": 6
     },
     {
-      "player": "Quinn Ewers (QB, JAX)",
-      "adds": 51912,
+      "player": "Shedeur Sanders (QB, CLE)",
+      "adds": 44616,
       "rostered_by": null
     },
     {
-      "player": "Cade Otton (TE, TB)",
-      "adds": 46728,
-      "rostered_by": null
+      "player": "Fernando Mendoza (QB, LV)",
+      "adds": 42968,
+      "rostered_by": 11
     },
     {
       "player": "Tyler Higbee (TE, LAR)",
-      "adds": 46710,
-      "rostered_by": null
-    },
-    {
-      "player": "Trey Smack (K, GB)",
-      "adds": 40532,
-      "rostered_by": null
-    },
-    {
-      "player": "Seth McGowan (RB, IND)",
-      "adds": 36184,
-      "rostered_by": null
-    },
-    {
-      "player": "Konata Mumpfield (WR, LAR)",
-      "adds": 35469,
+      "adds": 42660,
       "rostered_by": null
     },
     {
       "player": "Brian Robinson Jr. (RB, ATL)",
-      "adds": 32910,
+      "adds": 42420,
       "rostered_by": 7
     },
     {
-      "player": "Caleb Douglas (WR, MIA)",
-      "adds": 31520,
-      "rostered_by": 4
+      "player": "Quinn Ewers (QB, JAX)",
+      "adds": 41400,
+      "rostered_by": null
     },
     {
-      "player": "Houston Texans (DEF, HOU)",
-      "adds": 30265,
-      "rostered_by": 11
+      "player": "Cade Otton (TE, TB)",
+      "adds": 39162,
+      "rostered_by": null
+    },
+    {
+      "player": "Trey Smack (K, GB)",
+      "adds": 37880,
+      "rostered_by": null
+    },
+    {
+      "player": "Konata Mumpfield (WR, LAR)",
+      "adds": 37206,
+      "rostered_by": null
     },
     {
       "player": "Khalil Shakir (WR, BUF)",
-      "adds": 28665,
+      "adds": 35523,
       "rostered_by": 5
     },
     {
-      "player": "Matt Gay (K, LV)",
-      "adds": 28500,
-      "rostered_by": 5
+      "player": "Gunnar Helm (TE, TEN)",
+      "adds": 35399,
+      "rostered_by": null
     },
     {
       "player": "Pat Bryant (WR, DEN)",
-      "adds": 26904,
+      "adds": 35120,
       "rostered_by": 11
     },
     {
-      "player": "Tyler Allgeier (RB, ARI)",
-      "adds": 26745,
-      "rostered_by": 9
-    },
-    {
-      "player": "Justin Tucker (K, KC)",
-      "adds": 25122,
+      "player": "Seth McGowan (RB, IND)",
+      "adds": 33656,
       "rostered_by": null
     },
     {
-      "player": "Matthew Stafford (QB, LAR)",
-      "adds": 25101,
-      "rostered_by": null
+      "player": "Elic Ayomanor (WR, TEN)",
+      "adds": 33240,
+      "rostered_by": 8
+    },
+    {
+      "player": "New Orleans Saints (DEF, NO)",
+      "adds": 32475,
+      "rostered_by": 4
+    },
+    {
+      "player": "Matt Gay (K, LV)",
+      "adds": 31855,
+      "rostered_by": 5
+    },
+    {
+      "player": "Houston Texans (DEF, HOU)",
+      "adds": 30965,
+      "rostered_by": 11
     }
   ]
 }

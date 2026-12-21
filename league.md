@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Sunday December 20, 2026 05:33 PM ET · Season 2026 · NFL week 15
+Generated Sunday December 20, 2026 09:20 PM ET · Season 2026 · NFL week 15
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -153,7 +153,7 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - K: Chase McLaughlin (K, TB) · 8.4 projected (Sleeper standard) · K8
 - DEF: Philadelphia Eagles (DEF, PHI) · 5.3 projected (Sleeper standard) · DEF26
 ### Best available by projection (on no roster in my league)
-- Geno Smith (QB, NYJ) · 24.6 projected · QB6
+- Geno Smith (QB, NYJ) · 24.6 projected · QB7
 - Baker Mayfield (QB, TB) · 24.0 projected · QB10
 - Matthew Stafford (QB, LAR) · 23.5 projected · QB12
 - Jawhar Jordan (RB, HOU) · 7.9 projected · RB34
@@ -176,30 +176,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - New York Giants (DEF, NYG) · 7.9 projected (Sleeper standard) · DEF11
 
 ## Trending adds across Sleeper, last 24 hours
-- Raheim Sanders (RB, CLE) · 290,400 adds · rostered by Make Miami Great Again
-- Tommy Tremble (TE, CAR) · 226,880 adds · AVAILABLE in my league
-- Emanuel Wilson (RB, SEA) · 178,164 adds · rostered by Team 8
-- Jason Sanders (K, NYJ) · 114,325 adds · rostered by Drunk To Taste This CHX
-- Brandon McManus (K, LAR) · 98,488 adds · rostered by Make Miami Great Again
-- Josh Williams (RB, TB) · 79,650 adds · rostered by Springfield Atoms
-- Washington Commanders (DEF, WAS) · 72,030 adds · AVAILABLE in my league
-- Sean Tucker (RB, TB) · 65,133 adds · rostered by Thoroughbred Cheesehead
-- Shedeur Sanders (QB, CLE) · 55,288 adds · AVAILABLE in my league
-- Ted Hurst III (WR, TB) · 53,064 adds · rostered by FuelTheJET
-- Quinn Ewers (QB, JAX) · 51,912 adds · AVAILABLE in my league
-- Cade Otton (TE, TB) · 46,728 adds · AVAILABLE in my league
-- Tyler Higbee (TE, LAR) · 46,710 adds · AVAILABLE in my league
-- Trey Smack (K, GB) · 40,532 adds · AVAILABLE in my league
-- Seth McGowan (RB, IND) · 36,184 adds · AVAILABLE in my league
-- Konata Mumpfield (WR, LAR) · 35,469 adds · AVAILABLE in my league
-- Brian Robinson Jr. (RB, ATL) · 32,910 adds · rostered by Make Miami Great Again
-- Caleb Douglas (WR, MIA) · 31,520 adds · rostered by Thoroughbred Cheesehead
-- Houston Texans (DEF, HOU) · 30,265 adds · on my roster
-- Khalil Shakir (WR, BUF) · 28,665 adds · rostered by Springfield Atoms
-- Matt Gay (K, LV) · 28,500 adds · rostered by Springfield Atoms
-- Pat Bryant (WR, DEN) · 26,904 adds · on my roster
-- Tyler Allgeier (RB, ARI) · 26,745 adds · rostered by Team 9
-- Justin Tucker (K, KC) · 25,122 adds · AVAILABLE in my league
-- Matthew Stafford (QB, LAR) · 25,101 adds · AVAILABLE in my league
+- Raheim Sanders (RB, CLE) · 246,688 adds · rostered by Make Miami Great Again
+- Tommy Tremble (TE, CAR) · 218,024 adds · AVAILABLE in my league
+- Emanuel Wilson (RB, SEA) · 152,955 adds · rostered by Team 8
+- Jason Sanders (K, NYJ) · 106,610 adds · rostered by Drunk To Taste This CHX
+- Brandon McManus (K, LAR) · 92,952 adds · rostered by Make Miami Great Again
+- Josh Williams (RB, TB) · 66,015 adds · rostered by Springfield Atoms
+- Sean Tucker (RB, TB) · 62,550 adds · rostered by Thoroughbred Cheesehead
+- Washington Commanders (DEF, WAS) · 55,272 adds · AVAILABLE in my league
+- Ted Hurst III (WR, TB) · 45,756 adds · rostered by FuelTheJET
+- Shedeur Sanders (QB, CLE) · 44,616 adds · AVAILABLE in my league
+- Fernando Mendoza (QB, LV) · 42,968 adds · on my roster
+- Tyler Higbee (TE, LAR) · 42,660 adds · AVAILABLE in my league
+- Brian Robinson Jr. (RB, ATL) · 42,420 adds · rostered by Make Miami Great Again
+- Quinn Ewers (QB, JAX) · 41,400 adds · AVAILABLE in my league
+- Cade Otton (TE, TB) · 39,162 adds · AVAILABLE in my league
+- Trey Smack (K, GB) · 37,880 adds · AVAILABLE in my league
+- Konata Mumpfield (WR, LAR) · 37,206 adds · AVAILABLE in my league
+- Khalil Shakir (WR, BUF) · 35,523 adds · rostered by Springfield Atoms
+- Gunnar Helm (TE, TEN) · 35,399 adds · AVAILABLE in my league
+- Pat Bryant (WR, DEN) · 35,120 adds · on my roster
+- Seth McGowan (RB, IND) · 33,656 adds · AVAILABLE in my league
+- Elic Ayomanor (WR, TEN) · 33,240 adds · rostered by Team 8
+- New Orleans Saints (DEF, NO) · 32,475 adds · rostered by Thoroughbred Cheesehead
+- Matt Gay (K, LV) · 31,855 adds · rostered by Springfield Atoms
+- Houston Texans (DEF, HOU) · 30,965 adds · on my roster
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
