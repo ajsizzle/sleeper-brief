@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T15:19:36.831422-05:00",
+  "generated": "2026-12-21T21:15:22.527114-05:00",
   "season": "2026",
   "week": 15,
   "league": {
@@ -134,7 +134,7 @@
         "Joe Burrow (QB, CIN)",
         "James Cook III (RB, BUF)",
         "Sean Tucker (RB, TB)",
-        "Amon-Ra St. Brown (WR, DET)",
+        "Amon-Ra St. Brown (WR, DET) [Out]",
         "Christian Watson (WR, GB)",
         "Dalton Kincaid (TE, BUF)",
         "Jacory Croskey-Merritt (RB, WAS) [Questionable]",
@@ -369,7 +369,7 @@
         "Tee Higgins (WR, CIN)",
         "Drake London (WR, ATL) [Out]",
         "Mike Gesicki (TE, CIN)",
-        "T.J. Hockenson (TE, MIN) [Questionable]",
+        "T.J. Hockenson (TE, MIN)",
         "Tyler Bass (K, BUF)",
         "Minnesota Vikings (DEF, MIN)"
       ],
@@ -487,7 +487,7 @@
     "Week 15 \u00b7 waiver \u00b7 complete \u00b7 Thu Dec 17 04:33 PM \u00b7 Holla \u00b7 added: Brenton Strange (TE, JAX) to Holla \u00b7 dropped: Tucker Kraft (TE, GB) [IR] from Holla \u00b7 bid $0 \u00b7 note: Your waiver claim was processed successfully!",
     "Week 15 \u00b7 free_agent \u00b7 complete \u00b7 Wed Dec 16 06:37 AM \u00b7 Springfield Atoms \u00b7 added: Josh Williams (RB, TB) to Springfield Atoms \u00b7 dropped: David Montgomery (RB, HOU) [IR] from Springfield Atoms",
     "Week 14 \u00b7 waiver \u00b7 complete \u00b7 Tue Dec 15 11:08 PM \u00b7 Thoroughbred Cheesehead \u00b7 added: Sean Tucker (RB, TB) to Thoroughbred Cheesehead \u00b7 dropped: Tyler Higbee (TE, LAR) from Thoroughbred Cheesehead \u00b7 bid $128 \u00b7 note: Your waiver claim was processed successfully!",
-    "Week 14 \u00b7 waiver \u00b7 complete \u00b7 Tue Dec 15 11:07 PM \u00b7 Thoroughbred Cheesehead \u00b7 added: New Orleans Saints (DEF, NO) to Thoroughbred Cheesehead \u00b7 dropped: Tank Dell (WR, HOU) from Thoroughbred Cheesehead \u00b7 bid $0 \u00b7 note: Your waiver claim was processed successfully!",
+    "Week 14 \u00b7 waiver \u00b7 complete \u00b7 Tue Dec 15 11:07 PM \u00b7 Thoroughbred Cheesehead \u00b7 added: New Orleans Saints (DEF, NO) to Thoroughbred Cheesehead \u00b7 dropped: Tank Dell (WR, HOU) [Questionable] from Thoroughbred Cheesehead \u00b7 bid $0 \u00b7 note: Your waiver claim was processed successfully!",
     "Week 14 \u00b7 waiver \u00b7 complete \u00b7 Mon Dec 14 02:19 PM \u00b7 FuelTheJET \u00b7 added: Ted Hurst III (WR, TB) to FuelTheJET \u00b7 dropped: Brenton Strange (TE, JAX) from FuelTheJET \u00b7 bid $11 \u00b7 note: Your waiver claim was processed successfully!",
     "Week 14 \u00b7 free_agent \u00b7 complete \u00b7 Sun Dec 13 12:14 PM \u00b7 Make Miami Great Again \u00b7 added: Isiah Pacheco (RB, DET) [Out] to Make Miami Great Again \u00b7 dropped: Sean Tucker (RB, TB) from Make Miami Great Again",
     "Week 14 \u00b7 free_agent \u00b7 complete \u00b7 Sun Dec 13 12:13 PM \u00b7 Make Miami Great Again \u00b7 added: Raheim Sanders (RB, CLE) to Make Miami Great Again \u00b7 dropped: Kimani Vidal (RB, LAC) [Out] from Make Miami Great Again",
@@ -521,7 +521,7 @@
       "waiver_status": "free agent now"
     },
     {
-      "player": "Tank Dell (WR, HOU)",
+      "player": "Tank Dell (WR, HOU) [Questionable]",
       "dropped_by": "Thoroughbred Cheesehead",
       "dropped_at": "2026-12-16T03:08:51.255000-05:00",
       "on_waivers_until": null,
@@ -572,13 +572,13 @@
         "player": "Sam Darnold (QB, SEA)",
         "slot": "QB",
         "points": 22.4,
-        "rank": "QB16",
+        "rank": "QB15",
         "scoring": "league"
       },
       {
         "player": "Kenneth Walker III (RB, KC)",
         "slot": "RB",
-        "points": 19.1,
+        "points": 19.5,
         "rank": "RB1",
         "scoring": "league"
       },
@@ -634,8 +634,8 @@
       {
         "player": "Rashee Rice (WR, KC)",
         "slot": "BN",
-        "points": 6.4,
-        "rank": "WR43",
+        "points": 6.1,
+        "rank": "WR45",
         "scoring": "league"
       },
       {
@@ -826,14 +826,14 @@
           "player": "Harrison Wallace III (WR, ARI)",
           "slot": null,
           "points": 6.2,
-          "rank": "WR44",
+          "rank": "WR43",
           "scoring": "league"
         },
         {
           "player": "Quentin Johnston (WR, LAC)",
           "slot": null,
           "points": 6.1,
-          "rank": "WR45",
+          "rank": "WR44",
           "scoring": "league"
         }
       ],
@@ -905,127 +905,127 @@
   "trending_adds": [
     {
       "player": "Emanuel Wilson (RB, SEA)",
-      "adds": 223110,
+      "adds": 270378,
       "rostered_by": 8
     },
     {
-      "player": "Tommy Tremble (TE, CAR)",
-      "adds": 143428,
-      "rostered_by": null
-    },
-    {
       "player": "Brian Robinson Jr. (RB, ATL)",
-      "adds": 109716,
+      "adds": 121578,
       "rostered_by": 7
     },
     {
+      "player": "Tommy Tremble (TE, CAR)",
+      "adds": 113092,
+      "rostered_by": null
+    },
+    {
       "player": "Fernando Mendoza (QB, LV)",
-      "adds": 91616,
+      "adds": 84648,
       "rostered_by": 11
     },
     {
       "player": "Elic Ayomanor (WR, TEN)",
-      "adds": 81288,
+      "adds": 82692,
       "rostered_by": 8
     },
     {
-      "player": "Gunnar Helm (TE, TEN)",
-      "adds": 78120,
-      "rostered_by": null
-    },
-    {
       "player": "New Orleans Saints (DEF, NO)",
-      "adds": 76785,
+      "adds": 81365,
       "rostered_by": 4
     },
     {
-      "player": "Raheim Sanders (RB, CLE)",
-      "adds": 58512,
-      "rostered_by": 7
+      "player": "Gunnar Helm (TE, TEN)",
+      "adds": 77602,
+      "rostered_by": null
+    },
+    {
+      "player": "Will Howard (QB, PIT)",
+      "adds": 75440,
+      "rostered_by": null
     },
     {
       "player": "Jordan Addison (WR, MIN)",
-      "adds": 49185,
+      "adds": 51507,
       "rostered_by": null
     },
     {
-      "player": "Sean Tucker (RB, TB)",
-      "adds": 41292,
-      "rostered_by": 4
-    },
-    {
-      "player": "Pat Bryant (WR, DEN)",
-      "adds": 40704,
-      "rostered_by": 11
-    },
-    {
-      "player": "Detroit Lions (DEF, DET)",
-      "adds": 40410,
-      "rostered_by": 3
-    },
-    {
-      "player": "Khalil Shakir (WR, BUF)",
-      "adds": 38628,
+      "player": "Matt Gay (K, LV)",
+      "adds": 38645,
       "rostered_by": 5
     },
     {
-      "player": "Matt Gay (K, LV)",
-      "adds": 29965,
+      "player": "Detroit Lions (DEF, DET)",
+      "adds": 37107,
+      "rostered_by": 3
+    },
+    {
+      "player": "Raheim Sanders (RB, CLE)",
+      "adds": 36408,
+      "rostered_by": 7
+    },
+    {
+      "player": "Pat Bryant (WR, DEN)",
+      "adds": 35120,
+      "rostered_by": 11
+    },
+    {
+      "player": "Sean Tucker (RB, TB)",
+      "adds": 30762,
+      "rostered_by": 4
+    },
+    {
+      "player": "Khalil Shakir (WR, BUF)",
+      "adds": 30141,
       "rostered_by": 5
     },
     {
       "player": "Houston Texans (DEF, HOU)",
-      "adds": 28935,
+      "adds": 29850,
       "rostered_by": 11
     },
     {
       "player": "Quentin Johnston (WR, LAC)",
-      "adds": 26691,
+      "adds": 27251,
       "rostered_by": null
     },
     {
       "player": "Kyle Pitts Sr. (TE, ATL)",
-      "adds": 23618,
+      "adds": 21693,
       "rostered_by": 10
-    },
-    {
-      "player": "Braelon Allen (RB, NYJ)",
-      "adds": 21996,
-      "rostered_by": 3
-    },
-    {
-      "player": "Colby Parkinson (TE, LAR)",
-      "adds": 21552,
-      "rostered_by": null
-    },
-    {
-      "player": "Konata Mumpfield (WR, LAR)",
-      "adds": 21510,
-      "rostered_by": null
-    },
-    {
-      "player": "Spencer Rattler (QB, NO)",
-      "adds": 20568,
-      "rostered_by": null
     },
     {
       "player": "Jason Sanders (K, NYJ)",
-      "adds": 20170,
+      "adds": 20845,
       "rostered_by": 3
     },
     {
-      "player": "Audric Estime (RB, NO)",
-      "adds": 16140,
-      "rostered_by": 10
-    },
-    {
-      "player": "Seth McGowan (RB, IND)",
-      "adds": 15552,
+      "player": "Spencer Rattler (QB, NO)",
+      "adds": 20392,
       "rostered_by": null
     },
     {
-      "player": "Tyler Higbee (TE, LAR)",
-      "adds": 15372,
+      "player": "Braelon Allen (RB, NYJ)",
+      "adds": 19672,
+      "rostered_by": 3
+    },
+    {
+      "player": "Tanner McKee (QB, PHI)",
+      "adds": 17592,
+      "rostered_by": null
+    },
+    {
+      "player": "Isaac TeSlaa (WR, DET)",
+      "adds": 16120,
+      "rostered_by": null
+    },
+    {
+      "player": "Samaje Perine (RB, CIN)",
+      "adds": 15904,
+      "rostered_by": null
+    },
+    {
+      "player": "Colby Parkinson (TE, LAR)",
+      "adds": 14634,
       "rostered_by": null
     }
   ]
