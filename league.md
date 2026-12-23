@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Wednesday December 23, 2026 12:58 PM ET · Season 2026 · NFL week 16
+Generated Wednesday December 23, 2026 06:14 PM ET · Season 2026 · NFL week 16
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -111,79 +111,79 @@ IR: RJ Harvey (RB, DEN)
 ## Projections, week 16
 Sleeper's weekly projections (provider: rotowire), scored with this league's scoring settings. A model, not expert consensus. Per-game bonuses (100-yard games, long plays) are mostly not projected, so they are left out. K and DEF use Sleeper's standard scoring. Rank is among every projected player at the position.
 ### My roster
-- QB: Sam Darnold (QB, SEA) · 19.2 projected · QB26
+- QB: Sam Darnold (QB, SEA) · 19.1 projected · QB26
 - RB: Kenneth Walker III (RB, KC) · 15.3 projected · RB4
-- RB: Saquon Barkley (RB, PHI) [Out] · 7.4 projected · RB37
-- WR: Rome Odunze (WR, CHI) · 9.6 projected · WR22
+- RB: Saquon Barkley (RB, PHI) [Out] · no projection (bye, out, or not projected)
+- WR: Rome Odunze (WR, CHI) · 8.5 projected · WR26
 - WR: Mike Evans (WR, SF) [Out] · 10.2 projected · WR13
 - TE: George Kittle (TE, SF) · 8.8 projected · TE4
 - FLEX: Chase Brown (RB, CIN) [Questionable] · 10.8 projected · RB21
 - K: Jake Bates (K, DET) · 9.5 projected (Sleeper standard) · K7
 - DEF: Chicago Bears (DEF, CHI) · 6.6 projected (Sleeper standard) · DEF12
-- BN: Rashee Rice (WR, KC) · 6.0 projected · WR43
-- BN: Sione Vaki (RB, DET) [Out] · 1.7 projected · RB71
+- BN: Rashee Rice (WR, KC) · 6.0 projected · WR42
+- BN: Sione Vaki (RB, DET) [Out] · 1.7 projected · RB70
 - BN: Pat Bryant (WR, DEN) · 9.8 projected · WR18
-- BN: Fernando Mendoza (QB, LV) · 25.0 projected · QB7
-- BN: Emmett Johnson (RB, KC) · 4.3 projected · RB54
-- BN: Houston Texans (DEF, HOU) · 8.5 projected (Sleeper standard) · DEF2
+- BN: Fernando Mendoza (QB, LV) · 25.0 projected · QB6
+- BN: Emmett Johnson (RB, KC) · 4.3 projected · RB53
+- BN: Houston Texans (DEF, HOU) · 8.4 projected (Sleeper standard) · DEF2
 ### Opponent's starters
-- QB: Patrick Mahomes (QB, KC) · 23.2 projected · QB14
+- QB: Patrick Mahomes (QB, KC) · 23.2 projected · QB13
 - RB: Christian McCaffrey (RB, SF) · 14.9 projected · RB7
-- RB: Zach Charbonnet (RB, SEA) [Out] · 9.6 projected · RB23
+- RB: Zach Charbonnet (RB, SEA) [Out] · 9.7 projected · RB23
 - WR: Ja'Marr Chase (WR, CIN) · 13.4 projected · WR2
-- WR: Jakobi Meyers (WR, JAX) · 6.1 projected · WR40
+- WR: Jakobi Meyers (WR, JAX) · 6.1 projected · WR41
 - TE: Brenton Strange (TE, JAX) · 6.4 projected · TE10
 - FLEX: Jordan Mason (RB, MIN) · 7.9 projected · RB31
-- K: Ka'imi Fairbairn (K, HOU) · 8.5 projected (Sleeper standard) · K11
+- K: Ka'imi Fairbairn (K, HOU) · 8.4 projected (Sleeper standard) · K11
 - DEF: Kansas City Chiefs (DEF, KC) · 5.9 projected (Sleeper standard) · DEF25
 ### Best available by projection (on no roster in my league)
-- Justin Herbert (QB, LAC) · 23.7 projected · QB12
-- Spencer Rattler (QB, NO) · 23.5 projected · QB13
+- Justin Herbert (QB, LAC) · 23.6 projected · QB11
+- Spencer Rattler (QB, NO) · 23.5 projected · QB12
 - J.J. McCarthy (QB, NYG) · 22.2 projected · QB17
 - Samaje Perine (RB, CIN) [Questionable] · 8.8 projected · RB28
-- Jawhar Jordan (RB, HOU) · 8.5 projected · RB30
+- Jawhar Jordan (RB, HOU) · 8.4 projected · RB30
+- Tank Bigsby (RB, PHI) · 7.0 projected · RB39
 - Tyrone Tracy Jr. (RB, NYG) · 6.9 projected · RB40
 - Mike Washington Jr. (RB, LV) · 6.5 projected · RB43
-- Seth McGowan (RB, IND) · 5.5 projected · RB46
 - Harrison Wallace III (WR, ARI) · 7.4 projected · WR32
 - Jordan Addison (WR, MIN) · 6.7 projected · WR37
 - Quentin Johnston (WR, LAC) · 6.2 projected · WR39
-- Omar Cooper Jr. (WR, NYJ) · 6.0 projected · WR41
-- Romeo Doubs (WR, NE) · 6.0 projected · WR44
-- Tommy Tremble (TE, CAR) · 5.4 projected · TE14
-- Juwan Johnson (TE, NO) · 5.3 projected · TE15
-- Greg Dulcich (TE, MIA) · 4.2 projected · TE20
+- Omar Cooper Jr. (WR, NYJ) · 6.1 projected · WR40
+- Romeo Doubs (WR, NE) · 5.9 projected · WR45
+- Tommy Tremble (TE, CAR) · 5.4 projected · TE12
+- Juwan Johnson (TE, NO) · 5.3 projected · TE14
+- Dallas Goedert (TE, PHI) [Out] · 4.4 projected · TE19
 - Spencer Shrader (K, IND) · 9.7 projected (Sleeper standard) · K6
 - Charlie Smyth (K, NO) · 8.8 projected (Sleeper standard) · K9
-- Baltimore Ravens (DEF, BAL) · 7.9 projected (Sleeper standard) · DEF5
+- Baltimore Ravens (DEF, BAL) · 8.0 projected (Sleeper standard) · DEF5
 - New York Jets (DEF, NYJ) · 7.8 projected (Sleeper standard) · DEF6
 - Carolina Panthers (DEF, CAR) · 7.7 projected (Sleeper standard) · DEF8
 
 ## Trending adds across Sleeper, last 24 hours
-- Emanuel Wilson (RB, SEA) · 1,137,447 adds · rostered by Team 8
-- New Orleans Saints (DEF, NO) · 873,140 adds · rostered by Thoroughbred Cheesehead
-- Brian Robinson Jr. (RB, ATL) · 593,820 adds · rostered by Make Miami Great Again
-- Gunnar Helm (TE, TEN) · 450,352 adds · AVAILABLE in my league
-- Fernando Mendoza (QB, LV) · 448,240 adds · on my roster
-- Elic Ayomanor (WR, TEN) · 438,556 adds · rostered by Team 8
-- Houston Texans (DEF, HOU) · 276,895 adds · on my roster
-- Detroit Lions (DEF, DET) · 273,402 adds · rostered by Drunk To Taste This CHX
-- Tank Bigsby (RB, PHI) · 244,307 adds · AVAILABLE in my league
-- Matt Gay (K, LV) · 239,065 adds · rostered by Springfield Atoms
-- Tommy Tremble (TE, CAR) · 236,088 adds · AVAILABLE in my league
-- Samaje Perine (RB, CIN) [Questionable] · 217,552 adds · AVAILABLE in my league
-- Will Howard (QB, PIT) · 179,870 adds · AVAILABLE in my league
-- Tanner McKee (QB, PHI) · 167,000 adds · AVAILABLE in my league
-- Spencer Rattler (QB, NO) · 151,968 adds · AVAILABLE in my league
-- Pat Bryant (WR, DEN) · 149,384 adds · on my roster
-- Justice Hill (RB, BAL) [Questionable] · 127,764 adds · rostered by Make Miami Great Again
-- Quentin Johnston (WR, LAC) · 123,179 adds · AVAILABLE in my league
-- Xavier Restrepo (WR, TEN) · 107,802 adds · AVAILABLE in my league
-- Baltimore Ravens (DEF, BAL) · 102,393 adds · AVAILABLE in my league
-- Jordan Addison (WR, MIN) · 101,259 adds · AVAILABLE in my league
-- Jake Bates (K, DET) · 95,896 adds · on my roster
-- Charlie Smyth (K, NO) · 93,992 adds · AVAILABLE in my league
-- Isaac TeSlaa (WR, DET) · 86,504 adds · AVAILABLE in my league
-- Brenton Strange (TE, JAX) · 79,821 adds · rostered by Holla
+- Emanuel Wilson (RB, SEA) · 1,029,447 adds · rostered by Team 8
+- New Orleans Saints (DEF, NO) · 879,600 adds · rostered by Thoroughbred Cheesehead
+- Brian Robinson Jr. (RB, ATL) · 629,274 adds · rostered by Make Miami Great Again
+- Tank Bigsby (RB, PHI) · 623,210 adds · AVAILABLE in my league
+- Fernando Mendoza (QB, LV) · 456,656 adds · on my roster
+- Gunnar Helm (TE, TEN) · 452,746 adds · AVAILABLE in my league
+- Elic Ayomanor (WR, TEN) · 396,508 adds · rostered by Team 8
+- Detroit Lions (DEF, DET) · 289,629 adds · rostered by Drunk To Taste This CHX
+- Houston Texans (DEF, HOU) · 274,240 adds · on my roster
+- Matt Gay (K, LV) · 249,525 adds · rostered by Springfield Atoms
+- Tommy Tremble (TE, CAR) · 228,544 adds · AVAILABLE in my league
+- Samaje Perine (RB, CIN) [Questionable] · 171,700 adds · AVAILABLE in my league
+- Spencer Rattler (QB, NO) · 171,664 adds · AVAILABLE in my league
+- Justice Hill (RB, BAL) [Questionable] · 163,269 adds · rostered by Make Miami Great Again
+- Will Howard (QB, PIT) · 161,410 adds · AVAILABLE in my league
+- Tanner McKee (QB, PHI) · 157,136 adds · AVAILABLE in my league
+- Pat Bryant (WR, DEN) · 153,024 adds · on my roster
+- Charlie Smyth (K, NO) · 127,816 adds · AVAILABLE in my league
+- Quentin Johnston (WR, LAC) · 127,323 adds · AVAILABLE in my league
+- Sean Tucker (RB, TB) · 125,703 adds · rostered by Thoroughbred Cheesehead
+- Baltimore Ravens (DEF, BAL) · 119,397 adds · AVAILABLE in my league
+- Jake Bates (K, DET) · 107,016 adds · on my roster
+- Xavier Restrepo (WR, TEN) · 105,910 adds · AVAILABLE in my league
+- Jordan Addison (WR, MIN) · 99,252 adds · AVAILABLE in my league
+- Brenton Strange (TE, JAX) · 94,932 adds · rostered by Holla
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
