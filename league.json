@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T21:35:43.074190-05:00",
+  "generated": "2026-12-23T05:28:04.033314-05:00",
   "season": "2026",
   "week": 16,
   "league": {
@@ -52,7 +52,38 @@
       "A.J. Brown (WR, NE) [IR]"
     ]
   },
-  "opponent": null,
+  "opponent": {
+    "roster_id": 2,
+    "team": "Holla",
+    "record": {
+      "wins": 5,
+      "losses": 9,
+      "ties": 0,
+      "points": 1576.05
+    },
+    "waiver_position": 12,
+    "faab_used": 200,
+    "starters": [
+      "Patrick Mahomes (QB, KC)",
+      "Christian McCaffrey (RB, SF)",
+      "Zach Charbonnet (RB, SEA) [Out]",
+      "Ja'Marr Chase (WR, CIN)",
+      "Jakobi Meyers (WR, JAX)",
+      "Brenton Strange (TE, JAX)",
+      "Jordan Mason (RB, MIN)",
+      "Ka'imi Fairbairn (K, HOU)",
+      "Kansas City Chiefs (DEF, KC)"
+    ],
+    "bench": [
+      "Cam Skattebo (RB, NYG)",
+      "Ollie Gordon II (RB, MIA) [Out]",
+      "Colston Loveland (TE, CHI) [Out]",
+      "Breece Hall (RB, NYJ)",
+      "Zay Flowers (WR, BAL)",
+      "Cincinnati Bengals (DEF, CIN)"
+    ],
+    "ir": []
+  },
   "teams": [
     {
       "roster_id": 6,
@@ -588,13 +619,77 @@
         "scoring": "std"
       }
     ],
-    "opponent": [],
+    "opponent": [
+      {
+        "player": "Patrick Mahomes (QB, KC)",
+        "slot": "QB",
+        "points": 23.0,
+        "rank": "QB15",
+        "scoring": "league"
+      },
+      {
+        "player": "Christian McCaffrey (RB, SF)",
+        "slot": "RB",
+        "points": 14.8,
+        "rank": "RB6",
+        "scoring": "league"
+      },
+      {
+        "player": "Zach Charbonnet (RB, SEA) [Out]",
+        "slot": "RB",
+        "points": 9.6,
+        "rank": "RB23",
+        "scoring": "league"
+      },
+      {
+        "player": "Ja'Marr Chase (WR, CIN)",
+        "slot": "WR",
+        "points": 13.4,
+        "rank": "WR2",
+        "scoring": "league"
+      },
+      {
+        "player": "Jakobi Meyers (WR, JAX)",
+        "slot": "WR",
+        "points": 6.1,
+        "rank": "WR40",
+        "scoring": "league"
+      },
+      {
+        "player": "Brenton Strange (TE, JAX)",
+        "slot": "TE",
+        "points": 6.4,
+        "rank": "TE10",
+        "scoring": "league"
+      },
+      {
+        "player": "Jordan Mason (RB, MIN)",
+        "slot": "FLEX",
+        "points": 7.9,
+        "rank": "RB31",
+        "scoring": "league"
+      },
+      {
+        "player": "Ka'imi Fairbairn (K, HOU)",
+        "slot": "K",
+        "points": 8.5,
+        "rank": "K11",
+        "scoring": "std"
+      },
+      {
+        "player": "Kansas City Chiefs (DEF, KC)",
+        "slot": "DEF",
+        "points": 5.9,
+        "rank": "DEF25",
+        "scoring": "std"
+      }
+    ],
     "best_available": {
       "QB": [
         {
           "player": "Justin Herbert (QB, LAC)",
           "slot": null,
-          "points": 23.6,
+          "points": 23.7,
           "rank": "QB12",
           "scoring": "league"
         },
@@ -754,127 +849,127 @@
   "trending_adds": [
     {
       "player": "Emanuel Wilson (RB, SEA)",
-      "adds": 1061478,
+      "adds": 1288134,
       "rostered_by": 8
     },
     {
       "player": "New Orleans Saints (DEF, NO)",
-      "adds": 604265,
+      "adds": 778045,
       "rostered_by": 4
     },
     {
       "player": "Brian Robinson Jr. (RB, ATL)",
-      "adds": 509214,
+      "adds": 636906,
       "rostered_by": 7
     },
     {
       "player": "Elic Ayomanor (WR, TEN)",
-      "adds": 378396,
+      "adds": 473056,
       "rostered_by": 8
     },
     {
+      "player": "Gunnar Helm (TE, TEN)",
+      "adds": 420623,
+      "rostered_by": null
+    },
+    {
       "player": "Fernando Mendoza (QB, LV)",
-      "adds": 342408,
+      "adds": 417104,
       "rostered_by": 11
     },
     {
-      "player": "Gunnar Helm (TE, TEN)",
-      "adds": 314776,
-      "rostered_by": null
-    },
-    {
-      "player": "Tommy Tremble (TE, CAR)",
-      "adds": 215064,
-      "rostered_by": null
-    },
-    {
       "player": "Houston Texans (DEF, HOU)",
-      "adds": 210750,
+      "adds": 262275,
       "rostered_by": 11
     },
     {
       "player": "Samaje Perine (RB, CIN) [Questionable]",
-      "adds": 198944,
+      "adds": 250688,
       "rostered_by": null
     },
     {
-      "player": "Matt Gay (K, LV)",
-      "adds": 175545,
-      "rostered_by": 5
+      "player": "Tommy Tremble (TE, CAR)",
+      "adds": 243184,
+      "rostered_by": null
     },
     {
-      "player": "Will Howard (QB, PIT)",
-      "adds": 172055,
+      "player": "Tank Bigsby (RB, PHI)",
+      "adds": 234990,
       "rostered_by": null
     },
     {
       "player": "Detroit Lions (DEF, DET)",
-      "adds": 167211,
+      "adds": 225549,
       "rostered_by": 3
     },
     {
-      "player": "Tank Bigsby (RB, PHI)",
-      "adds": 160209,
+      "player": "Matt Gay (K, LV)",
+      "adds": 214040,
+      "rostered_by": 5
+    },
+    {
+      "player": "Will Howard (QB, PIT)",
+      "adds": 204870,
       "rostered_by": null
     },
     {
       "player": "Tanner McKee (QB, PHI)",
-      "adds": 131880,
+      "adds": 174152,
       "rostered_by": null
     },
     {
       "player": "Pat Bryant (WR, DEN)",
-      "adds": 129680,
+      "adds": 148280,
       "rostered_by": 11
     },
     {
       "player": "Spencer Rattler (QB, NO)",
-      "adds": 104864,
-      "rostered_by": null
-    },
-    {
-      "player": "Jordan Addison (WR, MIN)",
-      "adds": 93888,
+      "adds": 129712,
       "rostered_by": null
     },
     {
       "player": "Quentin Johnston (WR, LAC)",
-      "adds": 91427,
+      "adds": 115066,
       "rostered_by": null
     },
     {
       "player": "Xavier Restrepo (WR, TEN)",
-      "adds": 78428,
+      "adds": 107166,
+      "rostered_by": null
+    },
+    {
+      "player": "Jordan Addison (WR, MIN)",
+      "adds": 105003,
+      "rostered_by": null
+    },
+    {
+      "player": "Justice Hill (RB, BAL) [Questionable]",
+      "adds": 83358,
+      "rostered_by": 7
+    },
+    {
+      "player": "Isaac TeSlaa (WR, DET)",
+      "adds": 79816,
       "rostered_by": null
     },
     {
       "player": "Kyle Pitts Sr. (TE, ATL)",
-      "adds": 66619,
+      "adds": 78869,
       "rostered_by": 10
     },
     {
-      "player": "Eli Raridon (TE, NE)",
-      "adds": 61698,
-      "rostered_by": null
-    },
-    {
-      "player": "Isaac TeSlaa (WR, DET)",
-      "adds": 58928,
-      "rostered_by": null
-    },
-    {
       "player": "Jake Bates (K, DET)",
-      "adds": 56376,
+      "adds": 72800,
       "rostered_by": 11
     },
     {
-      "player": "Justice Hill (RB, BAL) [Questionable]",
-      "adds": 52515,
-      "rostered_by": 7
+      "player": "Baltimore Ravens (DEF, BAL)",
+      "adds": 71181,
+      "rostered_by": null
     },
     {
-      "player": "Baltimore Ravens (DEF, BAL)",
-      "adds": 52125,
+      "player": "Eli Raridon (TE, NE)",
+      "adds": 64680,
       "rostered_by": null
     }
   ]
