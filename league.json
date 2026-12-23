@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T17:10:55.891509-05:00",
+  "generated": "2026-12-22T21:35:43.074190-05:00",
   "season": "2026",
   "week": 16,
   "league": {
@@ -98,11 +98,11 @@
       "waiver_position": 11,
       "faab_used": 170,
       "starters": [
-        "Joe Burrow (QB, CIN)",
+        "Joe Burrow (QB, CIN) [Questionable]",
         "James Cook III (RB, BUF)",
         "Sean Tucker (RB, TB)",
         "Amon-Ra St. Brown (WR, DET) [Out]",
-        "Christian Watson (WR, GB)",
+        "Christian Watson (WR, GB) [Questionable]",
         "Dalton Kincaid (TE, BUF)",
         "Jacory Croskey-Merritt (RB, WAS) [Questionable]",
         "Cameron Dicker (K, LAC)",
@@ -244,7 +244,7 @@
         "Jalen Coker (WR, CAR)",
         "Kirk Cousins (QB, MIN)",
         "Sam Roush (TE, CHI)",
-        "Aaron Jones Sr. (RB, MIN)",
+        "Aaron Jones Sr. (RB, MIN) [Questionable]",
         "Pittsburgh Steelers (DEF, PIT)"
       ],
       "ir": [
@@ -335,7 +335,7 @@
         "Tee Higgins (WR, CIN)",
         "Drake London (WR, ATL) [Out]",
         "Mike Gesicki (TE, CIN)",
-        "T.J. Hockenson (TE, MIN)",
+        "T.J. Hockenson (TE, MIN) [Questionable]",
         "Tyler Bass (K, BUF)",
         "Minnesota Vikings (DEF, MIN)"
       ],
@@ -367,7 +367,7 @@
         "Jaxon Smith-Njigba (WR, SEA)",
         "Tetairoa McMillan (WR, CAR)",
         "Tyler Warren (TE, IND) [Questionable]",
-        "Stefon Diggs (WR, WAS)",
+        "Stefon Diggs (WR, WAS) [Questionable]",
         "Chase McLaughlin (K, TB)",
         "Philadelphia Eagles (DEF, PHI)"
       ],
@@ -549,7 +549,7 @@
         "player": "Rashee Rice (WR, KC)",
         "slot": "BN",
         "points": 6.0,
-        "rank": "WR43",
+        "rank": "WR42",
         "scoring": "league"
       },
       {
@@ -601,7 +601,7 @@
         {
           "player": "Spencer Rattler (QB, NO)",
           "slot": null,
-          "points": 23.4,
+          "points": 23.5,
           "rank": "QB13",
           "scoring": "league"
         },
@@ -615,7 +615,7 @@
       ],
       "RB": [
         {
-          "player": "Samaje Perine (RB, CIN)",
+          "player": "Samaje Perine (RB, CIN) [Questionable]",
           "slot": null,
           "points": 8.8,
           "rank": "RB28",
@@ -669,21 +669,21 @@
           "player": "Quentin Johnston (WR, LAC)",
           "slot": null,
           "points": 6.2,
-          "rank": "WR40",
+          "rank": "WR39",
           "scoring": "league"
         },
         {
           "player": "Omar Cooper Jr. (WR, NYJ)",
           "slot": null,
           "points": 6.0,
-          "rank": "WR42",
+          "rank": "WR41",
           "scoring": "league"
         },
         {
           "player": "Romeo Doubs (WR, NE)",
           "slot": null,
           "points": 6.0,
-          "rank": "WR44",
+          "rank": "WR43",
           "scoring": "league"
         }
       ],
@@ -754,128 +754,128 @@
   "trending_adds": [
     {
       "player": "Emanuel Wilson (RB, SEA)",
-      "adds": 869346,
+      "adds": 1061478,
       "rostered_by": 8
     },
     {
       "player": "New Orleans Saints (DEF, NO)",
-      "adds": 468340,
+      "adds": 604265,
       "rostered_by": 4
     },
     {
       "player": "Brian Robinson Jr. (RB, ATL)",
-      "adds": 407826,
+      "adds": 509214,
       "rostered_by": 7
     },
     {
       "player": "Elic Ayomanor (WR, TEN)",
-      "adds": 298800,
+      "adds": 378396,
       "rostered_by": 8
     },
     {
       "player": "Fernando Mendoza (QB, LV)",
-      "adds": 277544,
+      "adds": 342408,
       "rostered_by": 11
     },
     {
       "player": "Gunnar Helm (TE, TEN)",
-      "adds": 243194,
+      "adds": 314776,
       "rostered_by": null
     },
     {
       "player": "Tommy Tremble (TE, CAR)",
-      "adds": 189000,
-      "rostered_by": null
-    },
-    {
-      "player": "Will Howard (QB, PIT)",
-      "adds": 166850,
+      "adds": 215064,
       "rostered_by": null
     },
     {
       "player": "Houston Texans (DEF, HOU)",
-      "adds": 165495,
+      "adds": 210750,
       "rostered_by": 11
     },
     {
-      "player": "Samaje Perine (RB, CIN)",
-      "adds": 153792,
+      "player": "Samaje Perine (RB, CIN) [Questionable]",
+      "adds": 198944,
       "rostered_by": null
     },
     {
       "player": "Matt Gay (K, LV)",
-      "adds": 147630,
+      "adds": 175545,
       "rostered_by": 5
     },
     {
+      "player": "Will Howard (QB, PIT)",
+      "adds": 172055,
+      "rostered_by": null
+    },
+    {
       "player": "Detroit Lions (DEF, DET)",
-      "adds": 124821,
+      "adds": 167211,
       "rostered_by": 3
     },
     {
       "player": "Tank Bigsby (RB, PHI)",
-      "adds": 108899,
+      "adds": 160209,
+      "rostered_by": null
+    },
+    {
+      "player": "Tanner McKee (QB, PHI)",
+      "adds": 131880,
       "rostered_by": null
     },
     {
       "player": "Pat Bryant (WR, DEN)",
-      "adds": 106752,
+      "adds": 129680,
       "rostered_by": 11
     },
     {
-      "player": "Tanner McKee (QB, PHI)",
-      "adds": 102912,
-      "rostered_by": null
-    },
-    {
       "player": "Spencer Rattler (QB, NO)",
-      "adds": 84808,
+      "adds": 104864,
       "rostered_by": null
     },
     {
       "player": "Jordan Addison (WR, MIN)",
-      "adds": 81855,
+      "adds": 93888,
       "rostered_by": null
     },
     {
       "player": "Quentin Johnston (WR, LAC)",
-      "adds": 73864,
+      "adds": 91427,
       "rostered_by": null
     },
     {
       "player": "Xavier Restrepo (WR, TEN)",
-      "adds": 60762,
+      "adds": 78428,
       "rostered_by": null
     },
     {
       "player": "Kyle Pitts Sr. (TE, ATL)",
-      "adds": 57344,
+      "adds": 66619,
       "rostered_by": 10
     },
     {
       "player": "Eli Raridon (TE, NE)",
-      "adds": 56266,
+      "adds": 61698,
+      "rostered_by": null
+    },
+    {
+      "player": "Isaac TeSlaa (WR, DET)",
+      "adds": 58928,
       "rostered_by": null
     },
     {
       "player": "Jake Bates (K, DET)",
-      "adds": 46128,
+      "adds": 56376,
       "rostered_by": 11
     },
     {
-      "player": "Isaac TeSlaa (WR, DET)",
-      "adds": 45088,
+      "player": "Justice Hill (RB, BAL) [Questionable]",
+      "adds": 52515,
+      "rostered_by": 7
+    },
+    {
+      "player": "Baltimore Ravens (DEF, BAL)",
+      "adds": 52125,
       "rostered_by": null
-    },
-    {
-      "player": "Khalil Shakir (WR, BUF)",
-      "adds": 41562,
-      "rostered_by": 5
-    },
-    {
-      "player": "Jason Myers (K, SEA)",
-      "adds": 40680,
-      "rostered_by": 3
     }
   ]
 }
