@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T13:57:11.245038-05:00",
+  "generated": "2026-12-24T18:36:13.607121-05:00",
   "season": "2026",
   "week": 16,
   "league": {
@@ -66,7 +66,7 @@
     "starters": [
       "Patrick Mahomes (QB, KC)",
       "Christian McCaffrey (RB, SF)",
-      "Zach Charbonnet (RB, SEA) [Questionable]",
+      "Breece Hall (RB, NYJ)",
       "Ja'Marr Chase (WR, CIN)",
       "Zay Flowers (WR, BAL)",
       "Brenton Strange (TE, JAX)",
@@ -78,8 +78,8 @@
       "Ollie Gordon II (RB, MIA) [Questionable]",
       "Colston Loveland (TE, CHI)",
       "Jakobi Meyers (WR, JAX)",
-      "Breece Hall (RB, NYJ)",
       "Jordan Mason (RB, MIN)",
+      "Zach Charbonnet (RB, SEA) [Questionable]",
       "Kansas City Chiefs (DEF, KC)"
     ],
     "ir": []
@@ -137,7 +137,7 @@
         "Dalton Kincaid (TE, BUF)",
         "Jacory Croskey-Merritt (RB, WAS)",
         "Cameron Dicker (K, LAC)",
-        "Jacksonville Jaguars (DEF, JAX)"
+        "New Orleans Saints (DEF, NO)"
       ],
       "bench": [
         "Bucky Irving (RB, TB) [Doubtful]",
@@ -145,7 +145,7 @@
         "Caleb Douglas (WR, MIA)",
         "Deebo Samuel Sr. (WR, SF) [Questionable]",
         "Rico Dowdle (RB, PIT)",
-        "New Orleans Saints (DEF, NO)"
+        "Jacksonville Jaguars (DEF, JAX)"
       ],
       "ir": []
     },
@@ -329,7 +329,7 @@
       "starters": [
         "Patrick Mahomes (QB, KC)",
         "Christian McCaffrey (RB, SF)",
-        "Zach Charbonnet (RB, SEA) [Questionable]",
+        "Breece Hall (RB, NYJ)",
         "Ja'Marr Chase (WR, CIN)",
         "Zay Flowers (WR, BAL)",
         "Brenton Strange (TE, JAX)",
@@ -341,8 +341,8 @@
         "Ollie Gordon II (RB, MIA) [Questionable]",
         "Colston Loveland (TE, CHI)",
         "Jakobi Meyers (WR, JAX)",
-        "Breece Hall (RB, NYJ)",
         "Jordan Mason (RB, MIN)",
+        "Zach Charbonnet (RB, SEA) [Questionable]",
         "Kansas City Chiefs (DEF, KC)"
       ],
       "ir": []
@@ -574,7 +574,7 @@
         "player": "Pat Bryant (WR, DEN)",
         "slot": "FLEX",
         "points": 9.8,
-        "rank": "WR18",
+        "rank": "WR17",
         "scoring": "league"
       },
       {
@@ -602,7 +602,7 @@
         "player": "Emmett Johnson (RB, KC)",
         "slot": "BN",
         "points": 4.3,
-        "rank": "RB54",
+        "rank": "RB53",
         "scoring": "league"
       },
       {
@@ -614,8 +614,8 @@
       {
         "player": "Sam Darnold (QB, SEA)",
         "slot": "BN",
-        "points": 18.7,
-        "rank": "QB26",
+        "points": 20.3,
+        "rank": "QB23",
         "scoring": "league"
       },
       {
@@ -649,10 +649,10 @@
         "scoring": "league"
       },
       {
-        "player": "Zach Charbonnet (RB, SEA) [Questionable]",
+        "player": "Breece Hall (RB, NYJ)",
         "slot": "RB",
-        "points": 9.5,
-        "rank": "RB23",
+        "points": 8.9,
+        "rank": "RB29",
         "scoring": "league"
       },
       {
@@ -718,7 +718,7 @@
           "player": "J.J. McCarthy (QB, NYG)",
           "slot": null,
           "points": 22.1,
-          "rank": "QB16",
+          "rank": "QB17",
           "scoring": "league"
         }
       ],
@@ -731,31 +731,31 @@
           "scoring": "league"
         },
         {
-          "player": "Jawhar Jordan (RB, HOU)",
-          "slot": null,
-          "points": 8.6,
-          "rank": "RB30",
-          "scoring": "league"
-        },
-        {
           "player": "Tyrone Tracy Jr. (RB, NYG)",
           "slot": null,
           "points": 6.9,
-          "rank": "RB40",
+          "rank": "RB38",
           "scoring": "league"
         },
         {
           "player": "Mike Washington Jr. (RB, LV)",
           "slot": null,
           "points": 6.5,
-          "rank": "RB43",
+          "rank": "RB41",
           "scoring": "league"
         },
         {
           "player": "Seth McGowan (RB, IND)",
           "slot": null,
           "points": 5.5,
-          "rank": "RB46",
+          "rank": "RB44",
+          "scoring": "league"
+        },
+        {
+          "player": "Emari Demercado (RB, HOU)",
+          "slot": null,
+          "points": 5.4,
+          "rank": "RB45",
           "scoring": "league"
         }
       ],
@@ -785,7 +785,7 @@
           "player": "Omar Cooper Jr. (WR, NYJ)",
           "slot": null,
           "points": 6.1,
-          "rank": "WR39",
+          "rank": "WR40",
           "scoring": "league"
         },
         {
@@ -815,7 +815,7 @@
           "player": "Greg Dulcich (TE, MIA)",
           "slot": null,
           "points": 4.3,
-          "rank": "TE19",
+          "rank": "TE20",
           "scoring": "league"
         }
       ],
@@ -863,127 +863,127 @@
   "trending_adds": [
     {
       "player": "Tank Bigsby (RB, PHI)",
-      "adds": 1029847,
+      "adds": 878514,
       "rostered_by": 11
     },
     {
       "player": "New Orleans Saints (DEF, NO)",
-      "adds": 356520,
+      "adds": 321225,
       "rostered_by": 4
     },
     {
       "player": "Emanuel Wilson (RB, SEA)",
-      "adds": 288288,
+      "adds": 289521,
       "rostered_by": 8
     },
     {
-      "player": "Brian Robinson Jr. (RB, ATL)",
-      "adds": 252900,
-      "rostered_by": 7
-    },
-    {
       "player": "Fernando Mendoza (QB, LV)",
-      "adds": 230864,
+      "adds": 213800,
       "rostered_by": 11
     },
     {
+      "player": "Brian Robinson Jr. (RB, ATL)",
+      "adds": 206310,
+      "rostered_by": 7
+    },
+    {
       "player": "Sean Tucker (RB, TB)",
-      "adds": 209646,
+      "adds": 193437,
       "rostered_by": 4
     },
     {
       "player": "Gunnar Helm (TE, TEN)",
-      "adds": 203245,
+      "adds": 190631,
       "rostered_by": null
     },
     {
       "player": "Detroit Lions (DEF, DET)",
-      "adds": 144900,
+      "adds": 134541,
       "rostered_by": 3
     },
     {
       "player": "Elic Ayomanor (WR, TEN)",
-      "adds": 127236,
+      "adds": 119344,
       "rostered_by": 8
     },
     {
-      "player": "Matt Gay (K, LV)",
-      "adds": 122410,
-      "rostered_by": 5
-    },
-    {
       "player": "Spencer Rattler (QB, NO)",
-      "adds": 120400,
+      "adds": 119200,
       "rostered_by": null
     },
     {
-      "player": "Justice Hill (RB, BAL)",
-      "adds": 110682,
-      "rostered_by": 7
+      "player": "Matt Gay (K, LV)",
+      "adds": 113755,
+      "rostered_by": 5
     },
     {
       "player": "Charlie Smyth (K, NO)",
-      "adds": 110624,
+      "adds": 112056,
       "rostered_by": null
     },
     {
       "player": "Houston Texans (DEF, HOU)",
-      "adds": 108600,
+      "adds": 95225,
       "rostered_by": 11
     },
     {
+      "player": "Justice Hill (RB, BAL)",
+      "adds": 94698,
+      "rostered_by": 7
+    },
+    {
       "player": "Tommy Tremble (TE, CAR)",
-      "adds": 98804,
+      "adds": 93340,
       "rostered_by": null
     },
     {
       "player": "Pat Bryant (WR, DEN)",
-      "adds": 90392,
+      "adds": 87304,
       "rostered_by": 11
     },
     {
-      "player": "Baltimore Ravens (DEF, BAL)",
-      "adds": 70437,
+      "player": "Isaac TeSlaa (WR, DET)",
+      "adds": 82096,
       "rostered_by": null
     },
     {
       "player": "Brenton Strange (TE, JAX)",
-      "adds": 69255,
+      "adds": 69228,
       "rostered_by": 2
     },
     {
+      "player": "Baltimore Ravens (DEF, BAL)",
+      "adds": 67275,
+      "rostered_by": null
+    },
+    {
       "player": "Quentin Johnston (WR, LAC)",
-      "adds": 64239,
-      "rostered_by": null
-    },
-    {
-      "player": "Isaac TeSlaa (WR, DET)",
-      "adds": 61096,
-      "rostered_by": null
-    },
-    {
-      "player": "Tanner McKee (QB, PHI)",
-      "adds": 60504,
+      "adds": 60333,
       "rostered_by": null
     },
     {
       "player": "Jake Bates (K, DET)",
-      "adds": 59928,
+      "adds": 58776,
       "rostered_by": 11
     },
     {
       "player": "Caleb Douglas (WR, MIA)",
-      "adds": 55880,
+      "adds": 57304,
       "rostered_by": 4
     },
     {
-      "player": "Will Howard (QB, PIT)",
-      "adds": 54445,
+      "player": "Tampa Bay Buccaneers (DEF, TB)",
+      "adds": 50565,
+      "rostered_by": 1
+    },
+    {
+      "player": "Tanner McKee (QB, PHI)",
+      "adds": 50368,
       "rostered_by": null
     },
     {
       "player": "Jason Myers (K, SEA)",
-      "adds": 46145,
+      "adds": 46860,
       "rostered_by": 3
     }
   ]
