@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T10:45:37.410285-05:00",
+  "generated": "2026-12-26T15:12:02.313774-05:00",
   "season": "2026",
   "week": 16,
   "league": {
@@ -532,7 +532,7 @@
         "player": "Fernando Mendoza (QB, LV)",
         "slot": "QB",
         "points": 24.7,
-        "rank": "QB9",
+        "rank": "QB8",
         "scoring": "league"
       },
       {
@@ -581,7 +581,7 @@
         "player": "Jake Bates (K, DET)",
         "slot": "K",
         "points": 9.6,
-        "rank": "K7",
+        "rank": "K6",
         "scoring": "std"
       },
       {
@@ -620,7 +620,7 @@
       {
         "player": "Chase Brown (RB, CIN) [Questionable]",
         "slot": "BN",
-        "points": 11.5,
+        "points": 11.3,
         "rank": "RB17",
         "scoring": "league"
       },
@@ -657,7 +657,7 @@
       {
         "player": "Ja'Marr Chase (WR, CIN)",
         "slot": "WR",
-        "points": 14.3,
+        "points": 14.0,
         "rank": "WR2",
         "scoring": "league"
       },
@@ -692,7 +692,7 @@
       {
         "player": "Cincinnati Bengals (DEF, CIN)",
         "slot": "DEF",
-        "points": 7.1,
+        "points": 7.0,
         "rank": "DEF10",
         "scoring": "std"
       }
@@ -725,8 +725,8 @@
         {
           "player": "Samaje Perine (RB, CIN)",
           "slot": null,
-          "points": 9.4,
-          "rank": "RB24",
+          "points": 9.3,
+          "rank": "RB25",
           "scoring": "league"
         },
         {
@@ -811,10 +811,10 @@
           "scoring": "league"
         },
         {
-          "player": "Gunnar Helm (TE, TEN)",
+          "player": "Darnell Washington (TE, PIT)",
           "slot": null,
-          "points": 4.5,
-          "rank": "TE19",
+          "points": 5.0,
+          "rank": "TE18",
           "scoring": "league"
         }
       ],
@@ -822,8 +822,8 @@
         {
           "player": "Spencer Shrader (K, IND)",
           "slot": null,
-          "points": 9.6,
-          "rank": "K6",
+          "points": 9.5,
+          "rank": "K7",
           "scoring": "std"
         },
         {
@@ -862,128 +862,128 @@
   "trending_adds": [
     {
       "player": "Brian Robinson Jr. (RB, ATL)",
-      "adds": 730770,
+      "adds": 758754,
       "rostered_by": 7
     },
     {
       "player": "Elic Ayomanor (WR, TEN)",
-      "adds": 228192,
+      "adds": 237204,
       "rostered_by": 8
     },
     {
       "player": "Isaac TeSlaa (WR, DET)",
-      "adds": 138016,
+      "adds": 140816,
+      "rostered_by": null
+    },
+    {
+      "player": "Gunnar Helm (TE, TEN)",
+      "adds": 124992,
       "rostered_by": null
     },
     {
       "player": "Emanuel Wilson (RB, SEA)",
-      "adds": 126918,
+      "adds": 99306,
       "rostered_by": 8
     },
     {
-      "player": "Gunnar Helm (TE, TEN)",
-      "adds": 106470,
-      "rostered_by": null
-    },
-    {
-      "player": "New Orleans Saints (DEF, NO)",
-      "adds": 105270,
-      "rostered_by": 4
-    },
-    {
       "player": "Jahan Dotson (WR, ATL)",
-      "adds": 90777,
+      "adds": 97965,
       "rostered_by": null
     },
     {
       "player": "Sean Tucker (RB, TB)",
-      "adds": 90207,
+      "adds": 79398,
       "rostered_by": 4
     },
     {
-      "player": "Joe Mixon (RB, SEA)",
-      "adds": 78932,
-      "rostered_by": null
+      "player": "New Orleans Saints (DEF, NO)",
+      "adds": 72725,
+      "rostered_by": 4
     },
     {
-      "player": "Fernando Mendoza (QB, LV)",
-      "adds": 72704,
-      "rostered_by": 11
-    },
-    {
-      "player": "Charlie Smyth (K, NO)",
-      "adds": 71944,
+      "player": "Xavier Restrepo (WR, TEN)",
+      "adds": 71666,
       "rostered_by": null
     },
     {
       "player": "Justice Hill (RB, BAL)",
-      "adds": 69759,
+      "adds": 63090,
       "rostered_by": 7
     },
     {
-      "player": "Xavier Restrepo (WR, TEN)",
-      "adds": 69014,
-      "rostered_by": null
-    },
-    {
       "player": "Caleb Douglas (WR, MIA)",
-      "adds": 65584,
+      "adds": 62904,
       "rostered_by": 4
     },
     {
-      "player": "Detroit Lions (DEF, DET)",
-      "adds": 56475,
-      "rostered_by": 3
-    },
-    {
       "player": "Quentin Johnston (WR, LAC)",
-      "adds": 54908,
+      "adds": 60851,
       "rostered_by": null
     },
     {
-      "player": "Keenan Allen (WR, SF)",
-      "adds": 53288,
-      "rostered_by": null
-    },
-    {
-      "player": "Pat Bryant (WR, DEN)",
-      "adds": 49992,
+      "player": "Fernando Mendoza (QB, LV)",
+      "adds": 60544,
       "rostered_by": 11
     },
     {
-      "player": "Savion Williams (WR, GB)",
-      "adds": 49742,
+      "player": "Keenan Allen (WR, SF)",
+      "adds": 60404,
       "rostered_by": null
+    },
+    {
+      "player": "Charlie Smyth (K, NO)",
+      "adds": 56248,
+      "rostered_by": null
+    },
+    {
+      "player": "Savion Williams (WR, GB)",
+      "adds": 54488,
+      "rostered_by": null
+    },
+    {
+      "player": "Kyle Pitts Sr. (TE, ATL)",
+      "adds": 44051,
+      "rostered_by": 10
+    },
+    {
+      "player": "Pat Bryant (WR, DEN)",
+      "adds": 42976,
+      "rostered_by": 11
     },
     {
       "player": "Spencer Rattler (QB, NO)",
-      "adds": 46856,
+      "adds": 39504,
       "rostered_by": null
     },
     {
-      "player": "Samaje Perine (RB, CIN)",
-      "adds": 38784,
-      "rostered_by": null
+      "player": "Detroit Lions (DEF, DET)",
+      "adds": 39357,
+      "rostered_by": 3
     },
     {
       "player": "Tommy Tremble (TE, CAR)",
-      "adds": 38348,
+      "adds": 38828,
       "rostered_by": null
     },
     {
-      "player": "Tampa Bay Buccaneers (DEF, TB)",
-      "adds": 36970,
-      "rostered_by": 1
+      "player": "Brenton Strange (TE, JAX)",
+      "adds": 37773,
+      "rostered_by": 2
+    },
+    {
+      "player": "Samaje Perine (RB, CIN)",
+      "adds": 36104,
+      "rostered_by": null
+    },
+    {
+      "player": "Joe Mixon (RB, SEA)",
+      "adds": 34712,
+      "rostered_by": null
     },
     {
       "player": "Jordan Addison (WR, MIN)",
-      "adds": 36936,
+      "adds": 33903,
       "rostered_by": null
-    },
-    {
-      "player": "Matt Gay (K, LV)",
-      "adds": 33365,
-      "rostered_by": 5
     }
   ]
 }
