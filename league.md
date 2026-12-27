@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Sunday December 27, 2026 01:57 PM ET · Season 2026 · NFL week 16
+Generated Sunday December 27, 2026 05:58 PM ET · Season 2026 · NFL week 16
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -115,12 +115,12 @@ IR: RJ Harvey (RB, DEN)
 ## Projections, week 16
 Sleeper's weekly projections (provider: rotowire), scored with this league's scoring settings. A model, not expert consensus. Per-game bonuses (100-yard games, long plays) are mostly not projected, so they are left out. K and DEF use Sleeper's standard scoring. Rank is among every projected player at the position.
 ### My roster
-- QB: Fernando Mendoza (QB, LV) · 24.7 projected · QB8
-- RB: Kenneth Walker III (RB, KC) · 15.3 projected · RB5
+- QB: Fernando Mendoza (QB, LV) · 24.9 projected · QB8
+- RB: Kenneth Walker III (RB, KC) · 15.4 projected · RB4
 - RB: Tank Bigsby (RB, PHI) · 9.0 projected · RB27
 - WR: Rome Odunze (WR, CHI) · 9.5 projected · WR19
-- WR: Rashee Rice (WR, KC) · 6.1 projected · WR41
-- TE: George Kittle (TE, SF) · 9.2 projected · TE4
+- WR: Rashee Rice (WR, KC) · 6.1 projected · WR43
+- TE: George Kittle (TE, SF) · 9.1 projected · TE4
 - FLEX: Pat Bryant (WR, DEN) · 10.0 projected · WR16
 - K: Jake Bates (K, DET) · 9.6 projected (Sleeper standard) · K6
 - DEF: Houston Texans (DEF, HOU) · 8.5 projected (Sleeper standard) · DEF2
@@ -131,8 +131,8 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - BN: Chase Brown (RB, CIN) [Out] · no projection (bye, out, or not projected)
 - BN: Chicago Bears (DEF, CHI) · 6.6 projected (Sleeper standard) · DEF13
 ### Opponent's starters
-- QB: Patrick Mahomes (QB, KC) · 23.7 projected · QB13
-- RB: Christian McCaffrey (RB, SF) · 15.5 projected · RB3
+- QB: Patrick Mahomes (QB, KC) · 23.9 projected · QB12
+- RB: Christian McCaffrey (RB, SF) · 15.3 projected · RB6
 - RB: Breece Hall (RB, NYJ) · 9.0 projected · RB28
 - WR: Ja'Marr Chase (WR, CIN) · 13.8 projected · WR2
 - WR: Zay Flowers (WR, BAL) · 10.7 projected · WR10
@@ -150,7 +150,7 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - Emari Demercado (RB, HOU) · 6.2 projected · RB42
 - Joe Mixon (RB, SEA) · 5.5 projected · RB44
 - Quentin Johnston (WR, LAC) · 7.6 projected · WR28
-- Harrison Wallace III (WR, ARI) · 7.3 projected · WR30
+- Harrison Wallace III (WR, ARI) · 7.3 projected · WR31
 - Jahan Dotson (WR, ATL) · 7.1 projected · WR33
 - Keenan Allen (WR, SF) · 6.9 projected · WR35
 - Jordan Addison (WR, MIN) · 6.7 projected · WR36
@@ -164,30 +164,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - Carolina Panthers (DEF, CAR) · 7.7 projected (Sleeper standard) · DEF8
 
 ## Trending adds across Sleeper, last 24 hours
-- Brian Robinson Jr. (RB, ATL) · 278,352 adds · rostered by Make Miami Great Again
-- Isaac TeSlaa (WR, DET) · 244,088 adds · AVAILABLE in my league
-- Samaje Perine (RB, CIN) · 158,200 adds · AVAILABLE in my league
-- Gunnar Helm (TE, TEN) · 130,683 adds · AVAILABLE in my league
-- Elic Ayomanor (WR, TEN) · 100,876 adds · rostered by Team 8
-- Quentin Johnston (WR, LAC) · 79,520 adds · AVAILABLE in my league
-- Justice Hill (RB, BAL) · 61,056 adds · rostered by Make Miami Great Again
-- Keenan Allen (WR, SF) · 54,460 adds · AVAILABLE in my league
-- New Orleans Saints (DEF, NO) · 46,765 adds · rostered by Thoroughbred Cheesehead
-- Fernando Mendoza (QB, LV) · 45,096 adds · on my roster
-- Xavier Restrepo (WR, TEN) · 44,212 adds · AVAILABLE in my league
-- Sean Tucker (RB, TB) · 42,615 adds · rostered by Thoroughbred Cheesehead
-- Kyle Pitts Sr. (TE, ATL) · 41,258 adds · rostered by Strokin My Ditka
-- Charlie Smyth (K, NO) · 40,800 adds · AVAILABLE in my league
-- Brenton Strange (TE, JAX) · 36,999 adds · rostered by Holla
-- Detroit Lions (DEF, DET) · 34,632 adds · rostered by Drunk To Taste This CHX
-- Spencer Rattler (QB, NO) · 34,464 adds · AVAILABLE in my league
-- Jahan Dotson (WR, ATL) · 31,956 adds · AVAILABLE in my league
-- Caleb Douglas (WR, MIA) · 31,752 adds · rostered by Thoroughbred Cheesehead
-- Tommy Tremble (TE, CAR) · 31,528 adds · AVAILABLE in my league
-- Darnell Washington (TE, PIT) · 28,245 adds · AVAILABLE in my league
-- Rico Dowdle (RB, PIT) · 25,885 adds · rostered by Thoroughbred Cheesehead
-- Josh Williams (RB, TB) · 25,821 adds · rostered by Springfield Atoms
-- Khalil Herbert (RB, ATL) · 23,571 adds · AVAILABLE in my league
-- Savion Williams (WR, GB) · 22,190 adds · AVAILABLE in my league
+- Isaac TeSlaa (WR, DET) · 287,112 adds · AVAILABLE in my league
+- Brian Robinson Jr. (RB, ATL) · 154,278 adds · rostered by Make Miami Great Again
+- Gunnar Helm (TE, TEN) · 103,971 adds · AVAILABLE in my league
+- Elic Ayomanor (WR, TEN) · 81,096 adds · rostered by Team 8
+- Quentin Johnston (WR, LAC) · 66,647 adds · AVAILABLE in my league
+- Justice Hill (RB, BAL) · 51,534 adds · rostered by Make Miami Great Again
+- Keenan Allen (WR, SF) · 50,324 adds · AVAILABLE in my league
+- Samaje Perine (RB, CIN) · 47,636 adds · AVAILABLE in my league
+- Cade Klubnik (QB, NYJ) · 43,902 adds · AVAILABLE in my league
+- Detroit Lions (DEF, DET) · 41,895 adds · rostered by Drunk To Taste This CHX
+- Fernando Mendoza (QB, LV) · 41,264 adds · on my roster
+- Xavier Restrepo (WR, TEN) · 38,656 adds · AVAILABLE in my league
+- Spencer Rattler (QB, NO) · 37,600 adds · AVAILABLE in my league
+- New Orleans Saints (DEF, NO) · 35,635 adds · rostered by Thoroughbred Cheesehead
+- Drew Allar (QB, PIT) · 33,102 adds · AVAILABLE in my league
+- Charlie Smyth (K, NO) · 32,824 adds · AVAILABLE in my league
+- Brenton Strange (TE, JAX) · 31,446 adds · rostered by Holla
+- Kyle Pitts Sr. (TE, ATL) · 29,092 adds · rostered by Strokin My Ditka
+- Sean Tucker (RB, TB) · 28,278 adds · rostered by Thoroughbred Cheesehead
+- Malachi Fields (WR, NYG) · 27,560 adds · rostered by FuelTheJET
+- Caleb Douglas (WR, MIA) · 27,512 adds · rostered by Thoroughbred Cheesehead
+- Savion Williams (WR, GB) · 23,177 adds · AVAILABLE in my league
+- Audric Estime (RB, NO) · 22,344 adds · rostered by Strokin My Ditka
+- Tommy Tremble (TE, CAR) · 22,280 adds · AVAILABLE in my league
+- Jacory Croskey-Merritt (RB, WAS) · 22,095 adds · rostered by Thoroughbred Cheesehead
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
