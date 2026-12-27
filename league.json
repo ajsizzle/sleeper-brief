@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T18:46:37.486074-05:00",
+  "generated": "2026-12-27T01:00:55.820105-05:00",
   "season": "2026",
   "week": 16,
   "league": {
@@ -574,7 +574,7 @@
         "player": "Pat Bryant (WR, DEN)",
         "slot": "FLEX",
         "points": 10.0,
-        "rank": "WR14",
+        "rank": "WR15",
         "scoring": "league"
       },
       {
@@ -636,14 +636,14 @@
         "player": "Patrick Mahomes (QB, KC)",
         "slot": "QB",
         "points": 23.5,
-        "rank": "QB13",
+        "rank": "QB14",
         "scoring": "league"
       },
       {
         "player": "Christian McCaffrey (RB, SF)",
         "slot": "RB",
         "points": 15.5,
-        "rank": "RB3",
+        "rank": "RB4",
         "scoring": "league"
       },
       {
@@ -663,7 +663,7 @@
       {
         "player": "Zay Flowers (WR, BAL)",
         "slot": "WR",
-        "points": 10.5,
+        "points": 10.6,
         "rank": "WR10",
         "scoring": "league"
       },
@@ -699,17 +699,17 @@
     "best_available": {
       "QB": [
         {
-          "player": "Justin Herbert (QB, LAC)",
+          "player": "Spencer Rattler (QB, NO)",
           "slot": null,
-          "points": 23.5,
+          "points": 23.6,
           "rank": "QB12",
           "scoring": "league"
         },
         {
-          "player": "Spencer Rattler (QB, NO)",
+          "player": "Justin Herbert (QB, LAC)",
           "slot": null,
           "points": 23.5,
-          "rank": "QB14",
+          "rank": "QB13",
           "scoring": "league"
         },
         {
@@ -762,7 +762,7 @@
           "player": "Quentin Johnston (WR, LAC)",
           "slot": null,
           "points": 7.5,
-          "rank": "WR27",
+          "rank": "WR28",
           "scoring": "league"
         },
         {
@@ -796,16 +796,16 @@
       ],
       "TE": [
         {
-          "player": "Tommy Tremble (TE, CAR)",
+          "player": "Juwan Johnson (TE, NO)",
           "slot": null,
           "points": 5.4,
           "rank": "TE14",
           "scoring": "league"
         },
         {
-          "player": "Juwan Johnson (TE, NO)",
+          "player": "Tommy Tremble (TE, CAR)",
           "slot": null,
-          "points": 5.3,
+          "points": 5.4,
           "rank": "TE15",
           "scoring": "league"
         },
@@ -861,127 +861,127 @@
   "trending_adds": [
     {
       "player": "Brian Robinson Jr. (RB, ATL)",
-      "adds": 461454,
+      "adds": 303894,
       "rostered_by": 7
     },
     {
-      "player": "Elic Ayomanor (WR, TEN)",
-      "adds": 153568,
-      "rostered_by": 8
-    },
-    {
       "player": "Samaje Perine (RB, CIN)",
-      "adds": 144252,
+      "adds": 154128,
       "rostered_by": null
     },
     {
       "player": "Isaac TeSlaa (WR, DET)",
-      "adds": 124952,
+      "adds": 133544,
       "rostered_by": null
     },
     {
       "player": "Gunnar Helm (TE, TEN)",
-      "adds": 124845,
+      "adds": 126168,
       "rostered_by": null
     },
     {
-      "player": "Jahan Dotson (WR, ATL)",
-      "adds": 61302,
+      "player": "Elic Ayomanor (WR, TEN)",
+      "adds": 101336,
+      "rostered_by": 8
+    },
+    {
+      "player": "Quentin Johnston (WR, LAC)",
+      "adds": 63182,
       "rostered_by": null
     },
     {
       "player": "Justice Hill (RB, BAL)",
-      "adds": 57555,
+      "adds": 51633,
       "rostered_by": 7
     },
     {
-      "player": "Sean Tucker (RB, TB)",
-      "adds": 54540,
-      "rostered_by": 4
-    },
-    {
-      "player": "Quentin Johnston (WR, LAC)",
-      "adds": 54439,
-      "rostered_by": null
-    },
-    {
-      "player": "New Orleans Saints (DEF, NO)",
-      "adds": 49650,
-      "rostered_by": 4
-    },
-    {
       "player": "Keenan Allen (WR, SF)",
-      "adds": 49188,
+      "adds": 48844,
       "rostered_by": null
-    },
-    {
-      "player": "Xavier Restrepo (WR, TEN)",
-      "adds": 48834,
-      "rostered_by": null
-    },
-    {
-      "player": "Fernando Mendoza (QB, LV)",
-      "adds": 46184,
-      "rostered_by": 11
-    },
-    {
-      "player": "Kyle Pitts Sr. (TE, ATL)",
-      "adds": 40411,
-      "rostered_by": 10
     },
     {
       "player": "Charlie Smyth (K, NO)",
-      "adds": 40368,
+      "adds": 43376,
       "rostered_by": null
     },
     {
-      "player": "Emanuel Wilson (RB, SEA)",
-      "adds": 38646,
-      "rostered_by": 8
-    },
-    {
-      "player": "Caleb Douglas (WR, MIA)",
-      "adds": 38560,
+      "player": "Sean Tucker (RB, TB)",
+      "adds": 40851,
       "rostered_by": 4
     },
     {
+      "player": "New Orleans Saints (DEF, NO)",
+      "adds": 39890,
+      "rostered_by": 4
+    },
+    {
+      "player": "Kyle Pitts Sr. (TE, ATL)",
+      "adds": 39389,
+      "rostered_by": 10
+    },
+    {
+      "player": "Fernando Mendoza (QB, LV)",
+      "adds": 38856,
+      "rostered_by": 11
+    },
+    {
+      "player": "Xavier Restrepo (WR, TEN)",
+      "adds": 38098,
+      "rostered_by": null
+    },
+    {
       "player": "Brenton Strange (TE, JAX)",
-      "adds": 37071,
+      "adds": 37197,
       "rostered_by": 2
     },
     {
+      "player": "Jahan Dotson (WR, ATL)",
+      "adds": 35013,
+      "rostered_by": null
+    },
+    {
       "player": "Tommy Tremble (TE, CAR)",
-      "adds": 35536,
+      "adds": 32092,
       "rostered_by": null
     },
     {
       "player": "Spencer Rattler (QB, NO)",
-      "adds": 31784,
+      "adds": 28592,
       "rostered_by": null
     },
     {
+      "player": "Caleb Douglas (WR, MIA)",
+      "adds": 28520,
+      "rostered_by": 4
+    },
+    {
       "player": "Savion Williams (WR, GB)",
-      "adds": 30051,
+      "adds": 25655,
       "rostered_by": null
     },
     {
       "player": "Detroit Lions (DEF, DET)",
-      "adds": 28512,
+      "adds": 24930,
       "rostered_by": 3
     },
     {
-      "player": "Khalil Herbert (RB, ATL)",
-      "adds": 27225,
-      "rostered_by": null
-    },
-    {
       "player": "Rico Dowdle (RB, PIT)",
-      "adds": 26235,
+      "adds": 23280,
       "rostered_by": 4
     },
     {
+      "player": "Khalil Herbert (RB, ATL)",
+      "adds": 22275,
+      "rostered_by": null
+    },
+    {
       "player": "Zachariah Branch (WR, ATL)",
-      "adds": 22112,
+      "adds": 21912,
+      "rostered_by": null
+    },
+    {
+      "player": "Darnell Washington (TE, PIT)",
+      "adds": 19715,
       "rostered_by": null
     }
   ]
