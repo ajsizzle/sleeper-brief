@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Sunday December 27, 2026 01:00 AM ET · Season 2026 · NFL week 16
+Generated Sunday December 27, 2026 08:38 AM ET · Season 2026 · NFL week 16
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -19,7 +19,7 @@ Record 7-7 · 1454.8 pts · waiver priority 9 · FAAB used $200
 - Mike Evans (WR, SF) [Out]
 - Saquon Barkley (RB, PHI) [IR]
 - Sam Darnold (QB, SEA)
-- Chase Brown (RB, CIN) [Questionable]
+- Chase Brown (RB, CIN) [Out]
 - Chicago Bears (DEF, CHI)
 ### IR
 - A.J. Brown (WR, NE) [IR]
@@ -57,7 +57,7 @@ Starters: C.J. Stroud (QB, HOU); Derrick Henry (RB, BAL); Kyren Williams (RB, LA
 Bench: Braelon Allen (RB, NYJ); Carnell Tate (WR, TEN) [Out]; Jason Myers (K, SEA); J.K. Dobbins (RB, JAX); Josh Downs (WR, KC)
 
 ### Make Miami Great Again · 9-5 · 1425.5 pts · waiver priority 3
-Starters: Anthony Richardson Sr. (QB, IND); Bhayshul Tuten (RB, JAX); Josh Jacobs (RB, GB); Nico Collins (WR, HOU); DK Metcalf (WR, PIT); Brock Bowers (TE, LV); Luther Burden III (WR, CHI); Brandon McManus (K, LAR); Green Bay Packers (DEF, GB)
+Starters: Anthony Richardson Sr. (QB, IND) [Questionable]; Bhayshul Tuten (RB, JAX); Josh Jacobs (RB, GB); Nico Collins (WR, HOU); DK Metcalf (WR, PIT); Brock Bowers (TE, LV); Luther Burden III (WR, CHI); Brandon McManus (K, LAR); Green Bay Packers (DEF, GB)
 Bench: MarShawn Lloyd (RB, GB); AJ Barner (TE, SEA); Raheim Sanders (RB, CLE); Jordyn Tyson (WR, NO); Justice Hill (RB, BAL); Isiah Pacheco (RB, DET) [Questionable]
 IR: Brian Robinson Jr. (RB, ATL)
 
@@ -73,7 +73,7 @@ IR: Davante Adams (WR, LAR) [IR]
 
 ### THE ACE OF SPADES (me) · 7-7 · 1454.8 pts · waiver priority 9
 Starters: Fernando Mendoza (QB, LV); Kenneth Walker III (RB, KC); Tank Bigsby (RB, PHI); Rome Odunze (WR, CHI); Rashee Rice (WR, KC); George Kittle (TE, SF); Pat Bryant (WR, DEN); Jake Bates (K, DET); Houston Texans (DEF, HOU)
-Bench: Emmett Johnson (RB, KC); Mike Evans (WR, SF) [Out]; Saquon Barkley (RB, PHI) [IR]; Sam Darnold (QB, SEA); Chase Brown (RB, CIN) [Questionable]; Chicago Bears (DEF, CHI)
+Bench: Emmett Johnson (RB, KC); Mike Evans (WR, SF) [Out]; Saquon Barkley (RB, PHI) [IR]; Sam Darnold (QB, SEA); Chase Brown (RB, CIN) [Out]; Chicago Bears (DEF, CHI)
 IR: A.J. Brown (WR, NE) [IR]
 
 ### Holla · 5-9 · 1576.0 pts · waiver priority 12
@@ -91,7 +91,7 @@ IR: TreVeyon Henderson (RB, NE) [IR]
 
 ### Whiskey Sippin Kings · 4-10 · 1416.0 pts · waiver priority 6
 Starters: Bryce Young (QB, CAR); Chuba Hubbard (RB, CAR); Rhamondre Stevenson (RB, NE) [Questionable]; Chris Olave (WR, NO); Emeka Egbuka (WR, TB); Harold Fannin Jr. (TE, CLE); Quinshon Judkins (RB, CLE); Evan McPherson (K, CIN); Tampa Bay Buccaneers (DEF, TB)
-Bench: Joe Milton (QB, PHI) [IR]; Ashton Jeanty (RB, LV); Makai Lemon (WR, PHI); Denzel Boston (WR, CLE); Pat Freiermuth (TE, PIT) [Questionable]; Cleveland Browns (DEF, CLE)
+Bench: Joe Milton (QB, PHI) [IR]; Ashton Jeanty (RB, LV); Makai Lemon (WR, PHI); Denzel Boston (WR, CLE); Pat Freiermuth (TE, PIT) [Out]; Cleveland Browns (DEF, CLE)
 
 ### Team 9 · 2-12 · 1258.5 pts · waiver priority 1
 Starters: Brock Purdy (QB, SF); Chris Rodriguez Jr. (RB, JAX); Tyler Allgeier (RB, ARI); Jaylen Waddle (WR, DEN); DJ Moore (WR, BUF) [Questionable]; Darren Waller (TE, CAR) [Doubtful]; Alvin Kamara (RB, NO); Cairo Santos (K, CHI); Buffalo Bills (DEF, BUF)
@@ -128,7 +128,7 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - BN: Mike Evans (WR, SF) [Out] · no projection (bye, out, or not projected)
 - BN: Saquon Barkley (RB, PHI) [IR] · no projection (bye, out, or not projected)
 - BN: Sam Darnold (QB, SEA) · 18.7 projected · QB26
-- BN: Chase Brown (RB, CIN) [Questionable] · no projection (bye, out, or not projected)
+- BN: Chase Brown (RB, CIN) [Out] · no projection (bye, out, or not projected)
 - BN: Chicago Bears (DEF, CHI) · 6.6 projected (Sleeper standard) · DEF13
 ### Opponent's starters
 - QB: Patrick Mahomes (QB, KC) · 23.5 projected · QB14
@@ -141,8 +141,8 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - K: Ka'imi Fairbairn (K, HOU) · 8.4 projected (Sleeper standard) · K11
 - DEF: Cincinnati Bengals (DEF, CIN) · 7.0 projected (Sleeper standard) · DEF10
 ### Best available by projection (on no roster in my league)
-- Spencer Rattler (QB, NO) · 23.6 projected · QB12
-- Justin Herbert (QB, LAC) · 23.5 projected · QB13
+- Justin Herbert (QB, LAC) · 23.6 projected · QB12
+- Spencer Rattler (QB, NO) · 23.6 projected · QB13
 - J.J. McCarthy (QB, NYG) · 22.2 projected · QB17
 - Samaje Perine (RB, CIN) · 14.2 projected · RB8
 - Tyrone Tracy Jr. (RB, NYG) · 6.9 projected · RB38
@@ -164,30 +164,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - Carolina Panthers (DEF, CAR) · 7.7 projected (Sleeper standard) · DEF8
 
 ## Trending adds across Sleeper, last 24 hours
-- Brian Robinson Jr. (RB, ATL) · 303,894 adds · rostered by Make Miami Great Again
-- Samaje Perine (RB, CIN) · 154,128 adds · AVAILABLE in my league
-- Isaac TeSlaa (WR, DET) · 133,544 adds · AVAILABLE in my league
-- Gunnar Helm (TE, TEN) · 126,168 adds · AVAILABLE in my league
-- Elic Ayomanor (WR, TEN) · 101,336 adds · rostered by Team 8
-- Quentin Johnston (WR, LAC) · 63,182 adds · AVAILABLE in my league
-- Justice Hill (RB, BAL) · 51,633 adds · rostered by Make Miami Great Again
-- Keenan Allen (WR, SF) · 48,844 adds · AVAILABLE in my league
-- Charlie Smyth (K, NO) · 43,376 adds · AVAILABLE in my league
-- Sean Tucker (RB, TB) · 40,851 adds · rostered by Thoroughbred Cheesehead
-- New Orleans Saints (DEF, NO) · 39,890 adds · rostered by Thoroughbred Cheesehead
-- Kyle Pitts Sr. (TE, ATL) · 39,389 adds · rostered by Strokin My Ditka
-- Fernando Mendoza (QB, LV) · 38,856 adds · on my roster
-- Xavier Restrepo (WR, TEN) · 38,098 adds · AVAILABLE in my league
-- Brenton Strange (TE, JAX) · 37,197 adds · rostered by Holla
-- Jahan Dotson (WR, ATL) · 35,013 adds · AVAILABLE in my league
-- Tommy Tremble (TE, CAR) · 32,092 adds · AVAILABLE in my league
-- Spencer Rattler (QB, NO) · 28,592 adds · AVAILABLE in my league
-- Caleb Douglas (WR, MIA) · 28,520 adds · rostered by Thoroughbred Cheesehead
-- Savion Williams (WR, GB) · 25,655 adds · AVAILABLE in my league
-- Detroit Lions (DEF, DET) · 24,930 adds · rostered by Drunk To Taste This CHX
-- Rico Dowdle (RB, PIT) · 23,280 adds · rostered by Thoroughbred Cheesehead
-- Khalil Herbert (RB, ATL) · 22,275 adds · AVAILABLE in my league
-- Zachariah Branch (WR, ATL) · 21,912 adds · AVAILABLE in my league
-- Darnell Washington (TE, PIT) · 19,715 adds · AVAILABLE in my league
+- Brian Robinson Jr. (RB, ATL) · 284,592 adds · rostered by Make Miami Great Again
+- Samaje Perine (RB, CIN) · 155,408 adds · AVAILABLE in my league
+- Isaac TeSlaa (WR, DET) · 143,288 adds · AVAILABLE in my league
+- Gunnar Helm (TE, TEN) · 127,904 adds · AVAILABLE in my league
+- Elic Ayomanor (WR, TEN) · 95,932 adds · rostered by Team 8
+- Quentin Johnston (WR, LAC) · 64,701 adds · AVAILABLE in my league
+- Justice Hill (RB, BAL) · 51,597 adds · rostered by Make Miami Great Again
+- Keenan Allen (WR, SF) · 47,248 adds · AVAILABLE in my league
+- Charlie Smyth (K, NO) · 41,840 adds · AVAILABLE in my league
+- Kyle Pitts Sr. (TE, ATL) · 39,977 adds · rostered by Strokin My Ditka
+- New Orleans Saints (DEF, NO) · 39,535 adds · rostered by Thoroughbred Cheesehead
+- Sean Tucker (RB, TB) · 39,474 adds · rostered by Thoroughbred Cheesehead
+- Fernando Mendoza (QB, LV) · 38,464 adds · on my roster
+- Xavier Restrepo (WR, TEN) · 37,672 adds · AVAILABLE in my league
+- Brenton Strange (TE, JAX) · 37,629 adds · rostered by Holla
+- Jahan Dotson (WR, ATL) · 32,304 adds · AVAILABLE in my league
+- Tommy Tremble (TE, CAR) · 31,856 adds · AVAILABLE in my league
+- Spencer Rattler (QB, NO) · 28,960 adds · AVAILABLE in my league
+- Caleb Douglas (WR, MIA) · 27,880 adds · rostered by Thoroughbred Cheesehead
+- Detroit Lions (DEF, DET) · 25,398 adds · rostered by Drunk To Taste This CHX
+- Savion Williams (WR, GB) · 24,227 adds · AVAILABLE in my league
+- Rico Dowdle (RB, PIT) · 23,055 adds · rostered by Thoroughbred Cheesehead
+- Khalil Herbert (RB, ATL) · 21,555 adds · AVAILABLE in my league
+- Darnell Washington (TE, PIT) · 21,330 adds · AVAILABLE in my league
+- Zachariah Branch (WR, ATL) · 21,288 adds · AVAILABLE in my league
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
