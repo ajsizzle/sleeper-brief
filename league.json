@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T08:38:59.639489-05:00",
+  "generated": "2026-12-27T13:57:10.834402-05:00",
   "season": "2026",
   "week": 16,
   "league": {
@@ -538,8 +538,8 @@
       {
         "player": "Kenneth Walker III (RB, KC)",
         "slot": "RB",
-        "points": 15.2,
-        "rank": "RB7",
+        "points": 15.3,
+        "rank": "RB5",
         "scoring": "league"
       },
       {
@@ -560,21 +560,21 @@
         "player": "Rashee Rice (WR, KC)",
         "slot": "WR",
         "points": 6.1,
-        "rank": "WR42",
+        "rank": "WR41",
         "scoring": "league"
       },
       {
         "player": "George Kittle (TE, SF)",
         "slot": "TE",
-        "points": 9.1,
-        "rank": "TE3",
+        "points": 9.2,
+        "rank": "TE4",
         "scoring": "league"
       },
       {
         "player": "Pat Bryant (WR, DEN)",
         "slot": "FLEX",
         "points": 10.0,
-        "rank": "WR15",
+        "rank": "WR16",
         "scoring": "league"
       },
       {
@@ -635,21 +635,21 @@
       {
         "player": "Patrick Mahomes (QB, KC)",
         "slot": "QB",
-        "points": 23.5,
-        "rank": "QB14",
+        "points": 23.7,
+        "rank": "QB13",
         "scoring": "league"
       },
       {
         "player": "Christian McCaffrey (RB, SF)",
         "slot": "RB",
         "points": 15.5,
-        "rank": "RB4",
+        "rank": "RB3",
         "scoring": "league"
       },
       {
         "player": "Breece Hall (RB, NYJ)",
         "slot": "RB",
-        "points": 8.9,
+        "points": 9.0,
         "rank": "RB28",
         "scoring": "league"
       },
@@ -663,21 +663,21 @@
       {
         "player": "Zay Flowers (WR, BAL)",
         "slot": "WR",
-        "points": 10.6,
+        "points": 10.7,
         "rank": "WR10",
         "scoring": "league"
       },
       {
         "player": "Brenton Strange (TE, JAX)",
         "slot": "TE",
-        "points": 6.4,
+        "points": 6.5,
         "rank": "TE10",
         "scoring": "league"
       },
       {
         "player": "Cam Skattebo (RB, NYG)",
         "slot": "FLEX",
-        "points": 9.2,
+        "points": 9.1,
         "rank": "RB26",
         "scoring": "league"
       },
@@ -701,21 +701,21 @@
         {
           "player": "Justin Herbert (QB, LAC)",
           "slot": null,
-          "points": 23.6,
-          "rank": "QB12",
+          "points": 23.9,
+          "rank": "QB11",
           "scoring": "league"
         },
         {
           "player": "Spencer Rattler (QB, NO)",
           "slot": null,
-          "points": 23.6,
-          "rank": "QB13",
+          "points": 23.3,
+          "rank": "QB14",
           "scoring": "league"
         },
         {
           "player": "J.J. McCarthy (QB, NYG)",
           "slot": null,
-          "points": 22.2,
+          "points": 22.0,
           "rank": "QB17",
           "scoring": "league"
         }
@@ -731,15 +731,15 @@
         {
           "player": "Tyrone Tracy Jr. (RB, NYG)",
           "slot": null,
-          "points": 6.9,
-          "rank": "RB38",
+          "points": 7.2,
+          "rank": "RB37",
           "scoring": "league"
         },
         {
           "player": "Mike Washington Jr. (RB, LV)",
           "slot": null,
           "points": 6.4,
-          "rank": "RB41",
+          "rank": "RB40",
           "scoring": "league"
         },
         {
@@ -761,22 +761,22 @@
         {
           "player": "Quentin Johnston (WR, LAC)",
           "slot": null,
-          "points": 7.5,
+          "points": 7.6,
           "rank": "WR28",
           "scoring": "league"
         },
         {
           "player": "Harrison Wallace III (WR, ARI)",
           "slot": null,
-          "points": 7.4,
-          "rank": "WR29",
+          "points": 7.3,
+          "rank": "WR30",
           "scoring": "league"
         },
         {
           "player": "Jahan Dotson (WR, ATL)",
           "slot": null,
-          "points": 6.9,
-          "rank": "WR34",
+          "points": 7.1,
+          "rank": "WR33",
           "scoring": "league"
         },
         {
@@ -796,14 +796,14 @@
       ],
       "TE": [
         {
-          "player": "Juwan Johnson (TE, NO)",
+          "player": "Tommy Tremble (TE, CAR)",
           "slot": null,
-          "points": 5.4,
-          "rank": "TE14",
+          "points": 6.1,
+          "rank": "TE11",
           "scoring": "league"
         },
         {
-          "player": "Tommy Tremble (TE, CAR)",
+          "player": "Juwan Johnson (TE, NO)",
           "slot": null,
           "points": 5.4,
           "rank": "TE15",
@@ -861,127 +861,127 @@
   "trending_adds": [
     {
       "player": "Brian Robinson Jr. (RB, ATL)",
-      "adds": 284592,
+      "adds": 278352,
       "rostered_by": 7
     },
     {
-      "player": "Samaje Perine (RB, CIN)",
-      "adds": 155408,
+      "player": "Isaac TeSlaa (WR, DET)",
+      "adds": 244088,
       "rostered_by": null
     },
     {
-      "player": "Isaac TeSlaa (WR, DET)",
-      "adds": 143288,
+      "player": "Samaje Perine (RB, CIN)",
+      "adds": 158200,
       "rostered_by": null
     },
     {
       "player": "Gunnar Helm (TE, TEN)",
-      "adds": 127904,
+      "adds": 130683,
       "rostered_by": null
     },
     {
       "player": "Elic Ayomanor (WR, TEN)",
-      "adds": 95932,
+      "adds": 100876,
       "rostered_by": 8
     },
     {
       "player": "Quentin Johnston (WR, LAC)",
-      "adds": 64701,
+      "adds": 79520,
       "rostered_by": null
     },
     {
       "player": "Justice Hill (RB, BAL)",
-      "adds": 51597,
+      "adds": 61056,
       "rostered_by": 7
     },
     {
       "player": "Keenan Allen (WR, SF)",
-      "adds": 47248,
+      "adds": 54460,
       "rostered_by": null
-    },
-    {
-      "player": "Charlie Smyth (K, NO)",
-      "adds": 41840,
-      "rostered_by": null
-    },
-    {
-      "player": "Kyle Pitts Sr. (TE, ATL)",
-      "adds": 39977,
-      "rostered_by": 10
     },
     {
       "player": "New Orleans Saints (DEF, NO)",
-      "adds": 39535,
-      "rostered_by": 4
-    },
-    {
-      "player": "Sean Tucker (RB, TB)",
-      "adds": 39474,
+      "adds": 46765,
       "rostered_by": 4
     },
     {
       "player": "Fernando Mendoza (QB, LV)",
-      "adds": 38464,
+      "adds": 45096,
       "rostered_by": 11
     },
     {
       "player": "Xavier Restrepo (WR, TEN)",
-      "adds": 37672,
+      "adds": 44212,
+      "rostered_by": null
+    },
+    {
+      "player": "Sean Tucker (RB, TB)",
+      "adds": 42615,
+      "rostered_by": 4
+    },
+    {
+      "player": "Kyle Pitts Sr. (TE, ATL)",
+      "adds": 41258,
+      "rostered_by": 10
+    },
+    {
+      "player": "Charlie Smyth (K, NO)",
+      "adds": 40800,
       "rostered_by": null
     },
     {
       "player": "Brenton Strange (TE, JAX)",
-      "adds": 37629,
+      "adds": 36999,
       "rostered_by": 2
     },
     {
-      "player": "Jahan Dotson (WR, ATL)",
-      "adds": 32304,
-      "rostered_by": null
-    },
-    {
-      "player": "Tommy Tremble (TE, CAR)",
-      "adds": 31856,
-      "rostered_by": null
+      "player": "Detroit Lions (DEF, DET)",
+      "adds": 34632,
+      "rostered_by": 3
     },
     {
       "player": "Spencer Rattler (QB, NO)",
-      "adds": 28960,
+      "adds": 34464,
+      "rostered_by": null
+    },
+    {
+      "player": "Jahan Dotson (WR, ATL)",
+      "adds": 31956,
       "rostered_by": null
     },
     {
       "player": "Caleb Douglas (WR, MIA)",
-      "adds": 27880,
+      "adds": 31752,
       "rostered_by": 4
     },
     {
-      "player": "Detroit Lions (DEF, DET)",
-      "adds": 25398,
-      "rostered_by": 3
-    },
-    {
-      "player": "Savion Williams (WR, GB)",
-      "adds": 24227,
-      "rostered_by": null
-    },
-    {
-      "player": "Rico Dowdle (RB, PIT)",
-      "adds": 23055,
-      "rostered_by": 4
-    },
-    {
-      "player": "Khalil Herbert (RB, ATL)",
-      "adds": 21555,
+      "player": "Tommy Tremble (TE, CAR)",
+      "adds": 31528,
       "rostered_by": null
     },
     {
       "player": "Darnell Washington (TE, PIT)",
-      "adds": 21330,
+      "adds": 28245,
       "rostered_by": null
     },
     {
-      "player": "Zachariah Branch (WR, ATL)",
-      "adds": 21288,
+      "player": "Rico Dowdle (RB, PIT)",
+      "adds": 25885,
+      "rostered_by": 4
+    },
+    {
+      "player": "Josh Williams (RB, TB)",
+      "adds": 25821,
+      "rostered_by": 5
+    },
+    {
+      "player": "Khalil Herbert (RB, ATL)",
+      "adds": 23571,
+      "rostered_by": null
+    },
+    {
+      "player": "Savion Williams (WR, GB)",
+      "adds": 22190,
       "rostered_by": null
     }
   ]
