@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Sunday December 27, 2026 09:56 PM ET · Season 2026 · NFL week 16
+Generated Monday December 28, 2026 06:53 AM ET · Season 2026 · NFL week 16
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -164,30 +164,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - Carolina Panthers (DEF, CAR) · 7.7 projected (Sleeper standard) · DEF8
 
 ## Trending adds across Sleeper, last 24 hours
-- Isaac TeSlaa (WR, DET) · 318,384 adds · AVAILABLE in my league
-- Brian Robinson Jr. (RB, ATL) · 106,332 adds · rostered by Make Miami Great Again
-- Gunnar Helm (TE, TEN) · 80,395 adds · AVAILABLE in my league
-- Cade Klubnik (QB, NYJ) · 74,394 adds · AVAILABLE in my league
-- Elic Ayomanor (WR, TEN) · 60,324 adds · rostered by Team 8
-- Quentin Johnston (WR, LAC) · 58,401 adds · AVAILABLE in my league
-- Justice Hill (RB, BAL) · 55,809 adds · rostered by Make Miami Great Again
-- Drew Allar (QB, PIT) · 48,573 adds · AVAILABLE in my league
-- Spencer Rattler (QB, NO) · 44,384 adds · AVAILABLE in my league
-- Keenan Allen (WR, SF) · 42,120 adds · AVAILABLE in my league
-- Detroit Lions (DEF, DET) · 41,229 adds · rostered by Drunk To Taste This CHX
-- Malachi Fields (WR, NYG) · 37,290 adds · rostered by FuelTheJET
-- Samaje Perine (RB, CIN) · 36,316 adds · AVAILABLE in my league
-- Fernando Mendoza (QB, LV) · 34,384 adds · on my roster
-- Audric Estime (RB, NO) · 33,660 adds · rostered by Strokin My Ditka
-- Xavier Restrepo (WR, TEN) · 31,262 adds · AVAILABLE in my league
-- Brenton Strange (TE, JAX) · 28,854 adds · rostered by Holla
-- Savion Williams (WR, GB) · 28,147 adds · AVAILABLE in my league
-- Caleb Douglas (WR, MIA) · 27,904 adds · rostered by Thoroughbred Cheesehead
-- New Orleans Saints (DEF, NO) · 26,635 adds · rostered by Thoroughbred Cheesehead
-- Jacory Croskey-Merritt (RB, WAS) · 25,983 adds · rostered by Thoroughbred Cheesehead
-- Cleveland Browns (DEF, CLE) · 25,095 adds · rostered by Whiskey Sippin Kings
-- Sean Tucker (RB, TB) · 22,419 adds · rostered by Thoroughbred Cheesehead
-- Kyle Pitts Sr. (TE, ATL) · 21,875 adds · rostered by Strokin My Ditka
-- Tyrone Tracy Jr. (RB, NYG) · 19,654 adds · AVAILABLE in my league
+- Isaac TeSlaa (WR, DET) · 332,240 adds · AVAILABLE in my league
+- Cade Klubnik (QB, NYJ) · 115,434 adds · AVAILABLE in my league
+- Brian Robinson Jr. (RB, ATL) · 75,750 adds · rostered by Make Miami Great Again
+- Justice Hill (RB, BAL) · 66,060 adds · rostered by Make Miami Great Again
+- Drew Allar (QB, PIT) · 63,180 adds · AVAILABLE in my league
+- Gunnar Helm (TE, TEN) · 63,133 adds · AVAILABLE in my league
+- Spencer Rattler (QB, NO) · 57,072 adds · AVAILABLE in my league
+- Quentin Johnston (WR, LAC) · 51,317 adds · AVAILABLE in my league
+- Audric Estime (RB, NO) · 50,814 adds · rostered by Strokin My Ditka
+- Elic Ayomanor (WR, TEN) · 47,152 adds · rostered by Team 8
+- Malachi Fields (WR, NYG) · 45,250 adds · rostered by FuelTheJET
+- Detroit Lions (DEF, DET) · 37,701 adds · rostered by Drunk To Taste This CHX
+- Savion Williams (WR, GB) · 37,135 adds · AVAILABLE in my league
+- Samaje Perine (RB, CIN) · 36,736 adds · AVAILABLE in my league
+- Keenan Allen (WR, SF) · 35,616 adds · AVAILABLE in my league
+- Cleveland Browns (DEF, CLE) · 32,984 adds · rostered by Whiskey Sippin Kings
+- Caleb Douglas (WR, MIA) · 32,688 adds · rostered by Thoroughbred Cheesehead
+- Fernando Mendoza (QB, LV) · 32,432 adds · on my roster
+- Brenton Strange (TE, JAX) · 27,504 adds · rostered by Holla
+- Xavier Restrepo (WR, TEN) · 25,262 adds · AVAILABLE in my league
+- Tyrone Tracy Jr. (RB, NYG) · 22,090 adds · AVAILABLE in my league
+- Jacory Croskey-Merritt (RB, WAS) · 21,141 adds · rostered by Thoroughbred Cheesehead
+- New Orleans Saints (DEF, NO) · 20,840 adds · rostered by Thoroughbred Cheesehead
+- Las Vegas Raiders (DEF, LV) · 20,406 adds · AVAILABLE in my league
+- Tay Martin (WR, DET) · 18,808 adds · AVAILABLE in my league
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
