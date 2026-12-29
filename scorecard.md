@@ -1,7 +1,7 @@
 # Scorecard: season to date
-Updated Monday December 28, 2026 11:42 PM ET. Rebuilt from Sleeper every run.
+Updated Tuesday December 29, 2026 08:42 AM ET. Rebuilt from Sleeper every run.
 
-Record 8-7 · 1569.8 pts scored · 1813.8 optimal · lineup efficiency 86.5% · avg left on bench 16.3 · waiver claims won 22/33 · FAAB spent $200 · trades 2
+Record 9-7 · 1678.2 pts scored · 1923.5 optimal · lineup efficiency 87.2% · avg left on bench 15.3 · waiver claims won 22/33 · FAAB spent $200 · trades 2
 
 | Week | Result | Me | Opponent | Optimal | Left on bench | Pts rank (of 12) | Waivers won/lost | Trades |
 |---|---|---|---|---|---|---|---|---|
@@ -20,5 +20,6 @@ Record 8-7 · 1569.8 pts scored · 1813.8 optimal · lineup efficiency 86.5% · 
 | 13 | W vs Team 9 | 113.75 | 102.1 | 131.6 | 17.85 | 6 | 3/2 ($0) | 0 |
 | 14 | L vs Drunk To Taste This CHX | 65.55 | 110.3 | 127.5 | 61.95 | 11 | 0/0 | 0 |
 | 15 | W vs Strokin My Ditka | 115.05 | 108.3 | 140.1 | 25.05 | 5 | 0/0 | 0 |
+| 16 | W vs Holla | 108.45 | 73.2 | 109.75 | 1.3 | 5 | 0/0 | 0 |
 
 Left on bench is optimal minus actual: the cost of start/sit calls that week. Lineup efficiency is actual divided by optimal for the season. Points rank is where my score landed among all teams that week.
