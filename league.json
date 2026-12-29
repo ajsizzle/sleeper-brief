@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T17:43:40.426435-05:00",
+  "generated": "2026-12-28T23:42:54.733069-05:00",
   "season": "2026",
   "week": 16,
   "league": {
@@ -860,128 +860,128 @@
   },
   "trending_adds": [
     {
-      "player": "Isaac TeSlaa (WR, DET)",
-      "adds": 168848,
-      "rostered_by": null
-    },
-    {
       "player": "Cade Klubnik (QB, NYJ)",
-      "adds": 138717,
+      "adds": 137898,
       "rostered_by": null
     },
     {
-      "player": "Drew Allar (QB, PIT)",
-      "adds": 59445,
+      "player": "Isaac TeSlaa (WR, DET)",
+      "adds": 88568,
       "rostered_by": null
     },
     {
       "player": "Audric Estime (RB, NO)",
-      "adds": 59175,
+      "adds": 77850,
       "rostered_by": 10
     },
     {
       "player": "Spencer Rattler (QB, NO)",
-      "adds": 56640,
+      "adds": 69080,
+      "rostered_by": null
+    },
+    {
+      "player": "Savion Williams (WR, GB)",
+      "adds": 61215,
       "rostered_by": null
     },
     {
       "player": "Justice Hill (RB, BAL)",
-      "adds": 54747,
+      "adds": 57006,
       "rostered_by": 7
     },
     {
-      "player": "Savion Williams (WR, GB)",
-      "adds": 48587,
+      "player": "Drew Allar (QB, PIT)",
+      "adds": 53235,
+      "rostered_by": null
+    },
+    {
+      "player": "Cleveland Browns (DEF, CLE)",
+      "adds": 41867,
+      "rostered_by": 1
+    },
+    {
+      "player": "Las Vegas Raiders (DEF, LV)",
+      "adds": 37428,
       "rostered_by": null
     },
     {
       "player": "Malachi Fields (WR, NYG)",
-      "adds": 35340,
+      "adds": 33075,
       "rostered_by": 6
     },
     {
-      "player": "Cleveland Browns (DEF, CLE)",
-      "adds": 33579,
-      "rostered_by": 1
-    },
-    {
       "player": "Samaje Perine (RB, CIN)",
-      "adds": 31052,
+      "adds": 31724,
       "rostered_by": null
     },
     {
       "player": "Caleb Douglas (WR, MIA)",
-      "adds": 27512,
+      "adds": 31168,
       "rostered_by": 4
-    },
-    {
-      "player": "Las Vegas Raiders (DEF, LV)",
-      "adds": 25962,
-      "rostered_by": null
-    },
-    {
-      "player": "Quentin Johnston (WR, LAC)",
-      "adds": 17780,
-      "rostered_by": null
-    },
-    {
-      "player": "Jacory Croskey-Merritt (RB, WAS)",
-      "adds": 16857,
-      "rostered_by": 4
-    },
-    {
-      "player": "Khalil Shakir (WR, BUF)",
-      "adds": 15759,
-      "rostered_by": 5
-    },
-    {
-      "player": "Fernando Mendoza (QB, LV)",
-      "adds": 15056,
-      "rostered_by": 11
-    },
-    {
-      "player": "Tay Martin (WR, DET)",
-      "adds": 14864,
-      "rostered_by": null
-    },
-    {
-      "player": "Tyrone Tracy Jr. (RB, NYG)",
-      "adds": 14444,
-      "rostered_by": null
     },
     {
       "player": "Sione Vaki (RB, DET)",
-      "adds": 14091,
+      "adds": 23184,
       "rostered_by": null
     },
     {
-      "player": "Emanuel Wilson (RB, SEA)",
-      "adds": 13824,
-      "rostered_by": 8
+      "player": "Fernando Mendoza (QB, LV)",
+      "adds": 19712,
+      "rostered_by": 11
     },
     {
-      "player": "Tank Bigsby (RB, PHI)",
-      "adds": 13160,
-      "rostered_by": 11
+      "player": "Khalil Shakir (WR, BUF)",
+      "adds": 18999,
+      "rostered_by": 5
     },
     {
       "player": "San Francisco 49ers (DEF, SF)",
-      "adds": 13023,
+      "adds": 18687,
       "rostered_by": 12
     },
     {
-      "player": "Brenton Strange (TE, JAX)",
-      "adds": 12357,
-      "rostered_by": 2
+      "player": "Jacory Croskey-Merritt (RB, WAS)",
+      "adds": 17244,
+      "rostered_by": 4
     },
     {
-      "player": "Pat Bryant (WR, DEN)",
-      "adds": 12272,
+      "player": "Emanuel Wilson (RB, SEA)",
+      "adds": 16974,
+      "rostered_by": 8
+    },
+    {
+      "player": "Quentin Johnston (WR, LAC)",
+      "adds": 16856,
+      "rostered_by": null
+    },
+    {
+      "player": "Buffalo Bills (DEF, BUF)",
+      "adds": 16148,
+      "rostered_by": 9
+    },
+    {
+      "player": "Tay Martin (WR, DET)",
+      "adds": 15288,
+      "rostered_by": null
+    },
+    {
+      "player": "Antonio Williams (WR, WAS)",
+      "adds": 15142,
+      "rostered_by": null
+    },
+    {
+      "player": "Tank Bigsby (RB, PHI)",
+      "adds": 14175,
       "rostered_by": 11
     },
     {
-      "player": "Jalin Hyatt (WR, NYG)",
-      "adds": 12042,
+      "player": "Pat Bryant (WR, DEN)",
+      "adds": 14104,
+      "rostered_by": 11
+    },
+    {
+      "player": "Konata Mumpfield (WR, LAR)",
+      "adds": 14103,
       "rostered_by": null
     }
   ]

@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Monday December 28, 2026 05:43 PM ET · Season 2026 · NFL week 16
+Generated Monday December 28, 2026 11:42 PM ET · Season 2026 · NFL week 16
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -164,30 +164,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - Carolina Panthers (DEF, CAR) · 7.7 projected (Sleeper standard) · DEF8
 
 ## Trending adds across Sleeper, last 24 hours
-- Isaac TeSlaa (WR, DET) · 168,848 adds · AVAILABLE in my league
-- Cade Klubnik (QB, NYJ) · 138,717 adds · AVAILABLE in my league
-- Drew Allar (QB, PIT) · 59,445 adds · AVAILABLE in my league
-- Audric Estime (RB, NO) · 59,175 adds · rostered by Strokin My Ditka
-- Spencer Rattler (QB, NO) · 56,640 adds · AVAILABLE in my league
-- Justice Hill (RB, BAL) · 54,747 adds · rostered by Make Miami Great Again
-- Savion Williams (WR, GB) · 48,587 adds · AVAILABLE in my league
-- Malachi Fields (WR, NYG) · 35,340 adds · rostered by FuelTheJET
-- Cleveland Browns (DEF, CLE) · 33,579 adds · rostered by Whiskey Sippin Kings
-- Samaje Perine (RB, CIN) · 31,052 adds · AVAILABLE in my league
-- Caleb Douglas (WR, MIA) · 27,512 adds · rostered by Thoroughbred Cheesehead
-- Las Vegas Raiders (DEF, LV) · 25,962 adds · AVAILABLE in my league
-- Quentin Johnston (WR, LAC) · 17,780 adds · AVAILABLE in my league
-- Jacory Croskey-Merritt (RB, WAS) · 16,857 adds · rostered by Thoroughbred Cheesehead
-- Khalil Shakir (WR, BUF) · 15,759 adds · rostered by Springfield Atoms
-- Fernando Mendoza (QB, LV) · 15,056 adds · on my roster
-- Tay Martin (WR, DET) · 14,864 adds · AVAILABLE in my league
-- Tyrone Tracy Jr. (RB, NYG) · 14,444 adds · AVAILABLE in my league
-- Sione Vaki (RB, DET) · 14,091 adds · AVAILABLE in my league
-- Emanuel Wilson (RB, SEA) · 13,824 adds · rostered by Team 8
-- Tank Bigsby (RB, PHI) · 13,160 adds · on my roster
-- San Francisco 49ers (DEF, SF) · 13,023 adds · rostered by Young Blood
-- Brenton Strange (TE, JAX) · 12,357 adds · rostered by Holla
-- Pat Bryant (WR, DEN) · 12,272 adds · on my roster
-- Jalin Hyatt (WR, NYG) · 12,042 adds · AVAILABLE in my league
+- Cade Klubnik (QB, NYJ) · 137,898 adds · AVAILABLE in my league
+- Isaac TeSlaa (WR, DET) · 88,568 adds · AVAILABLE in my league
+- Audric Estime (RB, NO) · 77,850 adds · rostered by Strokin My Ditka
+- Spencer Rattler (QB, NO) · 69,080 adds · AVAILABLE in my league
+- Savion Williams (WR, GB) · 61,215 adds · AVAILABLE in my league
+- Justice Hill (RB, BAL) · 57,006 adds · rostered by Make Miami Great Again
+- Drew Allar (QB, PIT) · 53,235 adds · AVAILABLE in my league
+- Cleveland Browns (DEF, CLE) · 41,867 adds · rostered by Whiskey Sippin Kings
+- Las Vegas Raiders (DEF, LV) · 37,428 adds · AVAILABLE in my league
+- Malachi Fields (WR, NYG) · 33,075 adds · rostered by FuelTheJET
+- Samaje Perine (RB, CIN) · 31,724 adds · AVAILABLE in my league
+- Caleb Douglas (WR, MIA) · 31,168 adds · rostered by Thoroughbred Cheesehead
+- Sione Vaki (RB, DET) · 23,184 adds · AVAILABLE in my league
+- Fernando Mendoza (QB, LV) · 19,712 adds · on my roster
+- Khalil Shakir (WR, BUF) · 18,999 adds · rostered by Springfield Atoms
+- San Francisco 49ers (DEF, SF) · 18,687 adds · rostered by Young Blood
+- Jacory Croskey-Merritt (RB, WAS) · 17,244 adds · rostered by Thoroughbred Cheesehead
+- Emanuel Wilson (RB, SEA) · 16,974 adds · rostered by Team 8
+- Quentin Johnston (WR, LAC) · 16,856 adds · AVAILABLE in my league
+- Buffalo Bills (DEF, BUF) · 16,148 adds · rostered by Team 9
+- Tay Martin (WR, DET) · 15,288 adds · AVAILABLE in my league
+- Antonio Williams (WR, WAS) · 15,142 adds · AVAILABLE in my league
+- Tank Bigsby (RB, PHI) · 14,175 adds · on my roster
+- Pat Bryant (WR, DEN) · 14,104 adds · on my roster
+- Konata Mumpfield (WR, LAR) · 14,103 adds · AVAILABLE in my league
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
