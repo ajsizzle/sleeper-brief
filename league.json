@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T21:48:10.872214-05:00",
+  "generated": "2026-12-30T05:56:45.535525-05:00",
   "season": "2026",
   "week": 17,
   "league": {
@@ -63,8 +63,8 @@
         "ties": 0,
         "points": 1903.9
       },
-      "waiver_position": 10,
-      "faab_used": 174,
+      "waiver_position": 12,
+      "faab_used": 185,
       "starters": [
         "Jordan Love (QB, GB)",
         "Jahmyr Gibbs (RB, DET) [Questionable]",
@@ -79,9 +79,9 @@
       "bench": [
         "Malik Nabers (WR, NYG)",
         "Cam Ward (QB, TEN)",
-        "Malachi Fields (WR, NYG)",
         "Ted Hurst III (WR, TB)",
         "Kaelon Black (RB, SF)",
+        "Juwan Johnson (TE, NO)",
         "DeVonta Smith (WR, PHI)"
       ],
       "ir": []
@@ -95,7 +95,7 @@
         "ties": 0,
         "points": 1779.85
       },
-      "waiver_position": 11,
+      "waiver_position": 10,
       "faab_used": 170,
       "starters": [
         "Joe Burrow (QB, CIN)",
@@ -293,7 +293,7 @@
         "ties": 0,
         "points": 1576.05
       },
-      "waiver_position": 12,
+      "waiver_position": 11,
       "faab_used": 200,
       "starters": [
         "Patrick Mahomes (QB, KC)",
@@ -449,10 +449,18 @@
     }
   ],
   "transactions": [
+    "Week 16 \u00b7 waiver \u00b7 complete \u00b7 Mon Dec 28 06:02 PM \u00b7 FuelTheJET \u00b7 added: Juwan Johnson (TE, NO) to FuelTheJET \u00b7 dropped: Malachi Fields (WR, NYG) from FuelTheJET \u00b7 bid $11 \u00b7 note: Your waiver claim was processed successfully!",
     "Week 16 \u00b7 free_agent \u00b7 complete \u00b7 Thu Dec 24 09:15 AM \u00b7 Drunk To Taste This CHX \u00b7 dropped: Will Shipley (RB, PHI) [Out] from Drunk To Taste This CHX",
     "Week 16 \u00b7 free_agent \u00b7 complete \u00b7 Thu Dec 24 09:14 AM \u00b7 THE ACE OF SPADES \u00b7 added: Tank Bigsby (RB, PHI) to THE ACE OF SPADES \u00b7 dropped: Sione Vaki (RB, DET) from THE ACE OF SPADES"
   ],
   "dropped_unrostered": [
+    {
+      "player": "Malachi Fields (WR, NYG)",
+      "dropped_by": "FuelTheJET",
+      "dropped_at": "2026-12-30T03:09:33.128000-05:00",
+      "on_waivers_until": "2027-01-01T03:09:33.128000-05:00",
+      "waiver_status": "on waivers until Fri Jan 1, 3:09 AM ET"
+    },
     {
       "player": "Will Shipley (RB, PHI) [Out]",
       "dropped_by": "Drunk To Taste This CHX",
@@ -490,15 +498,15 @@
       {
         "player": "Tank Bigsby (RB, PHI)",
         "slot": "RB",
-        "points": 5.9,
+        "points": 6.0,
         "rank": "RB43",
         "scoring": "league"
       },
       {
         "player": "Rome Odunze (WR, CHI)",
         "slot": "WR",
-        "points": 10.2,
-        "rank": "WR15",
+        "points": 10.4,
+        "rank": "WR13",
         "scoring": "league"
       },
       {
@@ -511,14 +519,14 @@
       {
         "player": "George Kittle (TE, SF)",
         "slot": "TE",
-        "points": 9.2,
+        "points": 9.0,
         "rank": "TE4",
         "scoring": "league"
       },
       {
         "player": "Pat Bryant (WR, DEN)",
         "slot": "FLEX",
-        "points": 8.8,
+        "points": 8.9,
         "rank": "WR22",
         "scoring": "league"
       },
@@ -546,8 +554,8 @@
       {
         "player": "Mike Evans (WR, SF) [Out]",
         "slot": "BN",
-        "points": 10.4,
-        "rank": "WR12",
+        "points": 10.1,
+        "rank": "WR16",
         "scoring": "league"
       },
       {
@@ -645,7 +653,7 @@
           "player": "Konata Mumpfield (WR, LAR)",
           "slot": null,
           "points": 8.2,
-          "rank": "WR28",
+          "rank": "WR27",
           "scoring": "league"
         },
         {
@@ -686,17 +694,17 @@
           "scoring": "league"
         },
         {
-          "player": "Juwan Johnson (TE, NO)",
-          "slot": null,
-          "points": 4.9,
-          "rank": "TE17",
-          "scoring": "league"
-        },
-        {
           "player": "Tommy Tremble (TE, CAR)",
           "slot": null,
           "points": 4.2,
           "rank": "TE20",
+          "scoring": "league"
+        },
+        {
+          "player": "Jonnu Smith (TE, GB)",
+          "slot": null,
+          "points": 4.2,
+          "rank": "TE21",
           "scoring": "league"
         }
       ],
@@ -743,129 +751,129 @@
   },
   "trending_adds": [
     {
+      "player": "Savion Williams (WR, GB)",
+      "adds": 424340,
+      "rostered_by": null
+    },
+    {
       "player": "Audric Estime (RB, NO)",
-      "adds": 373839,
+      "adds": 410619,
       "rostered_by": 10
     },
     {
-      "player": "Spencer Rattler (QB, NO)",
-      "adds": 314336,
-      "rostered_by": null
-    },
-    {
-      "player": "Savion Williams (WR, GB)",
-      "adds": 308609,
-      "rostered_by": null
-    },
-    {
       "player": "Cleveland Browns (DEF, CLE)",
-      "adds": 294861,
+      "adds": 377321,
       "rostered_by": 1
     },
     {
-      "player": "Cade Klubnik (QB, NYJ)",
-      "adds": 247806,
-      "rostered_by": null
-    },
-    {
-      "player": "Konata Mumpfield (WR, LAR)",
-      "adds": 214236,
-      "rostered_by": null
-    },
-    {
-      "player": "Las Vegas Raiders (DEF, LV)",
-      "adds": 202920,
+      "player": "Spencer Rattler (QB, NO)",
+      "adds": 377168,
       "rostered_by": null
     },
     {
       "player": "Justice Hill (RB, BAL)",
-      "adds": 185238,
+      "adds": 294129,
       "rostered_by": 7
     },
     {
-      "player": "Drew Allar (QB, PIT)",
-      "adds": 147942,
+      "player": "Konata Mumpfield (WR, LAR)",
+      "adds": 281538,
+      "rostered_by": null
+    },
+    {
+      "player": "Cade Klubnik (QB, NYJ)",
+      "adds": 248310,
+      "rostered_by": null
+    },
+    {
+      "player": "Las Vegas Raiders (DEF, LV)",
+      "adds": 239070,
       "rostered_by": null
     },
     {
       "player": "Sione Vaki (RB, DET)",
-      "adds": 138460,
+      "adds": 191884,
+      "rostered_by": null
+    },
+    {
+      "player": "Drew Allar (QB, PIT)",
+      "adds": 164862,
       "rostered_by": null
     },
     {
       "player": "Fernando Mendoza (QB, LV)",
-      "adds": 104528,
+      "adds": 127528,
       "rostered_by": 11
     },
     {
-      "player": "San Francisco 49ers (DEF, SF)",
-      "adds": 98571,
-      "rostered_by": 12
+      "player": "Ryan Flournoy (WR, DAL)",
+      "adds": 121368,
+      "rostered_by": null
     },
     {
       "player": "Buffalo Bills (DEF, BUF)",
-      "adds": 98103,
+      "adds": 108065,
       "rostered_by": 9
     },
     {
-      "player": "Ryan Flournoy (WR, DAL)",
-      "adds": 88400,
+      "player": "San Francisco 49ers (DEF, SF)",
+      "adds": 104655,
+      "rostered_by": 12
+    },
+    {
+      "player": "Tyrone Tracy Jr. (RB, NYG)",
+      "adds": 96354,
       "rostered_by": null
     },
     {
       "player": "Antonio Williams (WR, WAS)",
-      "adds": 75670,
+      "adds": 86241,
       "rostered_by": null
     },
     {
-      "player": "Caleb Douglas (WR, MIA)",
-      "adds": 63448,
-      "rostered_by": 4
+      "player": "Jameis Winston (QB, NYG)",
+      "adds": 81887,
+      "rostered_by": null
     },
     {
-      "player": "Tyrone Tracy Jr. (RB, NYG)",
-      "adds": 62778,
+      "player": "Justin Tucker (K, KC)",
+      "adds": 75936,
       "rostered_by": null
     },
     {
       "player": "Khalil Shakir (WR, BUF)",
-      "adds": 61758,
+      "adds": 67347,
       "rostered_by": 5
     },
     {
-      "player": "Justin Tucker (K, KC)",
-      "adds": 60336,
-      "rostered_by": null
-    },
-    {
       "player": "Jacksonville Jaguars (DEF, JAX)",
-      "adds": 59130,
+      "adds": 62994,
       "rostered_by": 4
     },
     {
-      "player": "Jameis Winston (QB, NYG)",
-      "adds": 56411,
-      "rostered_by": null
+      "player": "Caleb Douglas (WR, MIA)",
+      "adds": 60248,
+      "rostered_by": 4
     },
     {
       "player": "Shedeur Sanders (QB, CLE)",
-      "adds": 45624,
+      "adds": 56568,
       "rostered_by": null
     },
     {
-      "player": "Emanuel Wilson (RB, SEA)",
-      "adds": 45378,
-      "rostered_by": 8
-    },
-    {
       "player": "Jordyn Tyson (WR, NO)",
-      "adds": 44224,
+      "adds": 55808,
       "rostered_by": 7
     },
     {
-      "player": "Jacory Croskey-Merritt (RB, WAS)",
-      "adds": 41679,
-      "rostered_by": 4
+      "player": "Emanuel Wilson (RB, SEA)",
+      "adds": 47538,
+      "rostered_by": 8
+    },
+    {
+      "player": "Tyler Bass (K, BUF)",
+      "adds": 46590,
+      "rostered_by": 8
     }
   ]
 }
