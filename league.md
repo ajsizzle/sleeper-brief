@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Wednesday December 30, 2026 01:33 PM ET · Season 2026 · NFL week 17
+Generated Wednesday December 30, 2026 07:30 PM ET · Season 2026 · NFL week 17
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -96,69 +96,69 @@ IR: RJ Harvey (RB, DEN)
 ## Projections, week 17
 Sleeper's weekly projections (provider: rotowire), scored with this league's scoring settings. A model, not expert consensus. Per-game bonuses (100-yard games, long plays) are mostly not projected, so they are left out. K and DEF use Sleeper's standard scoring. Rank is among every projected player at the position.
 ### My roster
-- QB: Fernando Mendoza (QB, LV) · 29.8 projected · QB3
-- RB: Kenneth Walker III (RB, KC) · 18.0 projected · RB2
-- RB: Tank Bigsby (RB, PHI) · 6.4 projected · RB43
-- WR: Rome Odunze (WR, CHI) · 10.4 projected · WR13
-- WR: Rashee Rice (WR, KC) · 7.1 projected · WR34
-- TE: George Kittle (TE, SF) · 8.5 projected · TE4
-- FLEX: Pat Bryant (WR, DEN) · 8.9 projected · WR22
-- K: Jake Bates (K, DET) · 7.2 projected (Sleeper standard) · K23
-- DEF: Houston Texans (DEF, HOU) · 5.4 projected (Sleeper standard) · DEF25
-- BN: Emmett Johnson (RB, KC) · 4.9 projected · RB48
-- BN: Mike Evans (WR, SF) [Out] · 9.5 projected · WR19
+- QB: Fernando Mendoza (QB, LV) · 27.9 projected · QB4
+- RB: Kenneth Walker III (RB, KC) · 16.8 projected · RB3
+- RB: Tank Bigsby (RB, PHI) · 5.8 projected · RB44
+- WR: Rome Odunze (WR, CHI) · 10.1 projected · WR15
+- WR: Rashee Rice (WR, KC) · 7.6 projected · WR30
+- TE: George Kittle (TE, SF) · 8.9 projected · TE4
+- FLEX: Pat Bryant (WR, DEN) · 8.9 projected · WR21
+- K: Jake Bates (K, DET) · 7.3 projected (Sleeper standard) · K20
+- DEF: Houston Texans (DEF, HOU) · 5.4 projected (Sleeper standard) · DEF24
+- BN: Emmett Johnson (RB, KC) · 5.4 projected · RB48
+- BN: Mike Evans (WR, SF) [Out] · no projection (bye, out, or not projected)
 - BN: Saquon Barkley (RB, PHI) [IR] · no projection (bye, out, or not projected)
-- BN: Sam Darnold (QB, SEA) · 21.7 projected · QB16
-- BN: Chase Brown (RB, CIN) [Out] · 9.3 projected · RB26
-- BN: Chicago Bears (DEF, CHI) · 6.7 projected (Sleeper standard) · DEF15
+- BN: Sam Darnold (QB, SEA) · 22.0 projected · QB15
+- BN: Chase Brown (RB, CIN) [Out] · 10.5 projected · RB19
+- BN: Chicago Bears (DEF, CHI) · 6.8 projected (Sleeper standard) · DEF15
 ### Best available by projection (on no roster in my league)
-- Jameis Winston (QB, NYG) · 23.4 projected · QB10
-- Shedeur Sanders (QB, CLE) · 23.0 projected · QB12
-- Spencer Rattler (QB, NO) · 22.1 projected · QB14
-- Tyrone Tracy Jr. (RB, NYG) · 10.8 projected · RB18
-- Samaje Perine (RB, CIN) [Questionable] · 7.7 projected · RB36
-- Emari Demercado (RB, HOU) · 5.8 projected · RB44
-- Seth McGowan (RB, IND) · 4.6 projected · RB49
-- Mike Washington Jr. (RB, LV) [Out] · 4.6 projected · RB50
-- Konata Mumpfield (WR, LAR) · 8.2 projected · WR28
-- Harrison Wallace III (WR, ARI) · 7.5 projected · WR32
-- Antonio Williams (WR, WAS) · 6.6 projected · WR36
-- Jordan Addison (WR, MIN) · 6.6 projected · WR37
-- Ja'Kobi Lane (WR, BAL) · 6.2 projected · WR41
+- Jameis Winston (QB, NYG) · 23.7 projected · QB10
+- Shedeur Sanders (QB, CLE) · 22.9 projected · QB11
+- Spencer Rattler (QB, NO) · 21.9 projected · QB16
+- Tyrone Tracy Jr. (RB, NYG) · 9.1 projected · RB26
+- Samaje Perine (RB, CIN) [Questionable] · 8.7 projected · RB30
+- Emari Demercado (RB, HOU) · 5.8 projected · RB46
+- A.J. Dillon (RB, PHI) · 5.0 projected · RB49
+- Seth McGowan (RB, IND) · 4.6 projected · RB50
+- Konata Mumpfield (WR, LAR) · 8.2 projected · WR24
+- Harrison Wallace III (WR, ARI) · 7.5 projected · WR31
+- Antonio Williams (WR, WAS) · 6.6 projected · WR37
+- Jordan Addison (WR, MIN) · 6.6 projected · WR38
+- Keenan Allen (WR, SF) · 6.5 projected · WR40
 - Brevyn Spann-Ford (TE, DAL) · 4.8 projected · TE17
 - Tommy Tremble (TE, CAR) · 4.2 projected · TE20
 - Jonnu Smith (TE, GB) · 4.2 projected · TE21
 - Justin Tucker (K, KC) · 8.6 projected (Sleeper standard) · K7
-- Spencer Shrader (K, IND) · 8.2 projected (Sleeper standard) · K9
+- Eddy Pineiro (K, SF) · 8.2 projected (Sleeper standard) · K9
 - Las Vegas Raiders (DEF, LV) · 8.2 projected (Sleeper standard) · DEF7
 - Los Angeles Rams (DEF, LAR) · 8.1 projected (Sleeper standard) · DEF10
 - New England Patriots (DEF, NE) · 7.1 projected (Sleeper standard) · DEF13
 
 ## Trending adds across Sleeper, last 24 hours
-- Savion Williams (WR, GB) · 516,838 adds · rostered by Springfield Atoms
-- Cleveland Browns (DEF, CLE) · 466,144 adds · rostered by Whiskey Sippin Kings
-- Spencer Rattler (QB, NO) · 429,112 adds · AVAILABLE in my league
-- Justice Hill (RB, BAL) · 421,767 adds · rostered by Make Miami Great Again
-- Audric Estime (RB, NO) · 363,039 adds · rostered by Strokin My Ditka
-- Konata Mumpfield (WR, LAR) · 328,167 adds · AVAILABLE in my league
-- Las Vegas Raiders (DEF, LV) · 284,250 adds · AVAILABLE in my league
-- Sione Vaki (RB, DET) · 221,746 adds · AVAILABLE in my league
-- Cade Klubnik (QB, NYJ) · 209,520 adds · AVAILABLE in my league
-- Fernando Mendoza (QB, LV) · 167,040 adds · on my roster
-- Drew Allar (QB, PIT) · 158,211 adds · AVAILABLE in my league
-- Ryan Flournoy (WR, DAL) · 137,712 adds · AVAILABLE in my league
-- Tyrone Tracy Jr. (RB, NYG) · 128,360 adds · AVAILABLE in my league
-- Buffalo Bills (DEF, BUF) · 109,459 adds · rostered by Team 9
-- Justin Tucker (K, KC) · 106,674 adds · AVAILABLE in my league
-- San Francisco 49ers (DEF, SF) · 106,302 adds · rostered by Young Blood
-- Jameis Winston (QB, NYG) · 94,433 adds · AVAILABLE in my league
-- Antonio Williams (WR, WAS) · 79,824 adds · AVAILABLE in my league
-- Shedeur Sanders (QB, CLE) · 76,936 adds · AVAILABLE in my league
-- Khalil Shakir (WR, BUF) · 74,808 adds · rostered by Springfield Atoms
-- Jason Myers (K, SEA) · 67,460 adds · rostered by Drunk To Taste This CHX
-- Jacksonville Jaguars (DEF, JAX) · 64,872 adds · rostered by Thoroughbred Cheesehead
-- Jordyn Tyson (WR, NO) · 58,800 adds · rostered by Make Miami Great Again
-- Tyler Bass (K, BUF) · 58,765 adds · rostered by Team 8
-- Caleb Douglas (WR, MIA) · 54,864 adds · rostered by Thoroughbred Cheesehead
+- Savion Williams (WR, GB) · 519,162 adds · rostered by Springfield Atoms
+- Cleveland Browns (DEF, CLE) · 463,610 adds · rostered by Whiskey Sippin Kings
+- Justice Hill (RB, BAL) · 454,950 adds · rostered by Make Miami Great Again
+- Spencer Rattler (QB, NO) · 406,584 adds · AVAILABLE in my league
+- Konata Mumpfield (WR, LAR) · 328,878 adds · AVAILABLE in my league
+- Audric Estime (RB, NO) · 288,222 adds · rostered by Strokin My Ditka
+- Las Vegas Raiders (DEF, LV) · 287,754 adds · AVAILABLE in my league
+- Sione Vaki (RB, DET) · 201,824 adds · AVAILABLE in my league
+- Fernando Mendoza (QB, LV) · 175,672 adds · on my roster
+- Cade Klubnik (QB, NYJ) · 160,443 adds · AVAILABLE in my league
+- Drew Allar (QB, PIT) · 141,894 adds · AVAILABLE in my league
+- Ryan Flournoy (WR, DAL) · 138,752 adds · AVAILABLE in my league
+- Justin Tucker (K, KC) · 123,072 adds · AVAILABLE in my league
+- Tyrone Tracy Jr. (RB, NYG) · 114,638 adds · AVAILABLE in my league
+- San Francisco 49ers (DEF, SF) · 102,816 adds · rostered by Young Blood
+- Buffalo Bills (DEF, BUF) · 100,709 adds · rostered by Team 9
+- Jameis Winston (QB, NYG) · 80,212 adds · AVAILABLE in my league
+- Shedeur Sanders (QB, CLE) · 78,744 adds · AVAILABLE in my league
+- Khalil Shakir (WR, BUF) · 76,554 adds · rostered by Springfield Atoms
+- Jason Myers (K, SEA) · 74,815 adds · rostered by Drunk To Taste This CHX
+- Antonio Williams (WR, WAS) · 67,704 adds · AVAILABLE in my league
+- Jacksonville Jaguars (DEF, JAX) · 63,252 adds · rostered by Thoroughbred Cheesehead
+- Tyler Bass (K, BUF) · 60,480 adds · rostered by Team 8
+- Matt Gay (K, LV) · 58,750 adds · rostered by Springfield Atoms
+- Jordyn Tyson (WR, NO) · 54,504 adds · rostered by Make Miami Great Again
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
