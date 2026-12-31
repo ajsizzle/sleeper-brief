@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Thursday December 31, 2026 03:01 AM ET · Season 2026 · NFL week 17
+Generated Thursday December 31, 2026 11:31 AM ET · Season 2026 · NFL week 17
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -96,15 +96,15 @@ IR: RJ Harvey (RB, DEN)
 ## Projections, week 17
 Sleeper's weekly projections (provider: rotowire), scored with this league's scoring settings. A model, not expert consensus. Per-game bonuses (100-yard games, long plays) are mostly not projected, so they are left out. K and DEF use Sleeper's standard scoring. Rank is among every projected player at the position.
 ### My roster
-- QB: Fernando Mendoza (QB, LV) · 27.9 projected · QB4
+- QB: Fernando Mendoza (QB, LV) · 27.8 projected · QB5
 - RB: Kenneth Walker III (RB, KC) · 16.8 projected · RB3
 - RB: Tank Bigsby (RB, PHI) · 5.8 projected · RB44
-- WR: Rome Odunze (WR, CHI) · 10.1 projected · WR15
-- WR: Rashee Rice (WR, KC) · 7.6 projected · WR29
-- TE: George Kittle (TE, SF) · 8.8 projected · TE4
+- WR: Rome Odunze (WR, CHI) · 10.0 projected · WR16
+- WR: Rashee Rice (WR, KC) · 7.6 projected · WR30
+- TE: George Kittle (TE, SF) · 8.9 projected · TE4
 - FLEX: Pat Bryant (WR, DEN) · 8.9 projected · WR21
 - K: Jake Bates (K, DET) · 7.3 projected (Sleeper standard) · K20
-- DEF: Houston Texans (DEF, HOU) · 5.4 projected (Sleeper standard) · DEF24
+- DEF: Houston Texans (DEF, HOU) · 5.4 projected (Sleeper standard) · DEF25
 - BN: Emmett Johnson (RB, KC) · 5.4 projected · RB48
 - BN: Mike Evans (WR, SF) [Questionable] · no projection (bye, out, or not projected)
 - BN: Saquon Barkley (RB, PHI) [IR] · no projection (bye, out, or not projected)
@@ -113,21 +113,21 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - BN: Chicago Bears (DEF, CHI) · 6.8 projected (Sleeper standard) · DEF15
 ### Best available by projection (on no roster in my league)
 - Jameis Winston (QB, NYG) · 23.7 projected · QB10
-- Shedeur Sanders (QB, CLE) · 22.9 projected · QB11
+- Shedeur Sanders (QB, CLE) · 23.4 projected · QB11
 - Spencer Rattler (QB, NO) · 21.9 projected · QB16
 - Tyrone Tracy Jr. (RB, NYG) · 9.1 projected · RB26
-- Samaje Perine (RB, CIN) · 8.7 projected · RB30
-- Emari Demercado (RB, HOU) · 5.8 projected · RB46
+- Samaje Perine (RB, CIN) · 8.6 projected · RB30
+- Emari Demercado (RB, HOU) · 5.7 projected · RB46
 - A.J. Dillon (RB, PHI) · 5.0 projected · RB49
 - Seth McGowan (RB, IND) · 4.6 projected · RB50
-- Konata Mumpfield (WR, LAR) · 8.2 projected · WR24
+- Konata Mumpfield (WR, LAR) · 8.3 projected · WR24
 - Harrison Wallace III (WR, ARI) · 7.5 projected · WR31
-- Antonio Williams (WR, WAS) · 6.6 projected · WR37
+- Antonio Williams (WR, WAS) · 6.7 projected · WR37
 - Jordan Addison (WR, MIN) · 6.6 projected · WR38
-- Keenan Allen (WR, SF) · 6.4 projected · WR40
+- Keenan Allen (WR, SF) · 6.5 projected · WR40
 - Brevyn Spann-Ford (TE, DAL) · 4.8 projected · TE17
-- Tommy Tremble (TE, CAR) · 4.2 projected · TE20
-- Jonnu Smith (TE, GB) · 4.2 projected · TE21
+- Jonnu Smith (TE, GB) · 4.3 projected · TE20
+- Tyler Higbee (TE, LAR) · 4.2 projected · TE21
 - Justin Tucker (K, KC) · 8.6 projected (Sleeper standard) · K7
 - Eddy Pineiro (K, SF) · 8.2 projected (Sleeper standard) · K9
 - Las Vegas Raiders (DEF, LV) · 8.2 projected (Sleeper standard) · DEF7
@@ -135,30 +135,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - New England Patriots (DEF, NE) · 7.1 projected (Sleeper standard) · DEF13
 
 ## Trending adds across Sleeper, last 24 hours
-- Savion Williams (WR, GB) · 397,726 adds · rostered by Springfield Atoms
-- Cleveland Browns (DEF, CLE) · 380,051 adds · rostered by Whiskey Sippin Kings
-- Justice Hill (RB, BAL) · 338,499 adds · rostered by Make Miami Great Again
-- Spencer Rattler (QB, NO) · 308,608 adds · AVAILABLE in my league
-- Konata Mumpfield (WR, LAR) · 274,005 adds · AVAILABLE in my league
-- Las Vegas Raiders (DEF, LV) · 243,666 adds · AVAILABLE in my league
-- Fernando Mendoza (QB, LV) · 155,600 adds · on my roster
-- Audric Estime (RB, NO) [Questionable] · 152,643 adds · rostered by Strokin My Ditka
-- Sione Vaki (RB, DET) [Questionable] · 126,616 adds · AVAILABLE in my league
-- Justin Tucker (K, KC) · 121,764 adds · AVAILABLE in my league
-- Ryan Flournoy (WR, DAL) · 105,552 adds · AVAILABLE in my league
-- Drew Allar (QB, PIT) · 103,122 adds · AVAILABLE in my league
-- Cade Klubnik (QB, NYJ) · 84,780 adds · AVAILABLE in my league
-- San Francisco 49ers (DEF, SF) · 83,883 adds · rostered by Young Blood
-- Tyrone Tracy Jr. (RB, NYG) · 82,258 adds · AVAILABLE in my league
-- Buffalo Bills (DEF, BUF) · 73,964 adds · rostered by Team 9
-- Jason Myers (K, SEA) · 70,180 adds · rostered by Drunk To Taste This CHX
-- Shedeur Sanders (QB, CLE) · 68,856 adds · AVAILABLE in my league
-- Khalil Shakir (WR, BUF) · 63,738 adds · rostered by Springfield Atoms
-- Jameis Winston (QB, NYG) · 56,508 adds · AVAILABLE in my league
-- Matt Gay (K, LV) · 56,105 adds · rostered by Springfield Atoms
-- Jacksonville Jaguars (DEF, JAX) · 54,312 adds · rostered by Thoroughbred Cheesehead
-- Tyler Bass (K, BUF) · 53,335 adds · rostered by Team 8
-- Brenton Strange (TE, JAX) · 49,851 adds · rostered by Holla
-- Pat Bryant (WR, DEN) · 45,960 adds · on my roster
+- Savion Williams (WR, GB) · 271,047 adds · rostered by Springfield Atoms
+- Cleveland Browns (DEF, CLE) · 248,038 adds · rostered by Whiskey Sippin Kings
+- Justice Hill (RB, BAL) · 214,200 adds · rostered by Make Miami Great Again
+- Spencer Rattler (QB, NO) · 206,880 adds · AVAILABLE in my league
+- Konata Mumpfield (WR, LAR) · 203,751 adds · AVAILABLE in my league
+- Las Vegas Raiders (DEF, LV) · 160,092 adds · AVAILABLE in my league
+- Fernando Mendoza (QB, LV) · 104,784 adds · on my roster
+- Justin Tucker (K, KC) · 88,866 adds · AVAILABLE in my league
+- Audric Estime (RB, NO) [Questionable] · 85,962 adds · rostered by Strokin My Ditka
+- Ryan Flournoy (WR, DAL) · 79,952 adds · AVAILABLE in my league
+- Drew Allar (QB, PIT) · 72,702 adds · AVAILABLE in my league
+- Sione Vaki (RB, DET) [Questionable] · 63,133 adds · AVAILABLE in my league
+- San Francisco 49ers (DEF, SF) · 58,296 adds · rostered by Young Blood
+- Jason Myers (K, SEA) · 49,505 adds · rostered by Drunk To Taste This CHX
+- Khalil Shakir (WR, BUF) · 48,348 adds · rostered by Springfield Atoms
+- Cade Klubnik (QB, NYJ) · 47,970 adds · AVAILABLE in my league
+- Demarcus Robinson (WR, SF) · 46,716 adds · AVAILABLE in my league
+- Buffalo Bills (DEF, BUF) · 45,381 adds · rostered by Team 9
+- Shedeur Sanders (QB, CLE) · 45,248 adds · AVAILABLE in my league
+- Tyrone Tracy Jr. (RB, NYG) · 43,102 adds · AVAILABLE in my league
+- Matt Gay (K, LV) · 41,160 adds · rostered by Springfield Atoms
+- Brenton Strange (TE, JAX) · 39,654 adds · rostered by Holla
+- Pat Bryant (WR, DEN) · 38,528 adds · on my roster
+- Jameis Winston (QB, NYG) · 37,797 adds · AVAILABLE in my league
+- Jacksonville Jaguars (DEF, JAX) · 37,038 adds · rostered by Thoroughbred Cheesehead
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
