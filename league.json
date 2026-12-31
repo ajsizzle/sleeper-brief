@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T11:31:17.683490-05:00",
+  "generated": "2026-12-31T17:42:44.625945-05:00",
   "season": "2026",
   "week": 17,
   "league": {
@@ -106,7 +106,7 @@
         "Dalton Kincaid (TE, BUF) [Questionable]",
         "Jacory Croskey-Merritt (RB, WAS)",
         "Cameron Dicker (K, LAC)",
-        "New Orleans Saints (DEF, NO)"
+        "Los Angeles Rams (DEF, LAR)"
       ],
       "bench": [
         "Bucky Irving (RB, TB) [Out]",
@@ -449,12 +449,28 @@
     }
   ],
   "transactions": [
+    "Week 17 \u00b7 free_agent \u00b7 complete \u00b7 Thu Dec 31 01:09 PM \u00b7 Thoroughbred Cheesehead \u00b7 added: Los Angeles Rams (DEF, LAR) to Thoroughbred Cheesehead \u00b7 dropped: Las Vegas Raiders (DEF, LV) from Thoroughbred Cheesehead",
+    "Week 17 \u00b7 free_agent \u00b7 complete \u00b7 Thu Dec 31 01:08 PM \u00b7 Thoroughbred Cheesehead \u00b7 added: Las Vegas Raiders (DEF, LV) to Thoroughbred Cheesehead \u00b7 dropped: New Orleans Saints (DEF, NO) from Thoroughbred Cheesehead",
     "Week 17 \u00b7 free_agent \u00b7 complete \u00b7 Wed Dec 30 07:02 AM \u00b7 Springfield Atoms \u00b7 added: Savion Williams (WR, GB) to Springfield Atoms \u00b7 dropped: Devaughn Vele (WR, NO) from Springfield Atoms",
     "Week 16 \u00b7 waiver \u00b7 complete \u00b7 Mon Dec 28 06:02 PM \u00b7 FuelTheJET \u00b7 added: Juwan Johnson (TE, NO) to FuelTheJET \u00b7 dropped: Malachi Fields (WR, NYG) from FuelTheJET \u00b7 bid $11 \u00b7 note: Your waiver claim was processed successfully!",
     "Week 16 \u00b7 free_agent \u00b7 complete \u00b7 Thu Dec 24 09:15 AM \u00b7 Drunk To Taste This CHX \u00b7 dropped: Will Shipley (RB, PHI) [Questionable] from Drunk To Taste This CHX",
     "Week 16 \u00b7 free_agent \u00b7 complete \u00b7 Thu Dec 24 09:14 AM \u00b7 THE ACE OF SPADES \u00b7 added: Tank Bigsby (RB, PHI) to THE ACE OF SPADES \u00b7 dropped: Sione Vaki (RB, DET) [Questionable] from THE ACE OF SPADES"
   ],
   "dropped_unrostered": [
+    {
+      "player": "Las Vegas Raiders (DEF, LV)",
+      "dropped_by": "Thoroughbred Cheesehead",
+      "dropped_at": "2026-12-31T13:09:44.703000-05:00",
+      "on_waivers_until": "2027-01-02T13:09:44.703000-05:00",
+      "waiver_status": "on waivers until Sat Jan 2, 1:09 PM ET"
+    },
+    {
+      "player": "New Orleans Saints (DEF, NO)",
+      "dropped_by": "Thoroughbred Cheesehead",
+      "dropped_at": "2026-12-31T13:08:38.072000-05:00",
+      "on_waivers_until": "2027-01-02T13:08:38.072000-05:00",
+      "waiver_status": "on waivers until Sat Jan 2, 1:08 PM ET"
+    },
     {
       "player": "Devaughn Vele (WR, NO)",
       "dropped_by": "Springfield Atoms",
@@ -493,13 +509,13 @@
         "player": "Fernando Mendoza (QB, LV)",
         "slot": "QB",
         "points": 27.8,
-        "rank": "QB5",
+        "rank": "QB4",
         "scoring": "league"
       },
       {
         "player": "Kenneth Walker III (RB, KC)",
         "slot": "RB",
-        "points": 16.8,
+        "points": 17.0,
         "rank": "RB3",
         "scoring": "league"
       },
@@ -513,21 +529,21 @@
       {
         "player": "Rome Odunze (WR, CHI)",
         "slot": "WR",
-        "points": 10.0,
-        "rank": "WR16",
+        "points": 9.8,
+        "rank": "WR17",
         "scoring": "league"
       },
       {
         "player": "Rashee Rice (WR, KC)",
         "slot": "WR",
-        "points": 7.6,
-        "rank": "WR30",
+        "points": 7.7,
+        "rank": "WR28",
         "scoring": "league"
       },
       {
         "player": "George Kittle (TE, SF)",
         "slot": "TE",
-        "points": 8.9,
+        "points": 8.8,
         "rank": "TE4",
         "scoring": "league"
       },
@@ -541,8 +557,8 @@
       {
         "player": "Jake Bates (K, DET)",
         "slot": "K",
-        "points": 7.3,
-        "rank": "K20",
+        "points": 7.2,
+        "rank": "K23",
         "scoring": "std"
       },
       {
@@ -555,7 +571,7 @@
       {
         "player": "Emmett Johnson (RB, KC)",
         "slot": "BN",
-        "points": 5.4,
+        "points": 5.5,
         "rank": "RB48",
         "scoring": "league"
       },
@@ -574,8 +590,8 @@
       {
         "player": "Sam Darnold (QB, SEA)",
         "slot": "BN",
-        "points": 22.0,
-        "rank": "QB15",
+        "points": 22.1,
+        "rank": "QB14",
         "scoring": "league"
       },
       {
@@ -588,7 +604,7 @@
       {
         "player": "Chicago Bears (DEF, CHI)",
         "slot": "BN",
-        "points": 6.8,
+        "points": 6.7,
         "rank": "DEF15",
         "scoring": "std"
       }
@@ -599,8 +615,8 @@
         {
           "player": "Jameis Winston (QB, NYG)",
           "slot": null,
-          "points": 23.7,
-          "rank": "QB10",
+          "points": 24.2,
+          "rank": "QB9",
           "scoring": "league"
         },
         {
@@ -613,8 +629,8 @@
         {
           "player": "Spencer Rattler (QB, NO)",
           "slot": null,
-          "points": 21.9,
-          "rank": "QB16",
+          "points": 21.7,
+          "rank": "QB15",
           "scoring": "league"
         }
       ],
@@ -622,21 +638,21 @@
         {
           "player": "Tyrone Tracy Jr. (RB, NYG)",
           "slot": null,
-          "points": 9.1,
-          "rank": "RB26",
+          "points": 9.0,
+          "rank": "RB27",
           "scoring": "league"
         },
         {
           "player": "Samaje Perine (RB, CIN)",
           "slot": null,
           "points": 8.6,
-          "rank": "RB30",
+          "rank": "RB29",
           "scoring": "league"
         },
         {
           "player": "Emari Demercado (RB, HOU)",
           "slot": null,
-          "points": 5.7,
+          "points": 5.8,
           "rank": "RB46",
           "scoring": "league"
         },
@@ -659,8 +675,8 @@
         {
           "player": "Konata Mumpfield (WR, LAR)",
           "slot": null,
-          "points": 8.3,
-          "rank": "WR24",
+          "points": 7.7,
+          "rank": "WR29",
           "scoring": "league"
         },
         {
@@ -680,14 +696,14 @@
         {
           "player": "Jordan Addison (WR, MIN)",
           "slot": null,
-          "points": 6.6,
-          "rank": "WR38",
+          "points": 6.5,
+          "rank": "WR39",
           "scoring": "league"
         },
         {
           "player": "Keenan Allen (WR, SF)",
           "slot": null,
-          "points": 6.5,
+          "points": 6.4,
           "rank": "WR40",
           "scoring": "league"
         }
@@ -701,14 +717,14 @@
           "scoring": "league"
         },
         {
-          "player": "Jonnu Smith (TE, GB)",
+          "player": "Tommy Tremble (TE, CAR)",
           "slot": null,
-          "points": 4.3,
+          "points": 4.2,
           "rank": "TE20",
           "scoring": "league"
         },
         {
-          "player": "Tyler Higbee (TE, LAR)",
+          "player": "Jonnu Smith (TE, GB)",
           "slot": null,
           "points": 4.2,
           "rank": "TE21",
@@ -737,20 +753,21 @@
           "slot": null,
           "points": 8.2,
           "rank": "DEF7",
-          "scoring": "std"
-        },
-        {
-          "player": "Los Angeles Rams (DEF, LAR)",
-          "slot": null,
-          "points": 8.1,
-          "rank": "DEF10",
-          "scoring": "std"
+          "scoring": "std",
+          "waiver_status": "on waivers until Sat Jan 2, 1:09 PM ET"
         },
         {
           "player": "New England Patriots (DEF, NE)",
           "slot": null,
           "points": 7.1,
-          "rank": "DEF13",
+          "rank": "DEF14",
+          "scoring": "std"
+        },
+        {
+          "player": "Tennessee Titans (DEF, TEN)",
+          "slot": null,
+          "points": 6.6,
+          "rank": "DEF16",
           "scoring": "std"
         }
       ]
@@ -759,128 +776,128 @@
   "trending_adds": [
     {
       "player": "Savion Williams (WR, GB)",
-      "adds": 271047,
+      "adds": 193165,
       "rostered_by": 5
     },
     {
       "player": "Cleveland Browns (DEF, CLE)",
-      "adds": 248038,
+      "adds": 165711,
       "rostered_by": 1
     },
     {
-      "player": "Justice Hill (RB, BAL)",
-      "adds": 214200,
-      "rostered_by": 7
+      "player": "Konata Mumpfield (WR, LAR)",
+      "adds": 148095,
+      "rostered_by": null
     },
     {
       "player": "Spencer Rattler (QB, NO)",
-      "adds": 206880,
+      "adds": 142024,
       "rostered_by": null
     },
     {
-      "player": "Konata Mumpfield (WR, LAR)",
-      "adds": 203751,
-      "rostered_by": null
+      "player": "Justice Hill (RB, BAL)",
+      "adds": 140391,
+      "rostered_by": 7
     },
     {
       "player": "Las Vegas Raiders (DEF, LV)",
-      "adds": 160092,
+      "adds": 110778,
+      "rostered_by": null
+    },
+    {
+      "player": "Ryan Flournoy (WR, DAL)",
+      "adds": 73472,
       "rostered_by": null
     },
     {
       "player": "Fernando Mendoza (QB, LV)",
-      "adds": 104784,
+      "adds": 69216,
       "rostered_by": 11
     },
     {
       "player": "Justin Tucker (K, KC)",
-      "adds": 88866,
-      "rostered_by": null
-    },
-    {
-      "player": "Audric Estime (RB, NO) [Questionable]",
-      "adds": 85962,
-      "rostered_by": 10
-    },
-    {
-      "player": "Ryan Flournoy (WR, DAL)",
-      "adds": 79952,
-      "rostered_by": null
-    },
-    {
-      "player": "Drew Allar (QB, PIT)",
-      "adds": 72702,
+      "adds": 65328,
       "rostered_by": null
     },
     {
       "player": "Sione Vaki (RB, DET) [Questionable]",
-      "adds": 63133,
-      "rostered_by": null
-    },
-    {
-      "player": "San Francisco 49ers (DEF, SF)",
-      "adds": 58296,
-      "rostered_by": 12
-    },
-    {
-      "player": "Jason Myers (K, SEA)",
-      "adds": 49505,
-      "rostered_by": 3
-    },
-    {
-      "player": "Khalil Shakir (WR, BUF)",
-      "adds": 48348,
-      "rostered_by": 5
-    },
-    {
-      "player": "Cade Klubnik (QB, NYJ)",
-      "adds": 47970,
+      "adds": 63336,
       "rostered_by": null
     },
     {
       "player": "Demarcus Robinson (WR, SF)",
-      "adds": 46716,
+      "adds": 56646,
       "rostered_by": null
     },
     {
-      "player": "Buffalo Bills (DEF, BUF)",
-      "adds": 45381,
-      "rostered_by": 9
+      "player": "Drew Allar (QB, PIT)",
+      "adds": 52929,
+      "rostered_by": null
+    },
+    {
+      "player": "Audric Estime (RB, NO) [Questionable]",
+      "adds": 46530,
+      "rostered_by": 10
+    },
+    {
+      "player": "Kaelon Black (RB, SF)",
+      "adds": 41475,
+      "rostered_by": 6
+    },
+    {
+      "player": "Isiah Pacheco (RB, DET)",
+      "adds": 38944,
+      "rostered_by": 7
+    },
+    {
+      "player": "San Francisco 49ers (DEF, SF)",
+      "adds": 38592,
+      "rostered_by": 12
+    },
+    {
+      "player": "Khalil Shakir (WR, BUF)",
+      "adds": 38385,
+      "rostered_by": 5
+    },
+    {
+      "player": "Jason Myers (K, SEA)",
+      "adds": 36075,
+      "rostered_by": 3
+    },
+    {
+      "player": "Brenton Strange (TE, JAX)",
+      "adds": 33849,
+      "rostered_by": 2
     },
     {
       "player": "Shedeur Sanders (QB, CLE)",
-      "adds": 45248,
+      "adds": 32176,
       "rostered_by": null
     },
     {
-      "player": "Tyrone Tracy Jr. (RB, NYG)",
-      "adds": 43102,
+      "player": "Pat Bryant (WR, DEN)",
+      "adds": 30528,
+      "rostered_by": 11
+    },
+    {
+      "player": "Keenan Allen (WR, SF)",
+      "adds": 30364,
       "rostered_by": null
     },
     {
       "player": "Matt Gay (K, LV)",
-      "adds": 41160,
+      "adds": 29995,
       "rostered_by": 5
     },
     {
-      "player": "Brenton Strange (TE, JAX)",
-      "adds": 39654,
-      "rostered_by": 2
+      "player": "Jeremiyah Love (RB, ARI)",
+      "adds": 28450,
+      "rostered_by": 9
     },
     {
-      "player": "Pat Bryant (WR, DEN)",
-      "adds": 38528,
-      "rostered_by": 11
-    },
-    {
-      "player": "Jameis Winston (QB, NYG)",
-      "adds": 37797,
+      "player": "Jonnu Smith (TE, GB)",
+      "adds": 27895,
       "rostered_by": null
-    },
-    {
-      "player": "Jacksonville Jaguars (DEF, JAX)",
-      "adds": 37038,
-      "rostered_by": 4
     }
   ]
 }
