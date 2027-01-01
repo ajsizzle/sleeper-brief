@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T22:51:29.030095-05:00",
+  "generated": "2027-01-01T07:57:21.990560-05:00",
   "season": "2026",
   "week": 17,
   "league": {
@@ -67,7 +67,7 @@
       "faab_used": 185,
       "starters": [
         "Jordan Love (QB, GB)",
-        "Jahmyr Gibbs (RB, DET)",
+        "Jahmyr Gibbs (RB, DET) [Questionable]",
         "Blake Corum (RB, LAR)",
         "Parker Washington (WR, JAX)",
         "Matthew Golden (WR, GB)",
@@ -160,7 +160,7 @@
       "starters": [
         "Anthony Richardson Sr. (QB, IND)",
         "Bhayshul Tuten (RB, JAX)",
-        "Josh Jacobs (RB, GB)",
+        "Josh Jacobs (RB, GB) [Questionable]",
         "Nico Collins (WR, HOU)",
         "DK Metcalf (WR, PIT)",
         "Brock Bowers (TE, LV)",
@@ -194,7 +194,7 @@
       "starters": [
         "Josh Allen (QB, BUF)",
         "Travis Etienne Jr. (RB, NO)",
-        "Woody Marks (RB, HOU)",
+        "Woody Marks (RB, HOU) [Questionable]",
         "CeeDee Lamb (WR, DAL) [Questionable]",
         "Khalil Shakir (WR, BUF)",
         "Isaiah Likely (TE, NYG)",
@@ -294,7 +294,7 @@
       "faab_used": 200,
       "starters": [
         "Patrick Mahomes (QB, KC)",
-        "Christian McCaffrey (RB, SF)",
+        "Christian McCaffrey (RB, SF) [Doubtful]",
         "Breece Hall (RB, NYJ)",
         "Ja'Marr Chase (WR, CIN)",
         "Zay Flowers (WR, BAL)",
@@ -304,7 +304,7 @@
         "Cincinnati Bengals (DEF, CIN)"
       ],
       "bench": [
-        "Ollie Gordon II (RB, MIA) [Questionable]",
+        "Ollie Gordon II (RB, MIA)",
         "Colston Loveland (TE, CHI)",
         "Jakobi Meyers (WR, JAX)",
         "Jordan Mason (RB, MIN)",
@@ -336,7 +336,7 @@
         "Minnesota Vikings (DEF, MIN)"
       ],
       "bench": [
-        "Emanuel Wilson (RB, SEA) [Questionable]",
+        "Emanuel Wilson (RB, SEA)",
         "Adonai Mitchell (WR, NYJ)",
         "Dylan Sampson (RB, CLE)",
         "Elic Ayomanor (WR, TEN)",
@@ -399,15 +399,15 @@
         "Harold Fannin Jr. (TE, CLE)",
         "Quinshon Judkins (RB, CLE)",
         "Evan McPherson (K, CIN)",
-        "Tampa Bay Buccaneers (DEF, TB)"
+        "Cleveland Browns (DEF, CLE)"
       ],
       "bench": [
         "Joe Milton (QB, PHI) [IR]",
         "Ashton Jeanty (RB, LV)",
         "Makai Lemon (WR, PHI)",
-        "Denzel Boston (WR, CLE)",
+        "Denzel Boston (WR, CLE) [Questionable]",
         "Pat Freiermuth (TE, PIT) [Questionable]",
-        "Cleveland Browns (DEF, CLE)"
+        "Tampa Bay Buccaneers (DEF, TB)"
       ],
       "ir": []
     },
@@ -496,15 +496,15 @@
       "player": "Devaughn Vele (WR, NO)",
       "dropped_by": "Springfield Atoms",
       "dropped_at": "2026-12-30T07:02:45.922000-05:00",
-      "on_waivers_until": "2027-01-01T07:02:45.922000-05:00",
-      "waiver_status": "on waivers until Fri Jan 1, 7:02 AM ET"
+      "on_waivers_until": null,
+      "waiver_status": "free agent now"
     },
     {
       "player": "Malachi Fields (WR, NYG)",
       "dropped_by": "FuelTheJET",
       "dropped_at": "2026-12-30T03:09:33.128000-05:00",
-      "on_waivers_until": "2027-01-01T03:09:33.128000-05:00",
-      "waiver_status": "on waivers until Fri Jan 1, 3:09 AM ET"
+      "on_waivers_until": null,
+      "waiver_status": "free agent now"
     },
     {
       "player": "Will Shipley (RB, PHI) [Questionable]",
@@ -637,7 +637,7 @@
           "player": "Jameis Winston (QB, NYG)",
           "slot": null,
           "points": 24.3,
-          "rank": "QB9",
+          "rank": "QB10",
           "scoring": "league"
         },
         {
@@ -673,21 +673,21 @@
         {
           "player": "Jordan James (RB, SF)",
           "slot": null,
-          "points": 6.2,
+          "points": 6.1,
           "rank": "RB43",
           "scoring": "league"
         },
         {
           "player": "Emari Demercado (RB, HOU)",
           "slot": null,
-          "points": 5.8,
+          "points": 5.7,
           "rank": "RB45",
           "scoring": "league"
         },
         {
           "player": "A.J. Dillon (RB, PHI)",
           "slot": null,
-          "points": 4.9,
+          "points": 4.8,
           "rank": "RB49",
           "scoring": "league"
         }
@@ -717,8 +717,8 @@
         {
           "player": "Antonio Williams (WR, WAS)",
           "slot": null,
-          "points": 6.7,
-          "rank": "WR38",
+          "points": 6.5,
+          "rank": "WR39",
           "scoring": "league"
         },
         {
@@ -738,14 +738,14 @@
           "scoring": "league"
         },
         {
-          "player": "Tommy Tremble (TE, CAR)",
+          "player": "Jonnu Smith (TE, GB)",
           "slot": null,
-          "points": 4.2,
+          "points": 4.3,
           "rank": "TE20",
           "scoring": "league"
         },
         {
-          "player": "Jonnu Smith (TE, GB)",
+          "player": "Tommy Tremble (TE, CAR)",
           "slot": null,
           "points": 4.2,
           "rank": "TE21",
@@ -798,128 +798,128 @@
   "trending_adds": [
     {
       "player": "Kaelon Black (RB, SF)",
-      "adds": 1141658,
+      "adds": 1334683,
       "rostered_by": 6
     },
     {
       "player": "Savion Williams (WR, GB)",
-      "adds": 188314,
+      "adds": 172935,
       "rostered_by": 5
     },
     {
       "player": "Cleveland Browns (DEF, CLE)",
-      "adds": 166187,
+      "adds": 153839,
       "rostered_by": 1
     },
     {
-      "player": "Justice Hill (RB, BAL)",
-      "adds": 148104,
-      "rostered_by": 7
-    },
-    {
-      "player": "Spencer Rattler (QB, NO)",
-      "adds": 139072,
-      "rostered_by": null
-    },
-    {
       "player": "Sione Vaki (RB, DET) [Questionable]",
-      "adds": 131656,
-      "rostered_by": null
-    },
-    {
-      "player": "Konata Mumpfield (WR, LAR)",
-      "adds": 124902,
+      "adds": 150199,
       "rostered_by": null
     },
     {
       "player": "Isiah Pacheco (RB, DET)",
-      "adds": 112592,
+      "adds": 135904,
       "rostered_by": 7
     },
     {
+      "player": "Spencer Rattler (QB, NO)",
+      "adds": 125968,
+      "rostered_by": null
+    },
+    {
+      "player": "Justice Hill (RB, BAL)",
+      "adds": 123921,
+      "rostered_by": 7
+    },
+    {
+      "player": "Konata Mumpfield (WR, LAR)",
+      "adds": 106488,
+      "rostered_by": null
+    },
+    {
       "player": "Las Vegas Raiders (DEF, LV)",
-      "adds": 100368,
+      "adds": 88320,
       "rostered_by": null
     },
     {
       "player": "Ryan Flournoy (WR, DAL)",
-      "adds": 76720,
+      "adds": 72872,
       "rostered_by": null
     },
     {
       "player": "Demarcus Robinson (WR, SF)",
-      "adds": 69750,
+      "adds": 69480,
       "rostered_by": null
     },
     {
       "player": "Justin Tucker (K, KC)",
-      "adds": 68742,
+      "adds": 65358,
       "rostered_by": null
     },
     {
       "player": "Fernando Mendoza (QB, LV)",
-      "adds": 67520,
+      "adds": 63256,
       "rostered_by": 11
     },
     {
       "player": "Drew Allar (QB, PIT)",
-      "adds": 52281,
+      "adds": 48492,
       "rostered_by": null
     },
     {
       "player": "Audric Estime (RB, NO) [Questionable]",
-      "adds": 48681,
+      "adds": 44772,
       "rostered_by": 10
     },
     {
       "player": "Khalil Shakir (WR, BUF)",
-      "adds": 42327,
+      "adds": 41121,
       "rostered_by": 5
     },
     {
-      "player": "Jason Myers (K, SEA)",
-      "adds": 36300,
-      "rostered_by": null
-    },
-    {
-      "player": "San Francisco 49ers (DEF, SF)",
-      "adds": 36024,
-      "rostered_by": 12
-    },
-    {
       "player": "Brenton Strange (TE, JAX)",
-      "adds": 35478,
+      "adds": 34893,
       "rostered_by": 2
     },
     {
-      "player": "Jeremiyah Love (RB, ARI)",
-      "adds": 34325,
-      "rostered_by": 9
+      "player": "Jason Myers (K, SEA)",
+      "adds": 34785,
+      "rostered_by": null
     },
     {
       "player": "Keenan Allen (WR, SF)",
-      "adds": 34200,
+      "adds": 33384,
       "rostered_by": null
     },
     {
       "player": "Jacksonville Jaguars (DEF, JAX)",
-      "adds": 32658,
+      "adds": 33216,
       "rostered_by": 4
     },
     {
-      "player": "Shedeur Sanders (QB, CLE)",
-      "adds": 32560,
-      "rostered_by": null
+      "player": "Jeremiyah Love (RB, ARI)",
+      "adds": 33160,
+      "rostered_by": 9
     },
     {
-      "player": "Pat Bryant (WR, DEN)",
-      "adds": 31536,
-      "rostered_by": 11
+      "player": "San Francisco 49ers (DEF, SF)",
+      "adds": 32976,
+      "rostered_by": 12
+    },
+    {
+      "player": "Shedeur Sanders (QB, CLE)",
+      "adds": 31168,
+      "rostered_by": null
     },
     {
       "player": "Tyrone Tracy Jr. (RB, NYG)",
-      "adds": 31000,
+      "adds": 31020,
       "rostered_by": null
+    },
+    {
+      "player": "Sean Tucker (RB, TB)",
+      "adds": 30726,
+      "rostered_by": 4
     }
   ]
 }
