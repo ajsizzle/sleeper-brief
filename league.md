@@ -1,5 +1,5 @@
 # Sleeper league state
-Generated Friday January 01, 2027 09:01 PM ET · Season 2026 · NFL week 17
+Generated Saturday January 02, 2027 04:20 AM ET · Season 2026 · NFL week 17
 League: The Dudes Will Roll · 12 teams · waivers: FAAB (budget $200) · lineup: QB, RB, RB, WR, WR, TE, FLEX, K, DEF
 
 ## My team: THE ACE OF SPADES (roster 11)
@@ -113,10 +113,10 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 ### My roster
 - QB: Fernando Mendoza (QB, LV) · 26.9 projected · QB5
 - RB: Kenneth Walker III (RB, KC) · 16.7 projected · RB2
-- RB: Tank Bigsby (RB, PHI) · 5.7 projected · RB46
+- RB: Tank Bigsby (RB, PHI) · 5.6 projected · RB46
 - WR: Rome Odunze (WR, CHI) · 9.8 projected · WR14
 - WR: Rashee Rice (WR, KC) · 8.4 projected · WR22
-- TE: George Kittle (TE, SF) · 9.1 projected · TE4
+- TE: George Kittle (TE, SF) · 9.2 projected · TE4
 - FLEX: Pat Bryant (WR, DEN) · 8.8 projected · WR19
 - K: Jake Bates (K, DET) · 7.2 projected (Sleeper standard) · K23
 - DEF: Houston Texans (DEF, HOU) · 5.4 projected (Sleeper standard) · DEF25
@@ -133,11 +133,11 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - Samaje Perine (RB, CIN) · 8.6 projected · RB30
 - Jordan James (RB, SF) · 6.1 projected · RB43
 - Emari Demercado (RB, HOU) · 5.8 projected · RB45
-- A.J. Dillon (RB, PHI) · 5.1 projected · RB49
+- A.J. Dillon (RB, PHI) · 5.0 projected · RB49
 - Seth McGowan (RB, IND) · 4.6 projected · RB50
 - Konata Mumpfield (WR, LAR) · 7.7 projected · WR27
 - Harrison Wallace III (WR, ARI) · 7.5 projected · WR28
-- Keenan Allen (WR, SF) · 7.2 projected · WR32
+- Keenan Allen (WR, SF) · 7.3 projected · WR31
 - Antonio Williams (WR, WAS) · 6.9 projected · WR33
 - Jordan Addison (WR, MIN) · 6.6 projected · WR36
 - Brevyn Spann-Ford (TE, DAL) · 5.1 projected · TE16
@@ -150,30 +150,30 @@ Sleeper's weekly projections (provider: rotowire), scored with this league's sco
 - New Orleans Saints (DEF, NO) · 6.6 projected (Sleeper standard) · DEF17 · on waivers until Sat Jan 2, 1:08 PM ET
 
 ## Trending adds across Sleeper, last 24 hours
-- Kaelon Black (RB, SF) · 753,368 adds · rostered by FuelTheJET
-- Ryan Flournoy (WR, DAL) · 199,560 adds · rostered by Springfield Atoms
-- Savion Williams (WR, GB) · 117,908 adds · rostered by Springfield Atoms
-- Demarcus Robinson (WR, SF) · 106,092 adds · AVAILABLE in my league
-- Isiah Pacheco (RB, DET) · 100,312 adds · rostered by Make Miami Great Again
-- Keon Coleman (WR, BUF) · 92,745 adds · rostered by Team 9
-- Konata Mumpfield (WR, LAR) · 81,999 adds · AVAILABLE in my league
-- Sione Vaki (RB, DET) [Questionable] · 77,098 adds · AVAILABLE in my league
-- Cleveland Browns (DEF, CLE) · 73,633 adds · rostered by Whiskey Sippin Kings
-- Spencer Rattler (QB, NO) · 71,344 adds · AVAILABLE in my league
-- Khalil Shakir (WR, BUF) · 53,586 adds · rostered by Springfield Atoms
-- Keenan Allen (WR, SF) · 53,424 adds · AVAILABLE in my league
-- Fernando Mendoza (QB, LV) · 39,896 adds · on my roster
-- Justin Tucker (K, KC) · 38,238 adds · AVAILABLE in my league
-- Las Vegas Raiders (DEF, LV) · 33,918 adds · rostered by Strokin My Ditka
-- Drew Allar (QB, PIT) · 30,600 adds · AVAILABLE in my league
-- Audric Estime (RB, NO) [Questionable] · 28,572 adds · rostered by Strokin My Ditka
-- Caleb Douglas (WR, MIA) · 24,760 adds · rostered by Thoroughbred Cheesehead
-- Pat Bryant (WR, DEN) · 23,728 adds · on my roster
-- Matt Hibner (TE, BAL) · 23,702 adds · AVAILABLE in my league
-- Jacksonville Jaguars (DEF, JAX) · 23,082 adds · rostered by Thoroughbred Cheesehead
-- Jason Myers (K, SEA) · 22,550 adds · AVAILABLE in my league
-- Jordan James (RB, SF) · 22,432 adds · AVAILABLE in my league
-- Tyrone Tracy Jr. (RB, NYG) · 21,786 adds · rostered by Springfield Atoms
-- Brenton Strange (TE, JAX) · 21,195 adds · rostered by Holla
+- Kaelon Black (RB, SF) · 375,032 adds · rostered by FuelTheJET
+- Ryan Flournoy (WR, DAL) · 226,592 adds · rostered by Springfield Atoms
+- Keon Coleman (WR, BUF) · 122,868 adds · rostered by Team 9
+- Demarcus Robinson (WR, SF) · 120,042 adds · AVAILABLE in my league
+- Savion Williams (WR, GB) · 89,957 adds · rostered by Springfield Atoms
+- Konata Mumpfield (WR, LAR) · 74,826 adds · AVAILABLE in my league
+- Isiah Pacheco (RB, DET) · 72,072 adds · rostered by Make Miami Great Again
+- Keenan Allen (WR, SF) · 59,112 adds · AVAILABLE in my league
+- Spencer Rattler (QB, NO) · 57,064 adds · AVAILABLE in my league
+- Khalil Shakir (WR, BUF) · 53,667 adds · rostered by Springfield Atoms
+- Sione Vaki (RB, DET) [Questionable] · 48,986 adds · AVAILABLE in my league
+- Cleveland Browns (DEF, CLE) · 45,808 adds · rostered by Whiskey Sippin Kings
+- Fernando Mendoza (QB, LV) · 29,808 adds · on my roster
+- Justin Tucker (K, KC) · 25,920 adds · AVAILABLE in my league
+- Caleb Douglas (WR, MIA) · 24,512 adds · rostered by Thoroughbred Cheesehead
+- Drew Allar (QB, PIT) · 24,426 adds · AVAILABLE in my league
+- Calvin Ridley (WR, TEN) · 24,060 adds · AVAILABLE in my league
+- Audric Estime (RB, NO) [Questionable] · 22,953 adds · rostered by Strokin My Ditka
+- Las Vegas Raiders (DEF, LV) · 21,714 adds · rostered by Strokin My Ditka
+- Pat Bryant (WR, DEN) · 18,552 adds · on my roster
+- Jordyn Tyson (WR, NO) · 18,256 adds · rostered by Make Miami Great Again
+- Jason Myers (K, SEA) · 17,900 adds · AVAILABLE in my league
+- Tyrone Tracy Jr. (RB, NYG) · 16,432 adds · rostered by Springfield Atoms
+- Jordan James (RB, SF) · 16,226 adds · AVAILABLE in my league
+- Matt Hibner (TE, BAL) · 15,974 adds · AVAILABLE in my league
 
 Data from the Sleeper API (sleeper.com). Injury tags in brackets are Sleeper's designations and may lag official reports.
