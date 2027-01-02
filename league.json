@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T15:55:15.526988-05:00",
+  "generated": "2027-01-01T21:01:47.696918-05:00",
   "season": "2026",
   "week": 17,
   "league": {
@@ -194,7 +194,7 @@
       "starters": [
         "Josh Allen (QB, BUF)",
         "Travis Etienne Jr. (RB, NO)",
-        "Woody Marks (RB, HOU) [Questionable]",
+        "Tyrone Tracy Jr. (RB, NYG)",
         "Savion Williams (WR, GB)",
         "Khalil Shakir (WR, BUF)",
         "Isaiah Likely (TE, NYG)",
@@ -205,8 +205,8 @@
       "bench": [
         "Sam LaPorta (TE, DET)",
         "Brandon Aubrey (K, DAL)",
-        "Jonathon Brooks (RB, CAR)",
-        "Josh Williams (RB, TB)",
+        "Ryan Flournoy (WR, DAL)",
+        "Woody Marks (RB, HOU) [Questionable]",
         "Jared Goff (QB, DET)",
         "CeeDee Lamb (WR, DAL) [Questionable]"
       ],
@@ -446,6 +446,8 @@
     }
   ],
   "transactions": [
+    "Week 17 \u00b7 free_agent \u00b7 complete \u00b7 Fri Jan 01 06:00 PM \u00b7 Springfield Atoms \u00b7 added: Tyrone Tracy Jr. (RB, NYG) to Springfield Atoms \u00b7 dropped: Jonathon Brooks (RB, CAR) from Springfield Atoms",
+    "Week 17 \u00b7 free_agent \u00b7 complete \u00b7 Fri Jan 01 05:44 PM \u00b7 Springfield Atoms \u00b7 added: Ryan Flournoy (WR, DAL) to Springfield Atoms \u00b7 dropped: Josh Williams (RB, TB) from Springfield Atoms",
     "Week 17 \u00b7 free_agent \u00b7 complete \u00b7 Fri Jan 01 10:58 AM \u00b7 Strokin My Ditka \u00b7 added: Las Vegas Raiders (DEF, LV) to Strokin My Ditka \u00b7 dropped: Zonovan Knight (RB, ARI) from Strokin My Ditka",
     "Week 17 \u00b7 free_agent \u00b7 complete \u00b7 Thu Dec 31 10:01 PM \u00b7 Drunk To Taste This CHX \u00b7 dropped: J.K. Dobbins (RB, JAX) from Drunk To Taste This CHX",
     "Week 17 \u00b7 free_agent \u00b7 complete \u00b7 Thu Dec 31 06:48 PM \u00b7 Drunk To Taste This CHX \u00b7 dropped: Jason Myers (K, SEA) from Drunk To Taste This CHX",
@@ -458,6 +460,20 @@
     "Week 16 \u00b7 free_agent \u00b7 complete \u00b7 Thu Dec 24 09:14 AM \u00b7 THE ACE OF SPADES \u00b7 added: Tank Bigsby (RB, PHI) to THE ACE OF SPADES \u00b7 dropped: Sione Vaki (RB, DET) [Questionable] from THE ACE OF SPADES"
   ],
   "dropped_unrostered": [
+    {
+      "player": "Jonathon Brooks (RB, CAR)",
+      "dropped_by": "Springfield Atoms",
+      "dropped_at": "2027-01-01T18:00:52.388000-05:00",
+      "on_waivers_until": "2027-01-03T18:00:52.388000-05:00",
+      "waiver_status": "on waivers until Sun Jan 3, 6:00 PM ET"
+    },
+    {
+      "player": "Josh Williams (RB, TB)",
+      "dropped_by": "Springfield Atoms",
+      "dropped_at": "2027-01-01T17:44:18.287000-05:00",
+      "on_waivers_until": "2027-01-03T17:44:18.287000-05:00",
+      "waiver_status": "on waivers until Sun Jan 3, 5:44 PM ET"
+    },
     {
       "player": "Zonovan Knight (RB, ARI)",
       "dropped_by": "Strokin My Ditka",
@@ -530,14 +546,14 @@
       {
         "player": "Fernando Mendoza (QB, LV)",
         "slot": "QB",
-        "points": 29.6,
-        "rank": "QB3",
+        "points": 26.9,
+        "rank": "QB5",
         "scoring": "league"
       },
       {
         "player": "Kenneth Walker III (RB, KC)",
         "slot": "RB",
-        "points": 16.8,
+        "points": 16.7,
         "rank": "RB2",
         "scoring": "league"
       },
@@ -612,7 +628,7 @@
       {
         "player": "Sam Darnold (QB, SEA)",
         "slot": "BN",
-        "points": 22.1,
+        "points": 21.9,
         "rank": "QB14",
         "scoring": "league"
       },
@@ -658,13 +674,6 @@
       ],
       "RB": [
         {
-          "player": "Tyrone Tracy Jr. (RB, NYG)",
-          "slot": null,
-          "points": 9.0,
-          "rank": "RB27",
-          "scoring": "league"
-        },
-        {
           "player": "Samaje Perine (RB, CIN)",
           "slot": null,
           "points": 8.6,
@@ -691,6 +700,13 @@
           "points": 5.1,
           "rank": "RB49",
           "scoring": "league"
+        },
+        {
+          "player": "Seth McGowan (RB, IND)",
+          "slot": null,
+          "points": 4.6,
+          "rank": "RB50",
+          "scoring": "league"
         }
       ],
       "WR": [
@@ -698,14 +714,14 @@
           "player": "Konata Mumpfield (WR, LAR)",
           "slot": null,
           "points": 7.7,
-          "rank": "WR26",
+          "rank": "WR27",
           "scoring": "league"
         },
         {
           "player": "Harrison Wallace III (WR, ARI)",
           "slot": null,
           "points": 7.5,
-          "rank": "WR27",
+          "rank": "WR28",
           "scoring": "league"
         },
         {
@@ -719,16 +735,15 @@
           "player": "Antonio Williams (WR, WAS)",
           "slot": null,
           "points": 6.9,
-          "rank": "WR34",
+          "rank": "WR33",
           "scoring": "league"
         },
         {
-          "player": "Josh Downs (WR, KC)",
+          "player": "Jordan Addison (WR, MIN)",
           "slot": null,
-          "points": 6.5,
-          "rank": "WR37",
-          "scoring": "league",
-          "waiver_status": "on waivers until Sat Jan 2, 6:48 PM ET"
+          "points": 6.6,
+          "rank": "WR36",
+          "scoring": "league"
         }
       ],
       "TE": [
@@ -742,14 +757,14 @@
         {
           "player": "Tommy Tremble (TE, CAR)",
           "slot": null,
-          "points": 4.8,
-          "rank": "TE18",
+          "points": 4.7,
+          "rank": "TE19",
           "scoring": "league"
         },
         {
-          "player": "Chig Okonkwo (TE, WAS)",
+          "player": "Jonnu Smith (TE, GB)",
           "slot": null,
-          "points": 4.1,
+          "points": 4.2,
           "rank": "TE21",
           "scoring": "league"
         }
@@ -800,128 +815,128 @@
   "trending_adds": [
     {
       "player": "Kaelon Black (RB, SF)",
-      "adds": 1518461,
+      "adds": 753368,
       "rostered_by": 6
     },
     {
-      "player": "Sione Vaki (RB, DET) [Questionable]",
-      "adds": 164234,
+      "player": "Ryan Flournoy (WR, DAL)",
+      "adds": 199560,
+      "rostered_by": 5
+    },
+    {
+      "player": "Savion Williams (WR, GB)",
+      "adds": 117908,
+      "rostered_by": 5
+    },
+    {
+      "player": "Demarcus Robinson (WR, SF)",
+      "adds": 106092,
       "rostered_by": null
     },
     {
       "player": "Isiah Pacheco (RB, DET)",
-      "adds": 163240,
+      "adds": 100312,
       "rostered_by": 7
     },
     {
-      "player": "Savion Williams (WR, GB)",
-      "adds": 154567,
-      "rostered_by": 5
+      "player": "Keon Coleman (WR, BUF)",
+      "adds": 92745,
+      "rostered_by": 9
     },
     {
-      "player": "Ryan Flournoy (WR, DAL)",
-      "adds": 147160,
+      "player": "Konata Mumpfield (WR, LAR)",
+      "adds": 81999,
+      "rostered_by": null
+    },
+    {
+      "player": "Sione Vaki (RB, DET) [Questionable]",
+      "adds": 77098,
       "rostered_by": null
     },
     {
       "player": "Cleveland Browns (DEF, CLE)",
-      "adds": 117012,
+      "adds": 73633,
       "rostered_by": 1
     },
     {
       "player": "Spencer Rattler (QB, NO)",
-      "adds": 98416,
+      "adds": 71344,
       "rostered_by": null
-    },
-    {
-      "player": "Konata Mumpfield (WR, LAR)",
-      "adds": 89316,
-      "rostered_by": null
-    },
-    {
-      "player": "Demarcus Robinson (WR, SF)",
-      "adds": 82884,
-      "rostered_by": null
-    },
-    {
-      "player": "Justice Hill (RB, BAL)",
-      "adds": 78786,
-      "rostered_by": 7
-    },
-    {
-      "player": "Las Vegas Raiders (DEF, LV)",
-      "adds": 58380,
-      "rostered_by": 10
-    },
-    {
-      "player": "Justin Tucker (K, KC)",
-      "adds": 53250,
-      "rostered_by": null
-    },
-    {
-      "player": "Fernando Mendoza (QB, LV)",
-      "adds": 52440,
-      "rostered_by": 11
     },
     {
       "player": "Khalil Shakir (WR, BUF)",
-      "adds": 49167,
+      "adds": 53586,
       "rostered_by": 5
     },
     {
       "player": "Keenan Allen (WR, SF)",
-      "adds": 42276,
+      "adds": 53424,
       "rostered_by": null
     },
     {
-      "player": "Audric Estime (RB, NO) [Questionable]",
-      "adds": 38982,
+      "player": "Fernando Mendoza (QB, LV)",
+      "adds": 39896,
+      "rostered_by": 11
+    },
+    {
+      "player": "Justin Tucker (K, KC)",
+      "adds": 38238,
+      "rostered_by": null
+    },
+    {
+      "player": "Las Vegas Raiders (DEF, LV)",
+      "adds": 33918,
       "rostered_by": 10
     },
     {
       "player": "Drew Allar (QB, PIT)",
-      "adds": 38907,
+      "adds": 30600,
       "rostered_by": null
     },
     {
-      "player": "Jacksonville Jaguars (DEF, JAX)",
-      "adds": 30654,
-      "rostered_by": 4
+      "player": "Audric Estime (RB, NO) [Questionable]",
+      "adds": 28572,
+      "rostered_by": 10
     },
     {
-      "player": "Brenton Strange (TE, JAX)",
-      "adds": 30177,
-      "rostered_by": 2
-    },
-    {
-      "player": "Tyrone Tracy Jr. (RB, NYG)",
-      "adds": 29954,
-      "rostered_by": null
-    },
-    {
-      "player": "Jeremiyah Love (RB, ARI)",
-      "adds": 29690,
-      "rostered_by": 9
-    },
-    {
-      "player": "Jason Myers (K, SEA)",
-      "adds": 29130,
-      "rostered_by": null
-    },
-    {
-      "player": "Sean Tucker (RB, TB)",
-      "adds": 28773,
+      "player": "Caleb Douglas (WR, MIA)",
+      "adds": 24760,
       "rostered_by": 4
     },
     {
       "player": "Pat Bryant (WR, DEN)",
-      "adds": 28480,
+      "adds": 23728,
       "rostered_by": 11
     },
     {
-      "player": "Keon Coleman (WR, BUF)",
-      "adds": 28368,
-      "rostered_by": 9
+      "player": "Matt Hibner (TE, BAL)",
+      "adds": 23702,
+      "rostered_by": null
+    },
+    {
+      "player": "Jacksonville Jaguars (DEF, JAX)",
+      "adds": 23082,
+      "rostered_by": 4
+    },
+    {
+      "player": "Jason Myers (K, SEA)",
+      "adds": 22550,
+      "rostered_by": null
+    },
+    {
+      "player": "Jordan James (RB, SF)",
+      "adds": 22432,
+      "rostered_by": null
+    },
+    {
+      "player": "Tyrone Tracy Jr. (RB, NYG)",
+      "adds": 21786,
+      "rostered_by": 5
+    },
+    {
+      "player": "Brenton Strange (TE, JAX)",
+      "adds": 21195,
+      "rostered_by": 2
     }
   ]
 }
